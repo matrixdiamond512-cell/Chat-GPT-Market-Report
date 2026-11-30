@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.2.0",
   "pageId": "usdjpy-supply-demand",
-  "generatedAt": "2026-11-28T05:32:32+09:00",
+  "generatedAt": "2026-11-30T11:55:28+09:00",
   "mode": "integrated-realistic",
   "sourceStatus": {
     "tradersWebFx": "confirmed",
@@ -11,62 +11,62 @@
   "tradersWebFx": {
     "name": "トレーダーズ・ウェブFX 無料ページ",
     "url": "https://www.traderswebfx.jp/order/currency/USDJPY",
-    "sourceUpdatedAt": "2026-11-27T06:05:00+09:00",
-    "checkedAt": "2026-11-28T05:32:33+09:00",
+    "sourceUpdatedAt": "2026-11-30T06:37:00+09:00",
+    "checkedAt": "2026-11-30T11:55:29+09:00",
     "status": "confirmed",
     "pageConfirmed": true,
     "publicScope": "一般公開はUSD/JPYの直近情報",
     "redistributionMode": "key-levels-excerpt-with-attribution",
     "note": "無料公開データから需給判断に必要な主要水準のみ抜粋し、基準日時と出典を明示する。",
-    "sourceDate": "2026-11-27",
-    "sourceTime": "06:05",
-    "freshness": "previous-session",
-    "ageHours": 23.5,
+    "sourceDate": "2026-11-30",
+    "sourceTime": "06:37",
+    "freshness": "today",
+    "ageHours": 5.3,
     "keyLevels": {
-      "referenceSpot": "159.28",
-      "referenceSpotDescription": "11/27 06:00現在（高値159.34円 - 安値158.95円）",
+      "referenceSpot": "159.51",
+      "referenceSpotDescription": "11/30 06:34現在（高値159.56円 - 安値159.48円）",
       "sellOrders": [
         {
-          "price": "159.40",
-          "description": "売りやや小さめ・ストップロス買いやや小さめ"
+          "price": "159.90",
+          "description": "売りやや小さめ"
         },
         {
-          "price": "159.50",
-          "description": "売り・超えるとストップロス買い、OP2日NYカット"
+          "price": "160.00",
+          "description": "売り・ストップロス買い小さめ、OP2・3日NYカット"
         }
       ],
       "buyOrders": [
         {
           "price": "159.00",
-          "description": "買い小さめ・割り込むとストップロス売り、OP27・30・3日NYカット/2日NYカット大きめ"
+          "description": "買いやや小さめ・割り込むとストップロス売り、OP30・3日NYカット/2日NYカット大きめ"
         },
         {
-          "price": "158.90",
-          "description": "買いやや小さめ・ストップロス売り小さめ"
+          "price": "158.60",
+          "description": "買いやや小さめ・ストップロス売りやや小さめ"
         }
       ],
       "stops": [
         {
-          "price": "159.40",
-          "description": "売りやや小さめ・ストップロス買いやや小さめ"
+          "price": "159.10",
+          "description": "割り込むとストップロス売り"
         },
         {
-          "price": "159.50",
-          "description": "売り・超えるとストップロス買い、OP2日NYカット"
+          "price": "160.00",
+          "description": "売り・ストップロス買い小さめ、OP2・3日NYカット"
         }
       ],
       "nyCutOptions": [
         {
           "price": "159.50",
-          "description": "売り・超えるとストップロス買い、OP2日NYカット"
-        },
-        {
-          "price": "159.00",
-          "description": "買い小さめ・割り込むとストップロス売り、OP27・30・3日NYカット/2日NYカット大きめ"
+          "description": "OP2日NYカット"
         },
         {
           "price": "160.00",
           "description": "売り・ストップロス買い小さめ、OP2・3日NYカット"
+        },
+        {
+          "price": "159.00",
+          "description": "買いやや小さめ・割り込むとストップロス売り、OP30・3日NYカット/2日NYカット大きめ"
         }
       ],
       "optionAnalysis": {
@@ -74,14 +74,14 @@
         "headline": "上下のNYカットに挟まれ、カット前はレンジ化しやすい",
         "summary": "NYカットは方向を保証せず、カット時刻までは吸着、その後は反動が出る可能性を注文・ストップとの重複で評価します。",
         "nearestPrice": "159.50",
-        "nearestDistancePips": 22,
+        "nearestDistancePips": 1,
         "points": [
-          "最接近は159.50円（現在値から上へ約22pips、通常規模）。NYカット接近時は同水準へ値が寄る動きと、通過後の反動に注意。",
-          "159.50円はNYカットと売り注文・買いストップが重複。カット前後は上値を抑えやすい水準。",
+          "最接近は159.50円（現在値から下へ約1pips、通常規模）。NYカット接近時は同水準へ値が寄る動きと、通過後の反動に注意。",
+          "160.00円はNYカットと売り注文・買いストップが重複。カット前後は上値を抑えやすい水準。",
           "複数期日のNYカットが同一水準に重なるため、単一期日より意識されやすい価格帯があります。"
         ]
       },
-      "extractedRowCount": 26,
+      "extractedRowCount": 24,
       "displayMode": "key-levels-excerpt"
     }
   },
@@ -524,7 +524,7 @@
     "judgement": "円買い越し縮小",
     "judgementSub": "円買い圧力が弱まる方向",
     "priceStatus": "available",
-    "checkedAt": "2026-11-28T05:32:32+09:00",
+    "checkedAt": "2026-11-30T11:55:28+09:00",
     "comment": "円買い越し縮小。円先物のNetは+116,317枚、前週比-6,796枚。USD/JPY価格線と合わせ、ポジション変化が価格に追随しているか、先行しているかを確認する。",
     "verifiedPoints": 52,
     "priceVerifiedPoints": 52,
@@ -532,8 +532,8 @@
   },
   "coreSnapshot": {
     "market": {
-      "generatedAt": "2026-11-25T20:10:42+09:00",
-      "asOf": "2026-11-25T20:10:51+09:00",
+      "generatedAt": "2026-11-30T11:42:56+09:00",
+      "asOf": "2026-11-30T11:47:01+09:00",
       "verificationStatus": "verified"
     },
     "ratesBonds": {
@@ -542,7 +542,7 @@
       "status": "confirmed"
     },
     "usdJpyVolume": {
-      "generatedAt": "2026-11-28T05:16:31+09:00",
+      "generatedAt": "2026-11-30T07:28:29+09:00",
       "targetDate": "2026-11-26",
       "publicationDate": "2026-11-27",
       "status": "ok"
