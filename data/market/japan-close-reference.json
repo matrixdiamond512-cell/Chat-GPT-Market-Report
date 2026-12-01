@@ -1,9 +1,33 @@
 {
   "schemaVersion": "1.2.0",
-  "generatedAt": "2026-12-01T09:02:10+09:00",
+  "generatedAt": "2026-12-01T13:36:34+09:00",
   "dataDate": "2026-11-30",
   "complete": false,
   "items": {
+    "日経225現物": {
+      "value": "60,070.75",
+      "change": "+1,359.64",
+      "rate": "+2.32%",
+      "direction": "上昇",
+      "date": "2026-11-30",
+      "sourceName": "投資の森 日経平均PER・PBR（同日終値・前日差）",
+      "sourceUrl": "https://nikkeiyosoku.com/nikkeiper/",
+      "status": "exact_date_close_anchor"
+    },
+    "日経225 25日移動平均乖離率": {
+      "value": "-0.65%",
+      "date": "2026-11-30",
+      "sourceName": "Yahoo Finance日足履歴（対象日終値は投資の森同日値で補正）",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
+      "status": "calculated_with_exact_date_close_anchor"
+    },
+    "日経225 200日移動平均乖離率": {
+      "value": "-3.72%",
+      "date": "2026-11-30",
+      "sourceName": "Yahoo Finance日足履歴（対象日終値は投資の森同日値で補正）",
+      "sourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
+      "status": "calculated_with_exact_date_close_anchor"
+    },
     "日経225予想PER": {
       "value": "15.32倍",
       "date": "2026-11-30",
@@ -40,20 +64,9 @@
       "sourceName": "投資の森 東証プライム騰落銘柄数の保存履歴から25営業日で算出",
       "sourceUrl": "https://nikkeiyosoku.com/jp_index_rate/",
       "method": "25 exact-date Prime breadth sessions"
-    },
-    "日経225現物": {
-      "value": "60,070.75",
-      "change": "+1,359.64",
-      "rate": "+2.32%",
-      "direction": "上昇",
-      "date": "2026-11-30",
-      "sourceName": "投資の森 日経平均PER・PBR（同日終値・前日差）",
-      "sourceUrl": "https://nikkeiyosoku.com/nikkeiper/",
-      "status": "exact_date_close_anchor"
     }
   },
   "unavailable": {
-    "日経225現物": "2026-11-30の確定日足がソースに未反映",
     "東証プライム売買高": "2026-11-30の大引けブロックがトレーダーズ・ウェブに取得時点で見つからず"
   },
   "breadthHistory": [
@@ -768,14 +781,14 @@
   "rule": "accept exact target-date records only; never carry stale records forward",
   "qualityChecks": {
     "nikkeiCloseCrossCheck": {
-      "checkedAt": "2026-12-01T09:02:10+09:00",
+      "checkedAt": "2026-12-01T13:36:34+09:00",
       "targetDate": "2026-11-30",
       "authoritativeClose": 60070.75,
       "authoritativeChange": 1359.64,
       "previousCloseDerived": 58711.11,
-      "oldReferenceClose": null,
-      "yahooTargetDayRawClose": null,
-      "differenceVsYahoo": null,
+      "oldReferenceClose": 60070.75,
+      "yahooTargetDayRawClose": 60070.75,
+      "differenceVsYahoo": 0.0,
       "rule": "Exact-date valuation-page close anchors the session; Yahoo is used only for the historical moving-average window after target-close replacement."
     }
   }
