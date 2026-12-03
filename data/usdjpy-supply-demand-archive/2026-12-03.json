@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "pageId": "usdjpy-supply-demand-archive",
   "reportDate": "2026-12-03",
-  "generatedAt": "2026-12-03T16:31:12+09:00",
+  "generatedAt": "2026-12-03T19:02:52+09:00",
   "market": {
     "schemaVersion": "1.1.0",
     "generatedAt": "2026-12-02T11:08:53+09:00",
@@ -134,7 +134,7 @@
   },
   "volume": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-03T12:31:54+09:00",
+    "generatedAt": "2026-12-03T16:32:46+09:00",
     "status": "ok",
     "data": {
       "sourceName": "日本銀行 外国為替市況（日次）",
@@ -2187,8 +2187,8 @@
   },
   "events": {
     "schemaVersion": "2.0.0",
-    "generatedAt": "2026-12-02T16:13:59+09:00",
-    "dataAsOf": "2026-12-02T16:13:59+09:00",
+    "generatedAt": "2026-12-03T18:09:38+09:00",
+    "dataAsOf": "2026-12-03T18:09:38+09:00",
     "status": "ok",
     "events": [
       {
@@ -2435,7 +2435,7 @@
         "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
         "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
         "createdAt": "2026-11-29T18:13:44+09:00",
-        "updatedAt": "2026-12-02T16:13:59+09:00"
+        "updatedAt": "2026-12-03T18:09:38+09:00"
       },
       {
         "id": "event-f4abc3bf68347b",
@@ -2459,8 +2459,8 @@
         "actual": "",
         "revised": "",
         "resultComparison": "",
-        "resultExplanation": "発表後に実績値と市場反応を更新します。",
-        "status": "scheduled",
+        "resultExplanation": "取得不能（代替カレンダーと公式発表元の双方で入札結果を照合できません）",
+        "status": "result_pending",
         "isTimed": true,
         "isImportantEvent": true,
         "affectedMarkets": [
@@ -2657,7 +2657,7 @@
           ]
         ],
         "conclusion": {
-          "narrative": "発表前",
+          "narrative": "結果確認中",
           "reaction": "結果待ち",
           "watch": [
             "米2年債の初動",
@@ -2676,7 +2676,8 @@
         "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
         "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
         "createdAt": "2026-11-29T18:13:44+09:00",
-        "updatedAt": "2026-12-02T16:13:59+09:00"
+        "updatedAt": "2026-12-03T18:09:40+09:00",
+        "resultFetchStatus": "unavailable"
       },
       {
         "id": "event-c76237c3f213a8",
@@ -2697,11 +2698,11 @@
         "importanceLabel": "中",
         "forecast": "1.0M",
         "previous": "1.1M",
-        "actual": "",
+        "actual": "-0.999M",
         "revised": "",
-        "resultComparison": "",
-        "resultExplanation": "発表後に実績値と市場反応を更新します。",
-        "status": "scheduled",
+        "resultComparison": "市場予想を下回る",
+        "resultExplanation": "実績 -0.999M は予想 1.0M に対して市場予想を下回る。発表後の市場反応は検証済み価格データで確認します。",
+        "status": "released",
         "isTimed": true,
         "isImportantEvent": true,
         "affectedMarkets": [
@@ -2902,8 +2903,8 @@
           ]
         ],
         "conclusion": {
-          "narrative": "発表前",
-          "reaction": "結果待ち",
+          "narrative": "結果確認済み",
+          "reaction": "市場予想を下回る",
           "watch": [
             "米2年債の初動",
             "米10年債への波及",
@@ -2921,14 +2922,20 @@
         "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
         "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
         "createdAt": "2026-11-29T18:13:44+09:00",
-        "updatedAt": "2026-12-02T16:13:59+09:00"
+        "updatedAt": "2026-12-03T18:09:38+09:00",
+        "resultSource": {
+          "id": "tradingview_economic_calendar",
+          "name": "U.S. Energy Information Administration",
+          "url": "https://www.eia.gov"
+        },
+        "resultSavedAt": "2026-12-03T18:09:38+09:00"
       }
     ]
   },
   "config": {
     "schemaVersion": "3.2.0",
     "pageId": "usdjpy-supply-demand",
-    "generatedAt": "2026-12-03T16:31:12+09:00",
+    "generatedAt": "2026-12-03T19:02:52+09:00",
     "mode": "integrated-realistic",
     "sourceStatus": {
       "tradersWebFx": "confirmed",
@@ -2939,7 +2946,7 @@
       "name": "トレーダーズ・ウェブFX 無料ページ",
       "url": "https://www.traderswebfx.jp/order/currency/USDJPY",
       "sourceUpdatedAt": "2026-12-03T06:08:00+09:00",
-      "checkedAt": "2026-12-03T16:31:14+09:00",
+      "checkedAt": "2026-12-03T19:02:54+09:00",
       "status": "confirmed",
       "pageConfirmed": true,
       "publicScope": "一般公開はUSD/JPYの直近情報",
@@ -2948,7 +2955,7 @@
       "sourceDate": "2026-12-03",
       "sourceTime": "06:08",
       "freshness": "today",
-      "ageHours": 10.4,
+      "ageHours": 12.9,
       "keyLevels": {
         "referenceSpot": "160.82",
         "referenceSpotDescription": "12/3 06:04現在（高値161.48円 - 安値160.43円）",
@@ -3451,7 +3458,7 @@
       "judgement": "円買い越し拡大",
       "judgementSub": "USD/JPYの下押し圧力",
       "priceStatus": "available",
-      "checkedAt": "2026-12-03T16:31:12+09:00",
+      "checkedAt": "2026-12-03T19:02:52+09:00",
       "comment": "円買い越し拡大。円先物のNetは+139,718枚、前週比+23,401枚。USD/JPY価格線と合わせ、ポジション変化が価格に追随しているか、先行しているかを確認する。",
       "verifiedPoints": 52,
       "priceVerifiedPoints": 52,
@@ -3469,7 +3476,7 @@
         "status": "confirmed"
       },
       "usdJpyVolume": {
-        "generatedAt": "2026-12-03T12:31:54+09:00",
+        "generatedAt": "2026-12-03T16:32:46+09:00",
         "targetDate": "2026-12-01",
         "publicationDate": "2026-12-02",
         "status": "ok"
@@ -3491,7 +3498,7 @@
   "flow": {
     "schemaVersion": "1.0.0",
     "pageId": "usdjpy-flow-summary",
-    "generatedAt": "2026-12-03T16:31:14+09:00",
+    "generatedAt": "2026-12-03T19:02:54+09:00",
     "status": "ok",
     "realDemand": {
       "score": null,
@@ -3510,7 +3517,7 @@
           "score": 0.5,
           "status": "calculated",
           "asOf": "2026-12-01",
-          "updatedAt": "2026-12-03T12:31:54+09:00",
+          "updatedAt": "2026-12-03T16:32:46+09:00",
           "valueText": "東京市場の始値→終値 159.61→160.81（+0.75%）。仲値実額ではなく価格代理",
           "sourceName": "日本銀行 外国為替市況（日次）",
           "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/index.htm",
@@ -3524,7 +3531,7 @@
           "score": 0.5,
           "status": "verified",
           "asOf": "2026-12-01",
-          "updatedAt": "2026-12-03T12:31:54+09:00",
+          "updatedAt": "2026-12-03T16:32:46+09:00",
           "valueText": "価格 +1.14%／20日平均比 -34.90%（方向は価格と併用）",
           "sourceName": "日本銀行 外国為替市況（日次）",
           "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/index.htm",
@@ -3538,7 +3545,7 @@
           "score": 0.0,
           "status": "verified",
           "asOf": "2026-12-03",
-          "updatedAt": "2026-12-03T16:31:14+09:00",
+          "updatedAt": "2026-12-03T19:02:54+09:00",
           "valueText": "非該当",
           "sourceName": "",
           "sourceUrl": "",
@@ -3552,7 +3559,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-03T16:31:14+09:00",
+          "updatedAt": "2026-12-03T19:02:54+09:00",
           "valueText": "対外－対内ネット +7,528億円。企業の当日実額ではなく週次資本フロー代理（為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -3566,7 +3573,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-06",
-          "updatedAt": "2026-12-03T16:31:14+09:00",
+          "updatedAt": "2026-12-03T19:02:54+09:00",
           "valueText": "輸出 10.93兆円／輸入 11.34兆円／収支 -4099億円（構造要因）",
           "sourceName": "財務省 貿易統計",
           "sourceUrl": "https://www.customs.go.jp/toukei/shinbun/trade-st/2026/2026065.pdf",
@@ -3580,7 +3587,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-03T16:31:14+09:00",
+          "updatedAt": "2026-12-03T19:02:54+09:00",
           "valueText": "合計 +6,262億円（取得超は外貨需要候補、為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -3594,7 +3601,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-03T16:31:14+09:00",
+          "updatedAt": "2026-12-03T19:02:54+09:00",
           "valueText": "合計 -1,266億円（取得超は円需要候補、為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -3608,7 +3615,7 @@
           "score": 0.0,
           "status": "verified",
           "asOf": "2026-12-03",
-          "updatedAt": "2026-12-03T16:31:14+09:00",
+          "updatedAt": "2026-12-03T19:02:54+09:00",
           "valueText": "月末非該当",
           "sourceName": "",
           "sourceUrl": "",
@@ -3631,7 +3638,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-11-24",
-          "updatedAt": "2026-12-03T16:31:12+09:00",
+          "updatedAt": "2026-12-03T19:02:52+09:00",
           "valueText": "円Net前週比 +23,401枚（USD/JPY方向へ符号反転）／基準日から9日",
           "sourceName": "CFTC Commitments of Traders - Japanese Yen",
           "sourceUrl": "https://www.cftc.gov/dea/newcot/deafut.txt",
@@ -3705,9 +3712,9 @@
     },
     "previous": {
       "realDemand": null,
-      "speculative": 0.0,
+      "speculative": 1.0,
       "combined": null,
-      "generatedAt": "2026-12-03T01:59:57+09:00"
+      "generatedAt": "2026-12-03T16:31:14+09:00"
     },
     "officialFlows": {
       "trade": {
