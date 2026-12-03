@@ -2,12 +2,12 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-03",
-  "generatedAt": "2026-12-03T20:22:37+09:00",
+  "generatedAt": "2026-12-03T22:22:59+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-03T20:22:37+09:00",
+    "generatedAt": "2026-12-03T22:22:59+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
@@ -16,7 +16,7 @@
       "value": 61609.9,
       "asOfDate": "2026-12-03",
       "status": "verified",
-      "fetchedAt": "2026-12-03T20:22:37+09:00"
+      "fetchedAt": "2026-12-03T22:22:59+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -32,10 +32,10 @@
       "miniOpenInterest": 277418,
       "openInterestChange": -1593,
       "miniOpenInterestChange": -10632,
-      "volumeChangePercent": 0.0,
-      "miniVolumeChangePercent": 0.0,
+      "volumeChangePercent": null,
+      "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-03T20:21:10+09:00",
+      "fetchedAt": "2026-12-03T22:20:58+09:00",
       "previousOpenInterest": 201513,
       "miniPreviousOpenInterest": 288050,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261203open_interest.xlsx"
@@ -55,7 +55,7 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-03T20:22:29+09:00",
+      "fetchedAt": "2026-12-03T22:22:49+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
@@ -70,9 +70,9 @@
       "buyChange": -2572,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-03T20:21:08+09:00",
-      "lastSuccessAt": "2026-12-03T20:21:08+09:00",
-      "fetchedAt": "2026-12-03T20:21:08+09:00",
+      "lastAttemptAt": "2026-12-03T22:20:57+09:00",
+      "lastSuccessAt": "2026-12-03T22:20:57+09:00",
+      "fetchedAt": "2026-12-03T22:20:57+09:00",
       "error": null
     },
     "options": {
@@ -87,7 +87,7 @@
       "asOfDate": "2026-12-03",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-03T20:22:37+09:00",
+      "fetchedAt": "2026-12-03T22:22:59+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
@@ -163,7 +163,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261203_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-03T20:22:31+09:00"
+      "fetchedAt": "2026-12-03T22:22:51+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-03T20:22:29+09:00"
+      "fetchedAt": "2026-12-03T22:22:48+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,7 +890,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261127_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-03T20:22:32+09:00"
+      "fetchedAt": "2026-12-03T22:22:52+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
@@ -920,7 +920,7 @@
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-03T20:21:09+09:00"
+      "fetchedAt": "2026-12-03T22:20:57+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -981,7 +981,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-03T20:21:10+09:00",
+      "fetchedAt": "2026-12-03T22:20:59+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1277,7 +1277,7 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202611.xlsx",
-      "fetchedAt": "2026-12-03T20:22:35+09:00",
+      "fetchedAt": "2026-12-03T22:22:56+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1289,7 +1289,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261203open_interest.xlsx",
-        "capturedAt": "2026-12-03T20:22:35+09:00",
+        "capturedAt": "2026-12-03T22:22:55+09:00",
         "status": "verified"
       }
     ],
@@ -1306,7 +1306,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-03T20:22:38+09:00",
+      "fetchedAt": "2026-12-03T22:22:59+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -4668,7 +4668,7 @@
           ]
         ],
         "dataDate": "2026-12-03",
-        "updatedAt": "2026-12-03T19:09:55+09:00",
+        "updatedAt": "2026-12-03T22:19:00+09:00",
         "source": {
           "name": "東京市場確定値統合（複数ソース・項目別基準日）",
           "sheet": "終値一覧",
@@ -4693,7 +4693,7 @@
       }
     },
     "marketUpdatedAt": {
-      "japan": "2026-12-03T19:09:55+09:00",
+      "japan": "2026-12-03T22:19:00+09:00",
       "us": "2026-12-03T01:58:16+09:00"
     },
     "movers": {
@@ -4718,27 +4718,123 @@
         "lastGood": null
       },
       "japan": {
-        "status": "unavailable",
-        "freshness": "unavailable",
-        "dataDate": null,
-        "asOf": null,
-        "updatedAt": "2026-12-03T19:09:55+09:00",
+        "title": "日本市場の大幅上昇・下落銘柄（東証プライム）",
+        "flag": "JP",
+        "status": "verified",
+        "freshness": "fresh",
+        "dataDate": "2026-12-03",
+        "asOf": "2026-12-03T15:45:00+09:00",
+        "updatedAt": "2026-12-03T20:56:30+09:00",
         "source": {
           "name": "トレーダーズ・ウェブ 国内市場ランキング（東証プライム・前日比）",
           "gainersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_up/day/tp/all",
           "losersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_down/day/tp/all"
         },
-        "error": "当日の東証プライムランキングを取得できませんでした: Traders Web ranking source is stale: source=2026-12-03, expected=2026-12-02",
-        "title": "日本市場の大幅上昇・下落銘柄（東証プライム）",
-        "flag": "JP",
-        "gainers": [],
-        "losers": [],
+        "error": null,
+        "sourceAt": {
+          "gainers": "2026-12-03T15:45:00+09:00",
+          "losers": "2026-12-03T15:45:00+09:00"
+        },
+        "gainers": [
+          {
+            "rank": 1,
+            "code": "7717",
+            "name": "Ｖテクノロジー（7717）",
+            "close": "5,470",
+            "change": "+14.80%",
+            "dayChange": "+705",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 2,
+            "code": "5706",
+            "name": "三井金属（5706）",
+            "close": "1,424.5",
+            "change": "+13.01%",
+            "dayChange": "+164",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 3,
+            "code": "6507",
+            "name": "シンフォニア（6507）",
+            "close": "10,290",
+            "change": "+11.00%",
+            "dayChange": "+1,020",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 4,
+            "code": "4004",
+            "name": "レゾナックＨＤ（4004）",
+            "close": "15,620",
+            "change": "+10.78%",
+            "dayChange": "+1,520",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 5,
+            "code": "6787",
+            "name": "メイコー（6787）",
+            "close": "12,400",
+            "change": "+10.71%",
+            "dayChange": "+1,200",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          }
+        ],
+        "losers": [
+          {
+            "rank": 1,
+            "code": "3563",
+            "name": "Ｆ＆ＬＣ（3563）",
+            "close": "5,624",
+            "change": "-9.11%",
+            "dayChange": "-564",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 2,
+            "code": "9983",
+            "name": "ファーストリテイ（9983）",
+            "close": "79,000",
+            "change": "-7.60%",
+            "dayChange": "-6,500",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 3,
+            "code": "2685",
+            "name": "アンドエスティ（2685）",
+            "close": "2,915",
+            "change": "-7.31%",
+            "dayChange": "-230",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 4,
+            "code": "8237",
+            "name": "松　屋（8237）",
+            "close": "2,831",
+            "change": "-5.95%",
+            "dayChange": "-179",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          },
+          {
+            "rank": 5,
+            "code": "3415",
+            "name": "トウキョベース（3415）",
+            "close": "317",
+            "change": "-5.93%",
+            "dayChange": "-20",
+            "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
+          }
+        ],
         "lastGood": {
           "status": "verified",
           "freshness": "stale",
-          "dataDate": "2026-12-02",
-          "asOf": "2026-12-02T15:45:00+09:00",
-          "updatedAt": "2026-12-02T21:34:36+09:00",
+          "dataDate": "2026-12-03",
+          "asOf": "2026-12-03T15:45:00+09:00",
+          "updatedAt": "2026-12-03T20:56:30+09:00",
           "source": {
             "name": "トレーダーズ・ウェブ 国内市場ランキング（東証プライム・前日比）",
             "gainersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_up/day/tp/all",
@@ -4746,101 +4842,101 @@
           },
           "error": null,
           "sourceAt": {
-            "gainers": "2026-12-02T15:45:00+09:00",
-            "losers": "2026-12-02T15:45:00+09:00"
+            "gainers": "2026-12-03T15:45:00+09:00",
+            "losers": "2026-12-03T15:45:00+09:00"
           },
           "gainers": [
             {
               "rank": 1,
-              "code": "3475",
-              "name": "グッドコムＡ（3475）",
-              "close": "1,040",
-              "change": "+16.85%",
-              "dayChange": "+150",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "7717",
+              "name": "Ｖテクノロジー（7717）",
+              "close": "5,470",
+              "change": "+14.80%",
+              "dayChange": "+705",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 2,
-              "code": "446A",
-              "name": "ノースサンド（446A）",
-              "close": "2,610",
-              "change": "+9.94%",
-              "dayChange": "+236",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "5706",
+              "name": "三井金属（5706）",
+              "close": "1,424.5",
+              "change": "+13.01%",
+              "dayChange": "+164",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 3,
-              "code": "8876",
-              "name": "リログループ（8876）",
-              "close": "2,611",
-              "change": "+7.98%",
-              "dayChange": "+193",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "6507",
+              "name": "シンフォニア（6507）",
+              "close": "10,290",
+              "change": "+11.00%",
+              "dayChange": "+1,020",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 4,
-              "code": "4475",
-              "name": "ＨＥＮＮＧＥ（4475）",
-              "close": "2,850",
-              "change": "+7.59%",
-              "dayChange": "+201",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "4004",
+              "name": "レゾナックＨＤ（4004）",
+              "close": "15,620",
+              "change": "+10.78%",
+              "dayChange": "+1,520",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 5,
-              "code": "6507",
-              "name": "シンフォニア（6507）",
-              "close": "9,270",
-              "change": "+6.55%",
-              "dayChange": "+570",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "6787",
+              "name": "メイコー（6787）",
+              "close": "12,400",
+              "change": "+10.71%",
+              "dayChange": "+1,200",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             }
           ],
           "losers": [
             {
               "rank": 1,
-              "code": "7201",
-              "name": "日産自（7201）",
-              "close": "248.3",
-              "change": "-7.97%",
-              "dayChange": "-21.5",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "3563",
+              "name": "Ｆ＆ＬＣ（3563）",
+              "close": "5,624",
+              "change": "-9.11%",
+              "dayChange": "-564",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 2,
-              "code": "2492",
-              "name": "インフォマート（2492）",
-              "close": "730",
-              "change": "-7.24%",
-              "dayChange": "-57",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "9983",
+              "name": "ファーストリテイ（9983）",
+              "close": "79,000",
+              "change": "-7.60%",
+              "dayChange": "-6,500",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 3,
-              "code": "8798",
-              "name": "アドバンスク（8798）",
-              "close": "54",
-              "change": "-6.90%",
-              "dayChange": "-4",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "2685",
+              "name": "アンドエスティ（2685）",
+              "close": "2,915",
+              "change": "-7.31%",
+              "dayChange": "-230",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 4,
-              "code": "3315",
-              "name": "日本コークス（3315）",
-              "close": "86",
-              "change": "-5.49%",
-              "dayChange": "-5",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "8237",
+              "name": "松　屋（8237）",
+              "close": "2,831",
+              "change": "-5.95%",
+              "dayChange": "-179",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             },
             {
               "rank": 5,
-              "code": "2874",
-              "name": "ヨコレイ（2874）",
-              "close": "1,832",
-              "change": "-5.03%",
-              "dayChange": "-97",
-              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-02。材料要因は別途ニュース確認。"
+              "code": "3415",
+              "name": "トウキョベース（3415）",
+              "close": "317",
+              "change": "-5.93%",
+              "dayChange": "-20",
+              "reason": "東証プライム前日比騰落率ランキング。基準日 2026-12-03。材料要因は別途ニュース確認。"
             }
           ]
         }
