@@ -2,12 +2,12 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-03",
-  "generatedAt": "2026-12-03T02:04:51+09:00",
+  "generatedAt": "2026-12-03T10:10:38+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-03T02:04:51+09:00",
+    "generatedAt": "2026-12-03T10:10:38+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
@@ -16,7 +16,7 @@
       "value": 60632.73,
       "asOfDate": "2026-12-02",
       "status": "verified",
-      "fetchedAt": "2026-12-03T02:04:51+09:00"
+      "fetchedAt": "2026-12-03T10:10:38+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -32,10 +32,10 @@
       "miniOpenInterest": 288050,
       "openInterestChange": 2155,
       "miniOpenInterestChange": -7508,
-      "volumeChangePercent": 0.0,
-      "miniVolumeChangePercent": 0.0,
+      "volumeChangePercent": null,
+      "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-03T02:03:14+09:00",
+      "fetchedAt": "2026-12-03T10:07:44+09:00",
       "previousOpenInterest": 199358,
       "miniPreviousOpenInterest": 295558,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261202open_interest.xlsx"
@@ -55,7 +55,7 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-03T02:04:43+09:00",
+      "fetchedAt": "2026-12-03T10:10:27+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
@@ -70,9 +70,9 @@
       "buyChange": 20472,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-03T02:03:13+09:00",
-      "lastSuccessAt": "2026-12-03T02:03:13+09:00",
-      "fetchedAt": "2026-12-03T02:03:13+09:00",
+      "lastAttemptAt": "2026-12-03T10:07:39+09:00",
+      "lastSuccessAt": "2026-12-03T10:07:39+09:00",
+      "fetchedAt": "2026-12-03T10:07:39+09:00",
       "error": null
     },
     "options": {
@@ -87,7 +87,7 @@
       "asOfDate": "2026-12-03",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-03T02:04:51+09:00",
+      "fetchedAt": "2026-12-03T10:10:38+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
@@ -163,7 +163,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261202_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-03T02:04:44+09:00"
+      "fetchedAt": "2026-12-03T10:10:29+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-03T02:04:43+09:00"
+      "fetchedAt": "2026-12-03T10:10:26+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,7 +890,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261127_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-03T02:04:46+09:00"
+      "fetchedAt": "2026-12-03T10:10:31+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
@@ -915,7 +915,7 @@
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-03T02:03:13+09:00"
+      "fetchedAt": "2026-12-03T10:07:42+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -976,7 +976,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-03T02:03:15+09:00",
+      "fetchedAt": "2026-12-03T10:07:44+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1272,7 +1272,7 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202611.xlsx",
-      "fetchedAt": "2026-12-03T02:04:49+09:00",
+      "fetchedAt": "2026-12-03T10:10:35+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1284,7 +1284,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261202open_interest.xlsx",
-        "capturedAt": "2026-12-03T02:04:49+09:00",
+        "capturedAt": "2026-12-03T10:10:34+09:00",
         "status": "verified"
       }
     ],
@@ -1301,7 +1301,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-03T02:04:54+09:00",
+      "fetchedAt": "2026-12-03T10:10:39+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -2339,7 +2339,7 @@
         "items": [
           "日本：値上がり/値下がり 948 / 553、東証プライム売買代金 8.7 兆円。",
           "海外投資家動向（週次）：-2,749.34億円。",
-          "米国：NYSE 1,594 / 457、NASDAQ 2,413 / 799で下落優勢。"
+          "米国：NYSE 1,289 / 763、NASDAQ 1,878 / 1,326で下落優勢。"
         ]
       },
       {
@@ -2347,31 +2347,31 @@
         "items": [
           "日本：TOPIX +12.09（+0.31%）に対し、グロース250 +12.09（+1.79%）。指数間の強弱が残る。",
           "日本の上位セクター：電気機器 +1.72%、情報・通信業 +1.34%、輸送用機器 +1.05%。米国の上位セクター：コミュニケーション・サービス +1.78%、ヘルスケア +1.33%、一般消費財・サービス +1.07%。",
-          "米国：SOX +411.85（+4.69%）、Russell2000 +46.24（+1.71%）。資金の広がりは未確認。"
+          "米国：SOX -238.69（-2.42%）、Russell2000 +13.32（+0.48%）。資金の広がりは未確認。"
         ]
       },
       {
         "title": "メインシナリオ",
         "items": [
           "TOPIX +12.09（+0.31%）の相対優位が続くか、グロース250 +12.09（+1.79%）の下落が縮小するかを確認。",
-          "米国はSOX +411.85（+4.69%）の底堅さが、S&P500 +114.71（+1.60%）・Nasdaq +543.70（+2.31%）の下落を吸収できるかが分岐。",
+          "米国はSOX -238.69（-2.42%）の底堅さが、S&P500 +2.55（+0.03%）・Nasdaq -135.25（-0.55%）の下落を吸収できるかが分岐。",
           "寄り付き確認：TOPIX 3,905.01 +0.68%。"
         ]
       },
       {
         "title": "崩れる条件",
         "items": [
-          "米国でS&P500/Nasdaqの下落とVIX -2.99（-11.16%）の上昇が同時に続く場合。",
+          "米国でS&P500/Nasdaqの下落とVIX -0.43（-2.23%）の上昇が同時に続く場合。",
           "日本でTOPIXの上昇が広がりを伴わず、グロース250 +12.09（+1.79%）の下落が拡大する場合。",
-          "個別株の下落が拡大：。"
+          "個別株の下落が拡大：日産自（7201） -7.97%、インフォマート（2492） -7.24%、アドバンスク（8798） -6.90%。"
         ]
       },
       {
         "title": "監視ポイント",
         "items": [
-          "日本の上昇率上位：。",
-          "日本の下落率上位：。",
-          "米国の主要指数：S&P500 +114.71（+1.60%）、Nasdaq +543.70（+2.31%）、SOX +411.85（+4.69%）。"
+          "日本の上昇率上位：グッドコムＡ（3475） +16.85%、ノースサンド（446A） +9.94%、リログループ（8876） +7.98%。",
+          "日本の下落率上位：日産自（7201） -7.97%、インフォマート（2492） -7.24%、アドバンスク（8798） -6.90%。",
+          "米国の主要指数：S&P500 +2.55（+0.03%）、Nasdaq -135.25（-0.55%）、SOX -238.69（-2.42%）。"
         ]
       }
     ],
@@ -4322,7 +4322,7 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-03T02:01:54+09:00",
+        "updatedAt": "2026-12-03T02:37:49+09:00",
         "source": {
           "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
           "url": "https://www.slickcharts.com/sp500",
@@ -4344,28 +4344,28 @@
       "conclusion": {
         "title": "今日の結論",
         "main": "米国主要指数は下落、日本はTOPIXが小幅高だがグロース250は下落。大型株・半導体を軸に強弱が分かれる株式市場。",
-        "sub": "日経225 60,632.73 / TOPIX 3,917.10 / S&P500 7,297.49 / Nasdaq 24,129.50。"
+        "sub": "日経225 60,632.73 / TOPIX 3,917.10 / S&P500 7,406.75 / Nasdaq 24,664.80。"
       },
       "reason": {
         "title": "なぜ買われたか／売られたか",
         "items": [
           "日本：TOPIX +12.09（+0.31%）、値上がり/値下がり 948 / 553。",
-          "米国：SOX +411.85（+4.69%）に対し、S&P500 +114.71（+1.60%）、Nasdaq +543.70（+2.31%）。",
-          "日本の強いセクター：電気機器 +1.72%、情報・通信業 +1.34%。個別では。"
+          "米国：SOX -238.69（-2.42%）に対し、S&P500 +2.55（+0.03%）、Nasdaq -135.25（-0.55%）。",
+          "日本の強いセクター：電気機器 +1.72%、情報・通信業 +1.34%。個別ではグッドコムＡ（3475） +16.85%、ノースサンド（446A） +9.94%。"
         ]
       },
       "risk": {
         "title": "リスク",
         "items": [
-          "米国はVIX -2.99（-11.16%）、NYSE値上がり/値下がり 1,594 / 457で内部下落が優勢。",
+          "米国はVIX -0.43（-2.23%）、NYSE値上がり/値下がり 1,289 / 763で内部下落が優勢。",
           "日本はグロース250 +12.09（+1.79%）で、TOPIXとの乖離に注意。",
-          "日本の下落率上位：。"
+          "日本の下落率上位：日産自（7201） -7.97%、インフォマート（2492） -7.24%。"
         ]
       },
       "watch": {
         "title": "次の注目点",
         "items": [
-          "S&P500 +114.71（+1.60%）・Nasdaq +543.70（+2.31%）の下落が続くか、SOX +411.85（+4.69%）が下支えを維持するか。",
+          "S&P500 +2.55（+0.03%）・Nasdaq -135.25（-0.55%）の下落が続くか、SOX -238.69（-2.42%）が下支えを維持するか。",
           "日経225 / TOPIX / グロース250の方向と、値上がり・値下がり 948 / 553の広がり。",
           "次回寄り付き：TOPIX 3,905.01 +0.68%、日経225先物（CME参考） 61,080.00 +1.82%。"
         ]
@@ -4585,7 +4585,7 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-03T02:01:54+09:00",
+        "updatedAt": "2026-12-03T02:37:49+09:00",
         "source": {
           "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
           "url": "https://www.slickcharts.com/sp500",
@@ -4833,7 +4833,7 @@
       "freshness": "unavailable",
       "dataDate": null,
       "asOf": null,
-      "updatedAt": "2026-12-01T23:44:18+09:00",
+      "updatedAt": "2026-12-03T05:28:38+09:00",
       "source": {
         "tradersWeb": {
           "name": "トレーダーズ・ウェブ Market Flash",
@@ -4844,7 +4844,7 @@
           "url": "https://s.kabutan.jp/news/"
         }
       },
-      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-01",
+      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-03",
       "summary": {},
       "tradersWebHighlights": [],
       "gainers": [],
@@ -4933,20 +4933,20 @@
         "title": "東京市場 朝の寄り付き分析",
         "flag": "JP",
         "status": "東京寄り付きデータ取得済み",
-        "dataDate": "2026-12-02",
-        "updatedAt": "2026-12-02T00:54:32+09:00",
+        "dataDate": "2026-12-03",
+        "updatedAt": "2026-12-03T06:24:13+09:00",
         "source": "Yahoo Finance chart API（日経225・FX・CME参考先物） / Google Finance（TOPIX）",
         "metrics": [
           {
             "label": "TOPIX",
-            "value": "3,905.01",
-            "change": "+0.68%",
-            "note": "寄り値 3,865.82 / ギャップ -0.33% / 寄り後 +1.01%"
+            "value": "3,917.10",
+            "change": "+0.31%",
+            "note": "寄り値 3,926.08 / ギャップ +0.54% / 寄り後 -0.23%"
           },
           {
             "label": "日経225先物（CME参考）",
-            "value": "61,080.00",
-            "change": "+1.82%",
+            "value": "61,145.00",
+            "change": "-0.07%",
             "note": "CME参考値。大阪取引所先物とは別銘柄として表示"
           }
         ],
@@ -5076,7 +5076,7 @@
         "steps": [
           {
             "label": "東京市場",
-            "text": "2026-12-02 / 日経225先物（CME参考） 61,080.00 +1.82% / TOPIX 3,905.01 +0.68%"
+            "text": "2026-12-03 / 日経225先物（CME参考） 61,145.00 -0.07% / TOPIX 3,917.10 +0.31%"
           },
           {
             "label": "米国プレマーケット",
@@ -5084,13 +5084,13 @@
           },
           {
             "label": "米国通常市場（直近終値）",
-            "text": "S&P500 +114.71（+1.60%） / Nasdaq +543.70（+2.31%）"
+            "text": "S&P500 +2.55（+0.03%） / Nasdaq -135.25（-0.55%）"
           }
         ],
         "conclusion": "東京寄り付きと米国プレマーケットの方向が同じかを確認し、NY通常取引へ引き継がれるかを判定します。"
       }
     },
-    "sessionDataUpdatedAt": "2026-12-02T18:18:05+09:00",
+    "sessionDataUpdatedAt": "2026-12-03T06:24:14+09:00",
     "sourceStatus": "Google Sheetsから更新＋日経VI・日経バリュエーション自動連携",
     "sources": [
       {
