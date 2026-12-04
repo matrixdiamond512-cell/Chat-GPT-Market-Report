@@ -2098,23 +2098,135 @@
     "us": {
       "title": "米国市場（S&P500寄与度 推計・bp）",
       "flag": "US",
-      "status": "unavailable",
-      "freshness": "unavailable",
-      "dataDate": null,
-      "asOf": null,
-      "updatedAt": "2026-12-04T06:37:22+09:00",
-      "source": {
-        "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
-        "url": "https://www.slickcharts.com/sp500",
-        "basisDateUrl": "https://www.slickcharts.com/sp500/returns/details"
-      },
-      "error": "Slickcharts is not on the verified U.S. session: source=2026-12-02, expected=2026-12-03",
+      "status": "verified-estimate",
+      "freshness": "fresh",
+      "dataDate": "2026-12-03",
+      "asOf": "2026-12-03T16:00:00-04:00",
+      "updatedAt": "2026-12-04T19:49:13+09:00",
+      "source": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
+      "error": null,
       "unit": "bp",
       "official": false,
       "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
-      "validation": {},
-      "top": [],
-      "bottom": [],
+      "validation": {
+        "estimatedWeightedReturnPct": -0.8415,
+        "verifiedSP500ReturnPct": null,
+        "differencePt": null
+      },
+      "top": [
+        {
+          "rank": 1,
+          "symbol": "AAPL",
+          "name": "Apple Inc.（AAPL）",
+          "close": "348.24",
+          "change": "+0.40%",
+          "weight": "7.56%",
+          "contribution": "+3.02bp",
+          "contributionBps": 3.024,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 2,
+          "symbol": "LLY",
+          "name": "Eli Lilly & Co.（LLY）",
+          "close": "1,411.41",
+          "change": "+1.47%",
+          "weight": "1.88%",
+          "contribution": "+2.76bp",
+          "contributionBps": 2.7636,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 3,
+          "symbol": "WMT",
+          "name": "Walmart Inc. Common Stock（WMT）",
+          "close": "127.67",
+          "change": "+1.29%",
+          "weight": "1.51%",
+          "contribution": "+1.95bp",
+          "contributionBps": 1.9479,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 4,
+          "symbol": "V",
+          "name": "VISA Inc.（V）",
+          "close": "435.85",
+          "change": "+1.28%",
+          "weight": "1.21%",
+          "contribution": "+1.55bp",
+          "contributionBps": 1.5488,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 5,
+          "symbol": "BRK.B",
+          "name": "BERKSHIRE HATHAWAY Class B（BRK.B）",
+          "close": "578.85",
+          "change": "+0.76%",
+          "weight": "1.84%",
+          "contribution": "+1.40bp",
+          "contributionBps": 1.3984,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        }
+      ],
+      "bottom": [
+        {
+          "rank": 1,
+          "symbol": "NVDA",
+          "name": "Nvidia Corp（NVDA）",
+          "close": "144.78",
+          "change": "-3.84%",
+          "weight": "5.22%",
+          "contribution": "-20.04bp",
+          "contributionBps": -20.0448,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 2,
+          "symbol": "MSFT",
+          "name": "Microsoft Corp（MSFT）",
+          "close": "457.97",
+          "change": "-1.96%",
+          "weight": "5.08%",
+          "contribution": "-9.96bp",
+          "contributionBps": -9.9568,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 3,
+          "symbol": "AVGO",
+          "name": "Broadcom Inc. Common Stock（AVGO）",
+          "close": "330.46",
+          "change": "-3.96%",
+          "weight": "2.36%",
+          "contribution": "-9.35bp",
+          "contributionBps": -9.3456,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 4,
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices（AMD）",
+          "close": "460.16",
+          "change": "-6.17%",
+          "weight": "1.14%",
+          "contribution": "-7.03bp",
+          "contributionBps": -7.0338,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        },
+        {
+          "rank": 5,
+          "symbol": "MU",
+          "name": "Micron Technology, Inc.（MU）",
+          "close": "730.14",
+          "change": "-4.07%",
+          "weight": "1.24%",
+          "contribution": "-5.05bp",
+          "contributionBps": -5.0468,
+          "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-03。公式S&P寄与度ではない。"
+        }
+      ],
       "lastGood": null
     }
   },
@@ -2361,21 +2473,117 @@
     "us": {
       "title": "米国市場の大幅上昇・下落銘柄（S&P500構成銘柄）",
       "flag": "US",
-      "status": "unavailable",
-      "freshness": "unavailable",
-      "dataDate": null,
-      "asOf": null,
-      "updatedAt": "2026-12-04T06:37:22+09:00",
+      "status": "verified",
+      "freshness": "fresh",
+      "dataDate": "2026-12-03",
+      "asOf": "2026-12-03T16:00:00-04:00",
+      "updatedAt": "2026-12-04T19:49:13+09:00",
       "source": {
         "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
         "url": "https://www.slickcharts.com/sp500",
         "basisDateUrl": "https://www.slickcharts.com/sp500/returns/details"
       },
-      "error": "Slickcharts is not on the verified U.S. session: source=2026-12-02, expected=2026-12-03",
+      "error": null,
       "universe": "S&P 500 constituents",
-      "validation": {},
-      "gainers": [],
-      "losers": [],
+      "validation": {
+        "estimatedWeightedReturnPct": -0.8415,
+        "verifiedSP500ReturnPct": null,
+        "differencePt": null
+      },
+      "gainers": [
+        {
+          "rank": 1,
+          "symbol": "J",
+          "name": "Jacobs Solutions Inc.（J）",
+          "close": "162.76",
+          "dayChange": "+8.58",
+          "change": "+5.56%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 2,
+          "symbol": "ZBRA",
+          "name": "Zebra Technologies Corporation（ZBRA）",
+          "close": "346.24",
+          "dayChange": "+17.35",
+          "change": "+5.28%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 3,
+          "symbol": "HSIC",
+          "name": "Henry Schein Inc（HSIC）",
+          "close": "87.16",
+          "dayChange": "+3.21",
+          "change": "+3.82%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 4,
+          "symbol": "NSC",
+          "name": "Norfolk Southern Corp.（NSC）",
+          "close": "349.69",
+          "dayChange": "+11.49",
+          "change": "+3.40%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 5,
+          "symbol": "MRSH",
+          "name": "Marsh（MRSH）",
+          "close": "219.6",
+          "dayChange": "+6.13",
+          "change": "+2.87%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        }
+      ],
+      "losers": [
+        {
+          "rank": 1,
+          "symbol": "VEEV",
+          "name": "Veeva Systems Inc.（VEEV）",
+          "close": "247.04",
+          "dayChange": "-20.44",
+          "change": "-7.64%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 2,
+          "symbol": "LITE",
+          "name": "Lumentum Holdings Inc. Common Stock（LITE）",
+          "close": "574.65",
+          "dayChange": "-37.99",
+          "change": "-6.20%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 3,
+          "symbol": "AMD",
+          "name": "Advanced Micro Devices（AMD）",
+          "close": "460.16",
+          "dayChange": "-30.27",
+          "change": "-6.17%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 4,
+          "symbol": "COHR",
+          "name": "Coherent Corp.（COHR）",
+          "close": "253.41",
+          "dayChange": "-16.63",
+          "change": "-6.16%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        },
+        {
+          "rank": 5,
+          "symbol": "BE",
+          "name": "Bloom Energy Corporation（BE）",
+          "close": "213.39",
+          "dayChange": "-13.79",
+          "change": "-6.07%",
+          "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-03。材料要因は別途ニュース確認。"
+        }
+      ],
       "lastGood": null
     },
     "japan": {
