@@ -1,7 +1,7 @@
 {
   "schemaVersion": "3.2.0",
   "pageId": "usdjpy-supply-demand",
-  "generatedAt": "2026-12-04T06:08:50+09:00",
+  "generatedAt": "2026-12-04T19:47:41+09:00",
   "mode": "integrated-realistic",
   "sourceStatus": {
     "tradersWebFx": "confirmed",
@@ -11,77 +11,77 @@
   "tradersWebFx": {
     "name": "トレーダーズ・ウェブFX 無料ページ",
     "url": "https://www.traderswebfx.jp/order/currency/USDJPY",
-    "sourceUpdatedAt": "2026-12-03T06:08:00+09:00",
-    "checkedAt": "2026-12-04T06:08:51+09:00",
+    "sourceUpdatedAt": "2026-12-04T06:08:00+09:00",
+    "checkedAt": "2026-12-04T19:47:42+09:00",
     "status": "confirmed",
     "pageConfirmed": true,
     "publicScope": "一般公開はUSD/JPYの直近情報",
     "redistributionMode": "key-levels-excerpt-with-attribution",
     "note": "無料公開データから需給判断に必要な主要水準のみ抜粋し、基準日時と出典を明示する。",
-    "sourceDate": "2026-12-03",
+    "sourceDate": "2026-12-04",
     "sourceTime": "06:08",
-    "freshness": "previous-session",
-    "ageHours": 24.0,
+    "freshness": "today",
+    "ageHours": 13.7,
     "keyLevels": {
-      "referenceSpot": "160.82",
-      "referenceSpotDescription": "12/3 06:04現在（高値161.48円 - 安値160.43円）",
+      "referenceSpot": "160.87",
+      "referenceSpotDescription": "12/4 06:00現在（高値161.05円 - 安値160.19円）",
       "sellOrders": [
         {
-          "price": "161.50",
+          "price": "161.10",
           "description": "売り小さめ・ストップロス買いやや小さめ"
         },
         {
-          "price": "161.60",
-          "description": "売りやや小さめ・ストップロス買い小さめ"
+          "price": "161.20-30",
+          "description": "売りやや小さめ"
         }
       ],
       "buyOrders": [
         {
-          "price": "160.50",
-          "description": "買い小さめ"
+          "price": "160.00",
+          "description": "買い、OP4・8・10日NYカット"
         },
         {
-          "price": "160.40",
-          "description": "買いやや小さめ・ストップロス売りやや小さめ"
+          "price": "159.80",
+          "description": "買い小さめ"
         }
       ],
       "stops": [
         {
-          "price": "160.40",
-          "description": "買いやや小さめ・ストップロス売りやや小さめ"
+          "price": "161.10",
+          "description": "売り小さめ・ストップロス買いやや小さめ"
         },
         {
-          "price": "161.50",
+          "price": "161.40",
           "description": "売り小さめ・ストップロス買いやや小さめ"
         }
       ],
       "nyCutOptions": [
         {
-          "price": "161.00",
-          "description": "OP3日NYカット"
+          "price": "160.75",
+          "description": "OP10日NYカット"
         },
         {
-          "price": "160.25",
-          "description": "OP3日NYカット大きめ"
+          "price": "161.00",
+          "description": "OP8日NYカット/OP4日NYカット大きめ"
         },
         {
           "price": "160.00",
-          "description": "買い、OP3・4・8日NYカット"
+          "description": "買い、OP4・8・10日NYカット"
         }
       ],
       "optionAnalysis": {
         "status": "calculated",
         "headline": "上下のNYカットに挟まれ、カット前はレンジ化しやすい",
         "summary": "NYカットは方向を保証せず、カット時刻までは吸着、その後は反動が出る可能性を注文・ストップとの重複で評価します。",
-        "nearestPrice": "161.00",
-        "nearestDistancePips": 18,
+        "nearestPrice": "160.75",
+        "nearestDistancePips": 12,
         "points": [
-          "最接近は161.00円（現在値から上へ約18pips、通常規模）。NYカット接近時は同水準へ値が寄る動きと、通過後の反動に注意。",
+          "最接近は160.75円（現在値から下へ約12pips、通常規模）。NYカット接近時は同水準へ値が寄る動きと、通過後の反動に注意。",
           "160.00円はNYカットと買い注文が重複。カット前後は下値を支えやすい水準。",
           "複数期日のNYカットが同一水準に重なるため、単一期日より意識されやすい価格帯があります。"
         ]
       },
-      "extractedRowCount": 23,
+      "extractedRowCount": 19,
       "displayMode": "key-levels-excerpt"
     }
   },
@@ -524,7 +524,7 @@
     "judgement": "円買い越し拡大",
     "judgementSub": "USD/JPYの下押し圧力",
     "priceStatus": "available",
-    "checkedAt": "2026-12-04T06:08:50+09:00",
+    "checkedAt": "2026-12-04T19:47:41+09:00",
     "comment": "円買い越し拡大。円先物のNetは+139,718枚、前週比+23,401枚。USD/JPY価格線と合わせ、ポジション変化が価格に追随しているか、先行しているかを確認する。",
     "verifiedPoints": 52,
     "priceVerifiedPoints": 52,
@@ -537,12 +537,12 @@
       "verificationStatus": "verified"
     },
     "ratesBonds": {
-      "generatedAt": "2026-12-03T22:54:09+09:00",
+      "generatedAt": "2026-12-04T12:37:17+09:00",
       "asOfDate": "2026-12-03",
       "status": "confirmed"
     },
     "usdJpyVolume": {
-      "generatedAt": "2026-12-04T01:02:37+09:00",
+      "generatedAt": "2026-12-04T16:32:46+09:00",
       "targetDate": "2026-12-02",
       "publicationDate": "2026-12-03",
       "status": "ok"
