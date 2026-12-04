@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-03T18:09:38+09:00",
-  "publishedAt": "2026-12-03T18:09:38+09:00",
-  "dataAsOf": "2026-12-03T18:09:38+09:00",
+  "generatedAt": "2026-12-04T15:58:11+09:00",
+  "publishedAt": "2026-12-04T15:58:11+09:00",
+  "dataAsOf": "2026-12-04T15:58:11+09:00",
   "timezone": "Asia/Tokyo",
   "status": "ok",
   "isStale": false,
@@ -20,7 +20,7 @@
       "name": "TradingView Economic Calendar",
       "url": "https://www.tradingview.com/economic-calendar/",
       "status": "ok",
-      "note": "実績値を7件照合。生データは公開保存しません。"
+      "note": "実績値を8件照合。生データは公開保存しません。"
     },
     {
       "id": "official_source_map",
@@ -37,7 +37,7 @@
       "id": "event_result_repair",
       "name": "重要イベント実績値の補完取得",
       "status": "ok",
-      "note": "代替カレンダー照合 0件、公式PDF補完 0件、取得不能理由明記 1件。"
+      "note": "代替カレンダー照合 0件、公式PDF補完 0件、取得不能理由明記 2件。"
     },
     {
       "id": "weekly_claims_validation",
@@ -68,11 +68,11 @@
       "importanceLabel": "高",
       "forecast": "54.6",
       "previous": "54.5",
-      "actual": "",
+      "actual": "55.8",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を上回る",
+      "resultExplanation": "実績 55.8 は予想 54.6 に対して市場予想を上回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -275,8 +275,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を上回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -294,7 +294,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-03T18:09:38+09:00"
+      "updatedAt": "2026-12-04T15:58:11+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Institute for Supply Management",
+        "url": "https://www.ismworld.org"
+      },
+      "resultSavedAt": "2026-12-04T15:58:11+09:00"
     },
     {
       "id": "event-92a5c3e2566b4e",
@@ -541,7 +547,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-03T18:09:38+09:00"
+      "updatedAt": "2026-12-04T15:58:11+09:00"
     },
     {
       "id": "event-09c5d3089bf8ec",
@@ -788,7 +794,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-03T18:09:38+09:00"
+      "updatedAt": "2026-12-04T15:58:11+09:00"
     },
     {
       "id": "event-1e6aaf21d8e42d",
@@ -1035,7 +1041,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-03T18:09:38+09:00"
+      "updatedAt": "2026-12-04T15:58:11+09:00"
     },
     {
       "id": "event-8b0fd7386696ac",
@@ -1282,7 +1288,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-03T18:09:38+09:00"
+      "updatedAt": "2026-12-04T15:58:11+09:00"
     },
     {
       "id": "event-e5c34549dce5d9",
@@ -1529,7 +1535,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-03T18:09:38+09:00"
+      "updatedAt": "2026-12-04T15:58:11+09:00"
     }
   ]
 }
