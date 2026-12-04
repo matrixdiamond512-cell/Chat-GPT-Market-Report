@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-04T15:58:11+09:00",
-  "publishedAt": "2026-12-04T15:58:11+09:00",
-  "dataAsOf": "2026-12-04T15:58:11+09:00",
+  "generatedAt": "2026-12-05T00:48:59+09:00",
+  "publishedAt": "2026-12-05T00:48:59+09:00",
+  "dataAsOf": "2026-12-05T00:48:59+09:00",
   "timezone": "Asia/Tokyo",
   "status": "ok",
   "isStale": false,
@@ -20,7 +20,7 @@
       "name": "TradingView Economic Calendar",
       "url": "https://www.tradingview.com/economic-calendar/",
       "status": "ok",
-      "note": "実績値を8件照合。生データは公開保存しません。"
+      "note": "実績値を15件照合。生データは公開保存しません。"
     },
     {
       "id": "official_source_map",
@@ -37,7 +37,7 @@
       "id": "event_result_repair",
       "name": "重要イベント実績値の補完取得",
       "status": "ok",
-      "note": "代替カレンダー照合 0件、公式PDF補完 0件、取得不能理由明記 2件。"
+      "note": "代替カレンダー照合 0件、公式PDF補完 0件、取得不能理由明記 1件。"
     },
     {
       "id": "weekly_claims_validation",
@@ -294,13 +294,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-04T15:58:11+09:00",
+      "updatedAt": "2026-12-05T00:48:59+09:00",
+      "resultSavedAt": "2026-12-05T00:48:59+09:00",
       "resultSource": {
         "id": "tradingview_economic_calendar",
         "name": "Institute for Supply Management",
         "url": "https://www.ismworld.org"
-      },
-      "resultSavedAt": "2026-12-04T15:58:11+09:00"
+      }
     },
     {
       "id": "event-92a5c3e2566b4e",
@@ -321,11 +321,11 @@
       "importanceLabel": "高",
       "forecast": "19.2K",
       "previous": "-4.7K",
-      "actual": "",
+      "actual": "23.9K",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を上回る",
+      "resultExplanation": "実績 23.9K は予想 19.2K に対して市場予想を上回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -528,8 +528,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を上回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -547,7 +547,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-04T15:58:11+09:00"
+      "updatedAt": "2026-12-05T00:48:59+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Statistics Canada",
+        "url": "https://www.statcan.gc.ca"
+      },
+      "resultSavedAt": "2026-12-05T00:48:59+09:00"
     },
     {
       "id": "event-09c5d3089bf8ec",
@@ -568,11 +574,11 @@
       "importanceLabel": "高",
       "forecast": "6.7%",
       "previous": "6.7%",
-      "actual": "",
+      "actual": "6.4%",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を下回る",
+      "resultExplanation": "実績 6.4% は予想 6.7% に対して市場予想を下回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -775,8 +781,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を下回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -794,7 +800,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-04T15:58:11+09:00"
+      "updatedAt": "2026-12-05T00:48:59+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Statistics Canada",
+        "url": "http://www.statcan.gc.ca"
+      },
+      "resultSavedAt": "2026-12-05T00:48:59+09:00"
     },
     {
       "id": "event-1e6aaf21d8e42d",
@@ -815,11 +827,11 @@
       "importanceLabel": "高",
       "forecast": "4.1%",
       "previous": "4.1%",
-      "actual": "",
+      "actual": "4%",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を下回る",
+      "resultExplanation": "実績 4% は予想 4.1% に対して市場予想を下回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -1022,8 +1034,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を下回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -1041,7 +1053,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-04T15:58:11+09:00"
+      "updatedAt": "2026-12-05T00:48:59+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Bureau of Labour Statistics",
+        "url": "http://www.bls.gov/"
+      },
+      "resultSavedAt": "2026-12-05T00:48:59+09:00"
     },
     {
       "id": "event-8b0fd7386696ac",
@@ -1062,11 +1080,11 @@
       "importanceLabel": "高",
       "forecast": "0.3%",
       "previous": "0.4%",
-      "actual": "",
+      "actual": "0.2%",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を下回る",
+      "resultExplanation": "実績 0.2% は予想 0.3% に対して市場予想を下回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -1269,8 +1287,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を下回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -1288,7 +1306,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-04T15:58:11+09:00"
+      "updatedAt": "2026-12-05T00:48:59+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Bureau of Labour Statistics",
+        "url": "https://www.bls.gov"
+      },
+      "resultSavedAt": "2026-12-05T00:48:59+09:00"
     },
     {
       "id": "event-e5c34549dce5d9",
@@ -1309,11 +1333,11 @@
       "importanceLabel": "高",
       "forecast": "92K",
       "previous": "165K",
-      "actual": "",
+      "actual": "0.004K",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を下回る",
+      "resultExplanation": "実績 0.004K は予想 92K に対して市場予想を下回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -1516,8 +1540,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を下回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -1535,7 +1559,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-11-29T18:13:44+09:00",
-      "updatedAt": "2026-12-04T15:58:11+09:00"
+      "updatedAt": "2026-12-05T00:48:59+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Bureau of Labour Statistics",
+        "url": "http://www.bls.gov/"
+      },
+      "resultSavedAt": "2026-12-05T00:48:59+09:00"
     }
   ]
 }
