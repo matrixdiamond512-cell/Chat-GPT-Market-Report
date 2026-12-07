@@ -1,12 +1,12 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-07T18:44:05+09:00",
+  "generatedAt": "2026-12-08T08:22:12+09:00",
   "publishedAt": "2026-12-07T18:44:05+09:00",
   "dataAsOf": "2026-12-07T18:44:05+09:00",
   "timezone": "Asia/Tokyo",
-  "status": "ok",
-  "isStale": false,
+  "status": "stale",
+  "isStale": true,
   "sources": [
     {
       "id": "forex_factory_weekly",
@@ -46,7 +46,13 @@
       "note": "公式PDFで訂正・検証 0件、誤照合値を除外 0件。 PDF取得エラー: HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "code": "SOURCE_FETCH_FAILED",
+      "message": "calendar fetch failed after 3 attempts: HTTP Error 429: Too Many Requests",
+      "at": "2026-12-08T08:22:12+09:00"
+    }
+  ],
   "date": "2026-12-07",
   "events": [
     {
@@ -294,7 +300,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultExpected": false,
       "resultType": "qualitative",
       "resultSource": {
@@ -321,13 +327,13 @@
       "ffImportance": 3,
       "importance": 3,
       "importanceLabel": "高",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
+      "forecast": "数値発表なし",
+      "previous": "数値発表なし",
+      "actual": "数値発表なし（発言イベント）",
       "revised": "",
       "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultExplanation": "数値の実績値が発表されるイベントではありません。発言内容と、金利・為替・株価指数先物の反応を確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -528,8 +534,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "発言イベント終了",
+        "reaction": "発言内容と市場反応を確認",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -547,9 +553,15 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-07T18:44:05+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultExpected": false,
-      "resultType": "qualitative"
+      "resultType": "qualitative",
+      "resultSource": {
+        "id": "ecb",
+        "name": "ECB monetary policy calendar",
+        "url": "https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html"
+      },
+      "resultSavedAt": "2026-12-08T08:22:17+09:00"
     }
   ]
 }

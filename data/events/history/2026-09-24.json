@@ -1,12 +1,12 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-07T18:44:05+09:00",
+  "generatedAt": "2026-12-08T08:22:12+09:00",
   "publishedAt": "2026-12-07T18:44:05+09:00",
   "dataAsOf": "2026-12-07T18:44:05+09:00",
   "timezone": "Asia/Tokyo",
-  "status": "ok",
-  "isStale": false,
+  "status": "stale",
+  "isStale": true,
   "sources": [
     {
       "id": "forex_factory_weekly",
@@ -46,7 +46,13 @@
       "note": "公式PDFで訂正・検証 0件、誤照合値を除外 0件。 PDF取得エラー: HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "code": "SOURCE_FETCH_FAILED",
+      "message": "calendar fetch failed after 3 attempts: HTTP Error 429: Too Many Requests",
+      "at": "2026-12-08T08:22:12+09:00"
+    }
+  ],
   "date": "2026-09-24",
   "events": [
     {
@@ -294,7 +300,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-09-23T13:57:50+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultSource": {
         "id": "federal_reserve",
         "name": "Federal Reserve FOMC calendar",
@@ -1810,7 +1816,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-09-20T15:55:41+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultSource": {
         "id": "federal_reserve",
         "name": "Federal Reserve FOMC calendar",
@@ -2065,7 +2071,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-09-22T07:16:38+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultSource": {
         "id": "federal_reserve",
         "name": "Federal Reserve FOMC calendar",
@@ -3082,7 +3088,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-09-20T15:55:41+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultSource": {
         "id": "federal_reserve",
         "name": "Federal Reserve FOMC calendar",
@@ -3337,7 +3343,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-09-20T15:55:41+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultSource": {
         "id": "federal_reserve",
         "name": "Federal Reserve FOMC calendar",
@@ -3592,7 +3598,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-09-24T23:23:08+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultSource": {
         "id": "forex_factory",
         "name": "Forex Factory Economic Calendar",

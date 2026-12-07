@@ -1,12 +1,12 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-07T18:44:05+09:00",
+  "generatedAt": "2026-12-08T08:22:12+09:00",
   "publishedAt": "2026-12-07T18:44:05+09:00",
   "dataAsOf": "2026-12-07T18:44:05+09:00",
   "timezone": "Asia/Tokyo",
-  "status": "ok",
-  "isStale": false,
+  "status": "stale",
+  "isStale": true,
   "sources": [
     {
       "id": "forex_factory_weekly",
@@ -46,7 +46,13 @@
       "note": "公式PDFで訂正・検証 0件、誤照合値を除外 0件。 PDF取得エラー: HTTPError: HTTP Error 403: Forbidden"
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "code": "SOURCE_FETCH_FAILED",
+      "message": "calendar fetch failed after 3 attempts: HTTP Error 429: Too Many Requests",
+      "at": "2026-12-08T08:22:12+09:00"
+    }
+  ],
   "date": "2026-08-09",
   "events": [
     {
@@ -294,7 +300,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-08-05T23:03:06+09:00",
-      "updatedAt": "2026-12-07T18:44:06+09:00",
+      "updatedAt": "2026-12-08T08:22:17+09:00",
       "resultSource": {
         "id": "federal_reserve",
         "name": "Federal Reserve FOMC calendar",
