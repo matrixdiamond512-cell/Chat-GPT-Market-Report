@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "pageId": "usdjpy-supply-demand-archive",
   "reportDate": "2026-12-08",
-  "generatedAt": "2026-12-08T04:42:31+09:00",
+  "generatedAt": "2026-12-08T06:38:31+09:00",
   "market": {
     "schemaVersion": "1.1.0",
     "generatedAt": "2026-12-07T20:25:17+09:00",
@@ -75,12 +75,12 @@
   "rates": {
     "schemaVersion": "2.0.0",
     "pageId": "rates-bonds",
-    "generatedAt": "2026-12-07T21:11:53+09:00",
+    "generatedAt": "2026-12-08T05:16:12+09:00",
     "meta": {
       "page": "rates-bonds",
       "asOfDate": "2026-12-07",
       "asOfTime": "各市場の公表時点",
-      "updatedAt": "2026-12-07T21:11:53+09:00",
+      "updatedAt": "2026-12-08T05:16:12+09:00",
       "status": "confirmed",
       "sourceStatus": "自動取得",
       "isStale": false,
@@ -3942,7 +3942,7 @@
   "config": {
     "schemaVersion": "3.2.0",
     "pageId": "usdjpy-supply-demand",
-    "generatedAt": "2026-12-08T04:42:31+09:00",
+    "generatedAt": "2026-12-08T06:38:31+09:00",
     "mode": "integrated-realistic",
     "sourceStatus": {
       "tradersWebFx": "confirmed",
@@ -3952,77 +3952,77 @@
     "tradersWebFx": {
       "name": "トレーダーズ・ウェブFX 無料ページ",
       "url": "https://www.traderswebfx.jp/order/currency/USDJPY",
-      "sourceUpdatedAt": "2026-12-07T06:38:00+09:00",
-      "checkedAt": "2026-12-08T04:42:33+09:00",
+      "sourceUpdatedAt": "2026-12-08T06:00:00+09:00",
+      "checkedAt": "2026-12-08T06:38:32+09:00",
       "status": "confirmed",
       "pageConfirmed": true,
       "publicScope": "一般公開はUSD/JPYの直近情報",
       "redistributionMode": "key-levels-excerpt-with-attribution",
       "note": "無料公開データから需給判断に必要な主要水準のみ抜粋し、基準日時と出典を明示する。",
-      "sourceDate": "2026-12-07",
-      "sourceTime": "06:38",
-      "freshness": "previous-session",
-      "ageHours": 22.1,
+      "sourceDate": "2026-12-08",
+      "sourceTime": "06:00",
+      "freshness": "today",
+      "ageHours": 0.6,
       "keyLevels": {
-        "referenceSpot": "160.69",
-        "referenceSpotDescription": "12/7 06:33現在（高値160.70円 - 安値160.68円）",
+        "referenceSpot": "160.36",
+        "referenceSpotDescription": "12/8 05:59現在（高値160.98円 - 安値160.22円）",
         "sellOrders": [
           {
-            "price": "161.30-40",
-            "description": "売りやや小さめ"
+            "price": "160.50",
+            "description": "売り小さめ・ストップロス買いやや小さめ"
           },
           {
-            "price": "161.50",
-            "description": "売り・超えるとストップロス買い"
+            "price": "160.90",
+            "description": "売りやや小さめ・ストップロス買い小さめ"
           }
         ],
         "buyOrders": [
           {
-            "price": "160.30",
-            "description": "買い小さめ"
+            "price": "160.20",
+            "description": "買いやや小さめ・割り込むとストップロス売り"
           },
           {
-            "price": "160.20",
-            "description": "買いやや小さめ・ストップロス売り小さめ"
+            "price": "160.10",
+            "description": "買いやや小さめ・ストップロス売りやや小さめ"
           }
         ],
         "stops": [
           {
-            "price": "160.20",
-            "description": "買いやや小さめ・ストップロス売り小さめ"
+            "price": "160.50",
+            "description": "売り小さめ・ストップロス買いやや小さめ"
           },
           {
-            "price": "161.50",
-            "description": "売り・超えるとストップロス買い"
+            "price": "160.20",
+            "description": "買いやや小さめ・割り込むとストップロス売り"
           }
         ],
         "nyCutOptions": [
           {
-            "price": "160.75",
+            "price": "160.25",
             "description": "OP10日NYカット"
           },
           {
-            "price": "160.50",
-            "description": "OP7日NYカット"
+            "price": "160.00",
+            "description": "買い、OP8・10日NYカット/OP11日NYカット大きめ"
           },
           {
-            "price": "161.00",
-            "description": "OP7・8日NYカット大きめ/OP11日NYカット"
+            "price": "160.75",
+            "description": "OP10日NYカット"
           }
         ],
         "optionAnalysis": {
           "status": "calculated",
           "headline": "上下のNYカットに挟まれ、カット前はレンジ化しやすい",
           "summary": "NYカットは方向を保証せず、カット時刻までは吸着、その後は反動が出る可能性を注文・ストップとの重複で評価します。",
-          "nearestPrice": "160.75",
-          "nearestDistancePips": 6,
+          "nearestPrice": "160.25",
+          "nearestDistancePips": 11,
           "points": [
-            "最接近は160.75円（現在値から上へ約6pips、通常規模）。NYカット接近時は同水準へ値が寄る動きと、通過後の反動に注意。",
+            "最接近は160.25円（現在値から下へ約11pips、通常規模）。NYカット接近時は同水準へ値が寄る動きと、通過後の反動に注意。",
             "160.00円はNYカットと買い注文が重複。カット前後は下値を支えやすい水準。",
             "複数期日のNYカットが同一水準に重なるため、単一期日より意識されやすい価格帯があります。"
           ]
         },
-        "extractedRowCount": 28,
+        "extractedRowCount": 25,
         "displayMode": "key-levels-excerpt"
       }
     },
@@ -4465,7 +4465,7 @@
       "judgement": "円買い越し縮小",
       "judgementSub": "円買い圧力が弱まる方向",
       "priceStatus": "available",
-      "checkedAt": "2026-12-08T04:42:31+09:00",
+      "checkedAt": "2026-12-08T06:38:31+09:00",
       "comment": "円買い越し縮小。円先物のNetは+90,615枚、前週比-49,103枚。USD/JPY価格線と合わせ、ポジション変化が価格に追随しているか、先行しているかを確認する。",
       "verifiedPoints": 52,
       "priceVerifiedPoints": 52,
@@ -4478,7 +4478,7 @@
         "verificationStatus": "verified"
       },
       "ratesBonds": {
-        "generatedAt": "2026-12-07T21:11:53+09:00",
+        "generatedAt": "2026-12-08T05:16:12+09:00",
         "asOfDate": "2026-12-07",
         "status": "confirmed"
       },
@@ -4505,7 +4505,7 @@
   "flow": {
     "schemaVersion": "1.0.0",
     "pageId": "usdjpy-flow-summary",
-    "generatedAt": "2026-12-08T04:42:33+09:00",
+    "generatedAt": "2026-12-08T06:38:32+09:00",
     "status": "ok",
     "realDemand": {
       "score": null,
@@ -4552,7 +4552,7 @@
           "score": 0.0,
           "status": "verified",
           "asOf": "2026-12-08",
-          "updatedAt": "2026-12-08T04:42:33+09:00",
+          "updatedAt": "2026-12-08T06:38:32+09:00",
           "valueText": "非該当",
           "sourceName": "",
           "sourceUrl": "",
@@ -4566,7 +4566,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-08T04:42:33+09:00",
+          "updatedAt": "2026-12-08T06:38:32+09:00",
           "valueText": "対外－対内ネット +7,528億円。企業の当日実額ではなく週次資本フロー代理（為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -4580,7 +4580,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-06",
-          "updatedAt": "2026-12-08T04:42:33+09:00",
+          "updatedAt": "2026-12-08T06:38:32+09:00",
           "valueText": "輸出 10.93兆円／輸入 11.34兆円／収支 -4099億円（構造要因）",
           "sourceName": "財務省 貿易統計",
           "sourceUrl": "https://www.customs.go.jp/toukei/shinbun/trade-st/2026/2026065.pdf",
@@ -4594,7 +4594,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-08T04:42:33+09:00",
+          "updatedAt": "2026-12-08T06:38:32+09:00",
           "valueText": "合計 +6,262億円（取得超は外貨需要候補、為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -4608,7 +4608,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-08T04:42:33+09:00",
+          "updatedAt": "2026-12-08T06:38:32+09:00",
           "valueText": "合計 -1,266億円（取得超は円需要候補、為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -4622,7 +4622,7 @@
           "score": 0.0,
           "status": "verified",
           "asOf": "2026-12-08",
-          "updatedAt": "2026-12-08T04:42:33+09:00",
+          "updatedAt": "2026-12-08T06:38:32+09:00",
           "valueText": "月末非該当",
           "sourceName": "",
           "sourceUrl": "",
@@ -4631,7 +4631,7 @@
       ]
     },
     "speculative": {
-      "score": 0.0,
+      "score": 1.0,
       "judgement": "中立",
       "verifiedCount": 5,
       "confirmedCount": 5,
@@ -4645,7 +4645,7 @@
           "score": 1.0,
           "status": "verified",
           "asOf": "2026-12-01",
-          "updatedAt": "2026-12-08T04:42:31+09:00",
+          "updatedAt": "2026-12-08T06:38:31+09:00",
           "valueText": "円Net前週比 -49,103枚（USD/JPY方向へ符号反転）／基準日から7日",
           "sourceName": "CFTC Commitments of Traders - Japanese Yen",
           "sourceUrl": "https://www.cftc.gov/dea/newcot/deafut.txt",
@@ -4658,8 +4658,8 @@
           "direction": "neutral",
           "score": 0.0,
           "status": "verified",
-          "asOf": "2026-12-07",
-          "updatedAt": "2026-12-07T06:38:00+09:00",
+          "asOf": "2026-12-08",
+          "updatedAt": "2026-12-08T06:00:00+09:00",
           "valueText": "買い注文帯 2／売り注文帯 2（潜在需給）",
           "sourceName": "Traders Web FX",
           "sourceUrl": "https://www.traderswebfx.jp/order/currency/USDJPY",
@@ -4672,8 +4672,8 @@
           "direction": "neutral",
           "score": 0.0,
           "status": "verified",
-          "asOf": "2026-12-07",
-          "updatedAt": "2026-12-07T06:38:00+09:00",
+          "asOf": "2026-12-08",
+          "updatedAt": "2026-12-08T06:00:00+09:00",
           "valueText": "トリガー候補 2件（現方向への加点なし）",
           "sourceName": "Traders Web FX",
           "sourceUrl": "https://www.traderswebfx.jp/order/currency/USDJPY",
@@ -4686,8 +4686,8 @@
           "direction": "neutral",
           "score": 0.0,
           "status": "verified",
-          "asOf": "2026-12-07",
-          "updatedAt": "2026-12-07T06:38:00+09:00",
+          "asOf": "2026-12-08",
+          "updatedAt": "2026-12-08T06:00:00+09:00",
           "valueText": "上下のNYカットに挟まれ、カット前はレンジ化しやすい",
           "sourceName": "Traders Web FX",
           "sourceUrl": "https://www.traderswebfx.jp/order/currency/USDJPY",
@@ -4697,12 +4697,12 @@
           "id": "short_reaction",
           "name": "金利差と短期価格反応",
           "category": "speculative",
-          "direction": "usd_sell",
-          "score": -1.0,
+          "direction": "neutral",
+          "score": 0.0,
           "status": "calculated",
           "asOf": "2026-12-07T20:25:25+09:00",
           "updatedAt": "2026-12-07T20:25:26+09:00",
-          "valueText": "USD/JPY -0.39%／米日2年金利変化差 -0.7bp（同時反応の代理、因果断定なし）",
+          "valueText": "USD/JPY -0.39%／米日2年金利変化差 -0.2bp（同時反応の代理、因果断定なし）",
           "sourceName": "市場価格・金利データ統合",
           "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
           "frequency": "daily proxy"
@@ -4719,9 +4719,9 @@
     },
     "previous": {
       "realDemand": null,
-      "speculative": 1.0,
+      "speculative": 0.0,
       "combined": null,
-      "generatedAt": "2026-12-07T11:51:24+09:00"
+      "generatedAt": "2026-12-08T04:42:33+09:00"
     },
     "officialFlows": {
       "trade": {
