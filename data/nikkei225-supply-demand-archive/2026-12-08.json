@@ -2,12 +2,12 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-08",
-  "generatedAt": "2026-12-08T09:51:49+09:00",
+  "generatedAt": "2026-12-08T16:21:16+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-08T09:51:49+09:00",
+    "generatedAt": "2026-12-08T16:21:16+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
@@ -16,7 +16,7 @@
       "value": 59623.36,
       "asOfDate": "2026-12-07",
       "status": "verified",
-      "fetchedAt": "2026-12-08T09:51:49+09:00"
+      "fetchedAt": "2026-12-08T16:21:16+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -35,7 +35,7 @@
       "volumeChangePercent": null,
       "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-08T09:49:58+09:00",
+      "fetchedAt": "2026-12-08T16:19:18+09:00",
       "previousOpenInterest": 199956,
       "miniPreviousOpenInterest": 303637,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261207open_interest.xlsx"
@@ -55,24 +55,24 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-08T09:51:40+09:00",
+      "fetchedAt": "2026-12-08T16:21:07+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
       "sourceName": "JPX 裁定取引の状況",
       "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/",
       "comment": "裁定買い・売りポジションはJPXの全取引参加者報告合計。前々営業日データとして鮮度を分離表示。",
-      "asOfDate": "2026-12-03",
-      "sellBalance": 4726,
-      "buyBalance": 1176486,
-      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/t13vrt000002r0z3-att/261203.pdf",
-      "sellChange": 331,
-      "buyChange": 10347,
+      "asOfDate": "2026-12-04",
+      "sellBalance": 6831,
+      "buyBalance": 1145969,
+      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/t13vrt000002r3se-att/261204.pdf",
+      "sellChange": 2105,
+      "buyChange": -30517,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-08T09:49:55+09:00",
-      "lastSuccessAt": "2026-12-08T09:49:55+09:00",
-      "fetchedAt": "2026-12-08T09:49:55+09:00",
+      "lastAttemptAt": "2026-12-08T16:19:14+09:00",
+      "lastSuccessAt": "2026-12-08T16:19:14+09:00",
+      "fetchedAt": "2026-12-08T16:19:14+09:00",
       "error": null
     },
     "options": {
@@ -87,7 +87,7 @@
       "asOfDate": "2026-12-08",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-08T09:51:49+09:00",
+      "fetchedAt": "2026-12-08T16:21:16+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
@@ -163,7 +163,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261207_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-08T09:51:42+09:00"
+      "fetchedAt": "2026-12-08T16:21:09+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-08T09:51:40+09:00"
+      "fetchedAt": "2026-12-08T16:21:06+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,7 +890,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261204_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-08T09:51:43+09:00"
+      "fetchedAt": "2026-12-08T16:21:10+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
@@ -930,7 +930,7 @@
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-08T09:49:57+09:00"
+      "fetchedAt": "2026-12-08T16:19:17+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -991,16 +991,16 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-08T09:49:58+09:00",
+      "fetchedAt": "2026-12-08T16:19:18+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
-      "overall": "やや買い優勢",
+      "overall": "中立",
       "shortTerm": "強気（新規買い）",
-      "arbitrage": "強い",
+      "arbitrage": "やや弱い",
       "options": "SQ日程のみ確認済み",
       "foreign": "現物売り・先物買い",
-      "reason": "短期先物=強気（新規買い）、裁定=強い、オプション=中立（SQ日程のみ）、海外投資家=現物売り・先物買い。各データの鮮度を分離して判定。",
+      "reason": "短期先物=強気（新規買い）、裁定=やや弱い、オプション=中立（SQ日程のみ）、海外投資家=現物売り・先物買い。各データの鮮度を分離して判定。",
       "comment": "価格×建玉を中心に、裁定・オプション・海外投資家を補助線として重ねます。"
     },
     "watchpoints": [
@@ -1287,7 +1287,7 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202612.xlsx",
-      "fetchedAt": "2026-12-08T09:51:47+09:00",
+      "fetchedAt": "2026-12-08T16:21:14+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1299,7 +1299,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261207open_interest.xlsx",
-        "capturedAt": "2026-12-08T09:51:46+09:00",
+        "capturedAt": "2026-12-08T16:21:13+09:00",
         "status": "verified"
       }
     ],
@@ -1316,7 +1316,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-08T09:51:55+09:00",
+      "fetchedAt": "2026-12-08T16:21:17+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -2352,7 +2352,7 @@
       {
         "title": "需給・ポジション",
         "items": [
-          "日本：値上がり/値下がり 1141 / 374、東証プライム売買代金 8.68 兆円。",
+          "日本：値上がり/値下がり 619 / 877、東証プライム売買代金 8.03 兆円。",
           "海外投資家動向（週次）：-2,749.34億円。",
           "米国：NYSE 1,032 / 1,013、NASDAQ 1,255 / 1,950で下落優勢。"
         ]
@@ -2360,7 +2360,7 @@
       {
         "title": "フロー判断",
         "items": [
-          "日本：TOPIX +68.35（+1.74%）に対し、グロース250 +26.51（+3.85%）。指数間の強弱が残る。",
+          "日本：TOPIX —に対し、グロース250 —。指数間の強弱が残る。",
           "日本の上位セクター：電気機器 +1.72%、情報・通信業 +1.34%、輸送用機器 +1.05%。米国の上位セクター：コミュニケーション・サービス +1.78%、ヘルスケア +1.33%、一般消費財・サービス +1.07%。",
           "米国：SOX -639.81（-6.40%）、Russell2000 -5.79（-0.21%）。資金の広がりは未確認。"
         ]
@@ -2368,7 +2368,7 @@
       {
         "title": "メインシナリオ",
         "items": [
-          "TOPIX +68.35（+1.74%）の相対優位が続くか、グロース250 +26.51（+3.85%）の下落が縮小するかを確認。",
+          "TOPIX —の相対優位が続くか、グロース250 —の下落が縮小するかを確認。",
           "米国はSOX -639.81（-6.40%）の底堅さが、S&P500 -108.91（-1.47%）・Nasdaq -586.24（-2.37%）の下落を吸収できるかが分岐。",
           "寄り付き確認：TOPIX 3,933.10 +0.43%。"
         ]
@@ -2377,7 +2377,7 @@
         "title": "崩れる条件",
         "items": [
           "米国でS&P500/Nasdaqの下落とVIX +3.21（+17.39%）の上昇が同時に続く場合。",
-          "日本でTOPIXの上昇が広がりを伴わず、グロース250 +26.51（+3.85%）の下落が拡大する場合。",
+          "日本でTOPIXの上昇が広がりを伴わず、グロース250 —の下落が拡大する場合。",
           "個別株の下落が拡大：。"
         ]
       },
@@ -5214,12 +5214,12 @@
       "conclusion": {
         "title": "今日の結論",
         "main": "米国主要指数は下落、日本はTOPIXが小幅高だがグロース250は下落。大型株・半導体を軸に強弱が分かれる株式市場。",
-        "sub": "日経225 61,609.90 / TOPIX 3,985.45 / S&P500 7,297.07 / Nasdaq 24,186.78。"
+        "sub": "日経225 59,623.36 / TOPIX 取得不能（対象日の確定値なし） / S&P500 7,297.07 / Nasdaq 24,186.78。"
       },
       "reason": {
         "title": "なぜ買われたか／売られたか",
         "items": [
-          "日本：TOPIX +68.35（+1.74%）、値上がり/値下がり 1141 / 374。",
+          "日本：TOPIX —、値上がり/値下がり 619 / 877。",
           "米国：SOX -639.81（-6.40%）に対し、S&P500 -108.91（-1.47%）、Nasdaq -586.24（-2.37%）。",
           "日本の強いセクター：電気機器 +1.72%、情報・通信業 +1.34%。個別では。"
         ]
@@ -5228,7 +5228,7 @@
         "title": "リスク",
         "items": [
           "米国はVIX +3.21（+17.39%）、NYSE値上がり/値下がり 1,032 / 1,013で内部下落が優勢。",
-          "日本はグロース250 +26.51（+3.85%）で、TOPIXとの乖離に注意。",
+          "日本はグロース250 —で、TOPIXとの乖離に注意。",
           "日本の下落率上位：。"
         ]
       },
@@ -5236,7 +5236,7 @@
         "title": "次の注目点",
         "items": [
           "S&P500 -108.91（-1.47%）・Nasdaq -586.24（-2.37%）の下落が続くか、SOX -639.81（-6.40%）が下支えを維持するか。",
-          "日経225 / TOPIX / グロース250の方向と、値上がり・値下がり 1141 / 374の広がり。",
+          "日経225 / TOPIX / グロース250の方向と、値上がり・値下がり 619 / 877の広がり。",
           "次回寄り付き：TOPIX 3,933.10 +0.43%、日経225先物（CME参考） 59,815.00 -0.56%。"
         ]
       }
@@ -5245,8 +5245,8 @@
     "judgementSource": "data/stocks.json（指数・市場内部・セクター・上昇下落銘柄・セッション分析）",
     "judgementUpdatedAt": "2026-08-22T08:04:00+09:00",
     "marketDates": {
-      "japan": "2026-12-03",
-      "us": "2026-12-04"
+      "japan": "2026-12-07",
+      "us": "2026-12-07"
     },
     "marketInternals": {
       "us": {
@@ -5261,79 +5261,79 @@
         "rows": [
           [
             "Dow（NYダウ）",
-            "50,760.79",
-            "-396.08（-0.77%）",
-            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-04"
+            "50,420.61",
+            "-340.18（-0.67%）",
+            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-07"
           ],
           [
             "S&P500",
-            "7,297.07",
-            "-108.91（-1.47%）",
-            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-04"
+            "7,222.54",
+            "-74.53（-1.02%）",
+            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-07"
           ],
           [
             "Nasdaq（総合）",
-            "24,186.78",
-            "-586.24（-2.37%）",
-            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-04"
+            "23,826.04",
+            "-360.74（-1.49%）",
+            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-07"
           ],
           [
             "SOX（半導体指数）",
-            "9,362.48",
-            "-639.81（-6.40%）",
-            "前日比下落。半導体株全体の方向を確認。 基準日 2026-12-04"
+            "8,991.85",
+            "-370.63（-3.96%）",
+            "前日比下落。半導体株全体の方向を確認。 基準日 2026-12-07"
           ],
           [
             "Russell2000（小型株）",
-            "2,772.91",
-            "-5.79（-0.21%）",
-            "前日比下落。小型株への資金の広がりを確認。 基準日 2026-12-04"
+            "2,725.26",
+            "-47.65（-1.72%）",
+            "前日比下落。小型株への資金の広がりを確認。 基準日 2026-12-07"
           ],
           [
             "VIX（恐怖指数）",
-            "21.67",
-            "+3.21（+17.39%）",
-            "前日比上昇。警戒感は上昇。 基準日 2026-12-04"
+            "23.26",
+            "+1.59（+7.34%）",
+            "前日比上昇。警戒感は上昇。 基準日 2026-12-07"
           ],
           [
             "NYSE 値上がり / 値下がり",
-            "1,032 / 1,013",
+            "543 / 1,489",
             "-",
-            "上昇優勢。A/D比 1.02倍。 基準日 2026-12-04"
+            "下落優勢。A/D比 0.36倍。 基準日 2026-12-07"
           ],
           [
             "NASDAQ 値上がり / 値下がり",
-            "1,255 / 1,950",
+            "897 / 2,330",
             "-",
-            "下落優勢。A/D比 0.64倍。 基準日 2026-12-04"
+            "下落優勢。A/D比 0.38倍。 基準日 2026-12-07"
           ],
           [
             "NYSE 200日線上 / 下",
-            "765 / 1,242",
+            "726 / 1,275",
             "-",
-            "200日線上 38.1%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-04"
+            "200日線上 36.3%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-07"
           ],
           [
             "NASDAQ 200日線上 / 下",
-            "939 / 2,128",
+            "883 / 2,182",
             "-",
-            "200日線上 30.6%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-04"
+            "200日線上 28.8%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-07"
           ],
           [
             "52週高値 / 安値",
             "0 / 0",
             "-",
-            "NYSE・NASDAQ合算。基準日 2026-12-04"
+            "NYSE・NASDAQ合算。基準日 2026-12-07"
           ],
           [
             "Equal-Weight比較",
-            "+1.43pt",
+            "+0.04pt",
             "-",
-            "RSP騰落率－SPY騰落率。プラスは均等加重優位。基準日 2026-12-04"
+            "RSP騰落率－SPY騰落率。プラスは均等加重優位。基準日 2026-12-07"
           ]
         ],
-        "dataDate": "2026-12-04",
-        "updatedAt": "2026-12-07T11:46:45+09:00"
+        "dataDate": "2026-12-07",
+        "updatedAt": "2026-12-08T16:13:27+09:00"
       },
       "japan": {
         "title": "主要指数と市場内部（日本）",
@@ -5347,21 +5347,21 @@
         "rows": [
           [
             "日経225",
-            "61,609.90",
+            "59,623.36",
             "—",
-            "Yahoo Finance Nikkei 225 daily historyの確定値。基準日 2026-12-03。"
+            "投資の森 日経平均PER・PBR（同日終値・前日差）の確定値。基準日 2026-12-07。"
           ],
           [
             "TOPIX",
-            "3,985.45",
-            "+68.35（+1.74%）",
-            "トレーダーズ・ウェブ 国内市場の当日終値確認。基準日 2026-12-03。"
+            "取得不能（対象日の確定値なし）",
+            "—",
+            "取得不能（公開ソース／終値一覧で対象日の確定値を取得できず）。基準日 2026-12-07。"
           ],
           [
             "グロース250",
-            "715.82",
-            "+26.51（+3.85%）",
-            "トレーダーズ・ウェブ 国内市場の当日終値確認。基準日 2026-12-03。"
+            "取得不能（対象日の確定値なし）",
+            "—",
+            "取得不能（公開ソース／終値一覧で対象日の確定値を取得できず）。基準日 2026-12-07。"
           ],
           [
             "日経VI",
@@ -5371,21 +5371,21 @@
           ],
           [
             "値上がり銘柄 / 値下がり銘柄",
-            "1141 / 374",
+            "619 / 877",
             "—",
-            "投資の森 値上がり・値下がり銘柄数の確定値。基準日 2026-12-03。"
+            "投資の森 値上がり・値下がり銘柄数の確定値。基準日 2026-12-07。"
           ],
           [
             "東証プライム売買代金",
-            "8.68 兆円",
+            "8.03 兆円",
             "—",
-            "トレーダーズ・ウェブ 後場概況の確定値。基準日 2026-12-03。"
+            "トレーダーズ・ウェブ 後場概況の確定値。基準日 2026-12-07。"
           ],
           [
             "騰落レシオ（25日）",
-            "98.64%",
+            "98.83%",
             "—",
-            "投資の森 東証プライム騰落銘柄数の保存履歴から25営業日で算出の確定値。基準日 2026-12-03。"
+            "投資の森 東証プライム騰落銘柄数の保存履歴から25営業日で算出の確定値。基準日 2026-12-07。"
           ],
           [
             "日経225予想PER",
@@ -5418,8 +5418,8 @@
             "JPX 投資部門別売買状況の東証プライム現物・週次公表値。売り越し。基準週末 2026-09-11。日次値ではない。"
           ]
         ],
-        "dataDate": "2026-12-03",
-        "updatedAt": "2026-12-04T01:32:15+09:00",
+        "dataDate": "2026-12-07",
+        "updatedAt": "2026-12-08T12:30:10+09:00",
         "source": {
           "name": "東京市場確定値統合（複数ソース・項目別基準日）",
           "sheet": "終値一覧",
@@ -5433,9 +5433,9 @@
           ],
           "repairDiagnostics": {
             "東証プライム売買代金": "repaired from exact-date Traders Web post-close commentary",
-            "日経225予想PER": "exact-date reference unavailable",
-            "日経225予想EPS": "exact-date reference unavailable",
-            "日経VI": "not verified for target date: 2026-12-02",
+            "日経225予想PER": "repaired from exact-date reference",
+            "日経225予想EPS": "repaired from exact-date reference",
+            "日経VI": "repaired from verified generic market acquisition",
             "TOPIX": "exact target-date row not found",
             "グロース250": "exact target-date row not found",
             "海外投資家動向（現物）": "repaired from verified JPX weekly flow 2026-09-11"
@@ -5444,8 +5444,8 @@
       }
     },
     "marketUpdatedAt": {
-      "japan": "2026-12-04T01:32:15+09:00",
-      "us": "2026-12-07T11:46:45+09:00"
+      "japan": "2026-12-08T12:30:10+09:00",
+      "us": "2026-12-08T16:13:27+09:00"
     },
     "movers": {
       "us": {
@@ -5916,13 +5916,13 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-08T09:39:48+09:00",
+        "updatedAt": "2026-12-08T12:42:11+09:00",
         "source": {
           "name": "トレーダーズ・ウェブ 国内市場ランキング（東証プライム・前日比）",
           "gainersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_up/day/tp/all",
           "losersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_down/day/tp/all"
         },
-        "error": "当日の東証プライムランキングを取得できませんでした: Traders Web ranking is still intraday: 2026-12-08T09:24:00+09:00",
+        "error": "当日の東証プライムランキングを取得できませんでした: Traders Web ranking is still intraday: 2026-12-08T11:35:00+09:00",
         "title": "日本市場の大幅上昇・下落銘柄（東証プライム）",
         "flag": "JP",
         "gainers": [],
@@ -6335,8 +6335,8 @@
     "updatedAt": "2026-08-22T08:04:00+09:00",
     "usBreadth": {
       "schemaVersion": "2.0.0",
-      "marketDate": "2026-12-04",
-      "fetchedAt": "2026-12-07T11:46:45+09:00",
+      "marketDate": "2026-12-07",
+      "fetchedAt": "2026-12-08T16:13:27+09:00",
       "status": "verified",
       "source": {
         "name": "Yahoo Finance daily chart + TradingView America Stock Screener",
@@ -6345,90 +6345,90 @@
       "indices": {
         "^DJI": {
           "symbol": "^DJI",
-          "marketDate": "2026-12-04",
-          "timestamp": 1796394600,
-          "close": 50760.7890625,
-          "previousClose": 51156.87109375,
-          "change": -396.08203125,
-          "changePercent": -0.7742499155668467
+          "marketDate": "2026-12-07",
+          "timestamp": 1796653800,
+          "close": 50420.609375,
+          "previousClose": 50760.7890625,
+          "change": -340.1796875,
+          "changePercent": -0.6701623315609782
         },
         "^GSPC": {
           "symbol": "^GSPC",
-          "marketDate": "2026-12-04",
-          "timestamp": 1796394600,
-          "close": 7297.06982421875,
-          "previousClose": 7405.97998046875,
-          "change": -108.91015625,
-          "changePercent": -1.470570492186325
+          "marketDate": "2026-12-07",
+          "timestamp": 1796653800,
+          "close": 7222.5400390625,
+          "previousClose": 7297.06982421875,
+          "change": -74.52978515625,
+          "changePercent": -1.021365931142497
         },
         "^IXIC": {
           "symbol": "^IXIC",
-          "marketDate": "2026-12-04",
-          "timestamp": 1796394600,
-          "close": 24186.779296875,
-          "previousClose": 24773.01953125,
-          "change": -586.240234375,
-          "changePercent": -2.366446422227559
+          "marketDate": "2026-12-07",
+          "timestamp": 1796653800,
+          "close": 23826.0390625,
+          "previousClose": 24186.779296875,
+          "change": -360.740234375,
+          "changePercent": -1.4914769343498688
         },
         "^SOX": {
           "symbol": "^SOX",
-          "marketDate": "2026-12-04",
-          "timestamp": 1796394600,
-          "close": 9362.48046875,
-          "previousClose": 10002.2900390625,
-          "change": -639.8095703125,
-          "changePercent": -6.396630849673586
+          "marketDate": "2026-12-07",
+          "timestamp": 1796653800,
+          "close": 8991.849609375,
+          "previousClose": 9362.48046875,
+          "change": -370.630859375,
+          "changePercent": -3.958682323686423
         },
         "^RUT": {
           "symbol": "^RUT",
-          "marketDate": "2026-12-04",
-          "timestamp": 1796394600,
-          "close": 2772.909912109375,
-          "previousClose": 2778.699951171875,
-          "change": -5.7900390625,
-          "changePercent": -0.20837223033232277
+          "marketDate": "2026-12-07",
+          "timestamp": 1796653800,
+          "close": 2725.260009765625,
+          "previousClose": 2772.909912109375,
+          "change": -47.64990234375,
+          "changePercent": -1.7184078767096451
         },
         "^VIX": {
           "symbol": "^VIX",
-          "marketDate": "2026-12-04",
-          "timestamp": 1796371200,
-          "close": 21.670000076293945,
-          "previousClose": 18.459999084472656,
-          "change": 3.210000991821289,
-          "changePercent": 17.388955314311648
+          "marketDate": "2026-12-07",
+          "timestamp": 1796630400,
+          "close": 23.260000228881836,
+          "previousClose": 21.670000076293945,
+          "change": 1.5900001525878906,
+          "changePercent": 7.3373333963541745
         }
       },
       "exchanges": {
         "NYSE": {
-          "advancers": 1032,
-          "decliners": 1013,
-          "unchanged": 44,
-          "total": 2089,
+          "advancers": 543,
+          "decliners": 1489,
+          "unchanged": 52,
+          "total": 2084,
           "newHigh52Week": 0,
           "newLow52Week": 0,
-          "aboveSMA200": 765,
-          "belowSMA200": 1242,
+          "aboveSMA200": 726,
+          "belowSMA200": 1275,
           "equalSMA200": 0,
-          "sma200Valid": 2007,
+          "sma200Valid": 2001,
           "sma200Column": "SMA200",
-          "advanceDeclineRatio": 1.018756
+          "advanceDeclineRatio": 0.364674
         },
         "NASDAQ": {
-          "advancers": 1255,
-          "decliners": 1950,
-          "unchanged": 129,
-          "total": 3334,
+          "advancers": 897,
+          "decliners": 2330,
+          "unchanged": 103,
+          "total": 3330,
           "newHigh52Week": 0,
           "newLow52Week": 0,
-          "aboveSMA200": 939,
-          "belowSMA200": 2128,
+          "aboveSMA200": 883,
+          "belowSMA200": 2182,
           "equalSMA200": 0,
-          "sma200Valid": 3067,
+          "sma200Valid": 3065,
           "sma200Column": "SMA200",
-          "advanceDeclineRatio": 0.64359
+          "advanceDeclineRatio": 0.384979
         }
       },
-      "combinedAdvanceRate": 0.435619,
+      "combinedAdvanceRate": 0.273816,
       "judgement": "下落優勢",
       "note": "米国主要指数、NYSE/NASDAQ騰落、52週高安、200日線上下を同一取引日で保存。"
     },
