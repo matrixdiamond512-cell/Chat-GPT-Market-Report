@@ -1,8 +1,8 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-08T17:24:12+09:00",
-  "dataAsOf": "2026-12-08T17:24:12+09:00",
+  "generatedAt": "2026-12-09T05:43:13+09:00",
+  "dataAsOf": "2026-12-09T05:43:13+09:00",
   "timezone": "Asia/Tokyo",
   "status": "ok",
   "isStale": false,
@@ -19,7 +19,7 @@
       "name": "TradingView Economic Calendar",
       "url": "https://www.tradingview.com/economic-calendar/",
       "status": "ok",
-      "note": "実績値を2件照合。生データは公開保存しません。"
+      "note": "実績値を3件照合。生データは公開保存しません。"
     },
     {
       "id": "official_source_map",
@@ -36,498 +36,6 @@
   "errors": [],
   "rangeDays": 7,
   "events": [
-    {
-      "id": "event-2be83eabefd8ea",
-      "sourceKey": "2026-12-08|19:33|GBP|10-y bond auction",
-      "date": "2026-12-08",
-      "time": "19:33",
-      "datetimeJst": "2026-12-08T19:33:00+09:00",
-      "scheduledAtSource": "2026-12-08T05:33:00-05:00",
-      "scheduledAtUtc": "2026-12-08T10:33:00Z",
-      "country": "英国",
-      "currency": "GBP",
-      "title": "英国 10-y 国債入札",
-      "eventNameOriginal": "10-y Bond Auction",
-      "category": "bond_auction",
-      "impactOriginal": "Low",
-      "ffImportance": 1,
-      "importance": 2,
-      "importanceLabel": "中",
-      "forecast": "",
-      "previous": "5.27|3.4",
-      "actual": "",
-      "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
-      "isTimed": true,
-      "isImportantEvent": true,
-      "affectedMarkets": [
-        "米2年債",
-        "米10年債",
-        "USD/JPY",
-        "ダウ先物",
-        "ナスダック先物",
-        "金"
-      ],
-      "focusMarkets": [
-        "米2年債",
-        "米10年債",
-        "USD/JPY",
-        "ダウ先物",
-        "ナスダック先物"
-      ],
-      "pricedIn": [
-        "市場予想：予想なし",
-        "前回値：5.27|3.4",
-        "発表直後は米2年債、米10年債、株価指数先物、為替の順に確認"
-      ],
-      "scenarios": [
-        [
-          "米2年債",
-          "上昇しやすい",
-          "小動き",
-          "低下しやすい"
-        ],
-        [
-          "米10年債",
-          "上昇しやすい",
-          "小動き",
-          "低下しやすい"
-        ],
-        [
-          "ダウ先物",
-          "金利上昇なら重い",
-          "小動き",
-          "金利低下なら支え"
-        ],
-        [
-          "ナスダック先物",
-          "高金利なら重い",
-          "小動き",
-          "金利低下なら支え"
-        ],
-        [
-          "日経225先物",
-          "米株安・円高なら重い",
-          "小動き",
-          "米株高・円安なら支え"
-        ],
-        [
-          "USD/JPY",
-          "ドル高で上昇しやすい",
-          "小動き",
-          "ドル安で下落しやすい"
-        ],
-        [
-          "EUR/USD",
-          "ドル高で下落しやすい",
-          "小動き",
-          "ドル安で上昇しやすい"
-        ],
-        [
-          "金",
-          "実質金利上昇なら重い",
-          "小動き",
-          "実質金利低下なら支え"
-        ],
-        [
-          "原油",
-          "景気上振れなら支え",
-          "小動き",
-          "景気減速なら重い"
-        ]
-      ],
-      "outlook": [
-        [
-          "米2年債",
-          "政策金利見通しに反応",
-          "初動と翌営業日の持続性を確認",
-          "利下げ期待後退",
-          "利下げ期待拡大"
-        ],
-        [
-          "米10年債",
-          "成長・インフレ・国債需給に反応",
-          "2年債との方向差を確認",
-          "インフレ再燃・需給悪化",
-          "成長鈍化・利下げ期待"
-        ],
-        [
-          "ダウ先物",
-          "景気敏感株の反応を確認",
-          "金利と業績期待の綱引きを確認",
-          "景気悪化・金利上昇",
-          "景気底堅さ・金利低下"
-        ],
-        [
-          "ナスダック先物",
-          "高PER株の金利感応度を確認",
-          "実質金利への耐性を見る",
-          "実質金利上昇",
-          "金利低下・買い戻し"
-        ],
-        [
-          "日経225先物",
-          "米株と円相場に反応",
-          "USD/JPYとの組み合わせを見る",
-          "米株安・円高",
-          "米株高・円安"
-        ],
-        [
-          "USD/JPY",
-          "米金利差とドルに反応",
-          "米2年・10年債との連動を確認",
-          "米金利上昇・ドル高",
-          "米金利低下・ドル安"
-        ],
-        [
-          "EUR/USD",
-          "ドルと欧州固有材料に反応",
-          "ドル全面高かを確認",
-          "米金利上昇・ドル高",
-          "米金利低下・ドル安"
-        ],
-        [
-          "金",
-          "実質金利とドルに反応",
-          "安全資産需要との整合性を確認",
-          "実質金利上昇・ドル高",
-          "実質金利低下・ドル安"
-        ],
-        [
-          "原油",
-          "需要見通しと供給材料に反応",
-          "景気と在庫のどちらが主導か確認",
-          "需要上振れ・供給不安",
-          "需要鈍化・供給懸念後退"
-        ]
-      ],
-      "postReleaseReactions": [],
-      "comparison": [
-        [
-          "米2年債",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "米10年債",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "ダウ先物",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "ナスダック先物",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "日経225先物",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "USD/JPY",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "EUR/USD",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "金",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "原油",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ]
-      ],
-      "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
-        "watch": [
-          "米2年債の初動",
-          "米10年債への波及",
-          "ダウ・ナスダック先物",
-          "USD/JPYとEUR/USD",
-          "日経225先物・金・原油"
-        ]
-      },
-      "officialSource": {
-        "id": "forex_factory",
-        "name": "Forex Factory Economic Calendar",
-        "url": "https://www.forexfactory.com/calendar"
-      },
-      "sourceType": "forex_factory_weekly",
-      "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-      "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
-      "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
-    },
-    {
-      "id": "event-33232a43f01154",
-      "sourceKey": "2026-12-09|03:01|USD|10-y bond auction",
-      "date": "2026-12-09",
-      "time": "03:01",
-      "datetimeJst": "2026-12-09T03:01:00+09:00",
-      "scheduledAtSource": "2026-12-08T13:01:00-05:00",
-      "scheduledAtUtc": "2026-12-08T18:01:00Z",
-      "country": "米国",
-      "currency": "USD",
-      "title": "米国 10-y 国債入札",
-      "eventNameOriginal": "10-y Bond Auction",
-      "category": "bond_auction",
-      "impactOriginal": "Low",
-      "ffImportance": 1,
-      "importance": 2,
-      "importanceLabel": "中",
-      "forecast": "",
-      "previous": "5.02|2.5",
-      "actual": "",
-      "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
-      "isTimed": true,
-      "isImportantEvent": true,
-      "affectedMarkets": [
-        "米2年債",
-        "米10年債",
-        "USD/JPY",
-        "ダウ先物",
-        "ナスダック先物",
-        "金"
-      ],
-      "focusMarkets": [
-        "米2年債",
-        "米10年債",
-        "USD/JPY",
-        "ダウ先物",
-        "ナスダック先物"
-      ],
-      "pricedIn": [
-        "市場予想：予想なし",
-        "前回値：5.02|2.5",
-        "発表直後は米2年債、米10年債、株価指数先物、為替の順に確認"
-      ],
-      "scenarios": [
-        [
-          "米2年債",
-          "上昇しやすい",
-          "小動き",
-          "低下しやすい"
-        ],
-        [
-          "米10年債",
-          "上昇しやすい",
-          "小動き",
-          "低下しやすい"
-        ],
-        [
-          "ダウ先物",
-          "金利上昇なら重い",
-          "小動き",
-          "金利低下なら支え"
-        ],
-        [
-          "ナスダック先物",
-          "高金利なら重い",
-          "小動き",
-          "金利低下なら支え"
-        ],
-        [
-          "日経225先物",
-          "米株安・円高なら重い",
-          "小動き",
-          "米株高・円安なら支え"
-        ],
-        [
-          "USD/JPY",
-          "ドル高で上昇しやすい",
-          "小動き",
-          "ドル安で下落しやすい"
-        ],
-        [
-          "EUR/USD",
-          "ドル高で下落しやすい",
-          "小動き",
-          "ドル安で上昇しやすい"
-        ],
-        [
-          "金",
-          "実質金利上昇なら重い",
-          "小動き",
-          "実質金利低下なら支え"
-        ],
-        [
-          "原油",
-          "景気上振れなら支え",
-          "小動き",
-          "景気減速なら重い"
-        ]
-      ],
-      "outlook": [
-        [
-          "米2年債",
-          "政策金利見通しに反応",
-          "初動と翌営業日の持続性を確認",
-          "利下げ期待後退",
-          "利下げ期待拡大"
-        ],
-        [
-          "米10年債",
-          "成長・インフレ・国債需給に反応",
-          "2年債との方向差を確認",
-          "インフレ再燃・需給悪化",
-          "成長鈍化・利下げ期待"
-        ],
-        [
-          "ダウ先物",
-          "景気敏感株の反応を確認",
-          "金利と業績期待の綱引きを確認",
-          "景気悪化・金利上昇",
-          "景気底堅さ・金利低下"
-        ],
-        [
-          "ナスダック先物",
-          "高PER株の金利感応度を確認",
-          "実質金利への耐性を見る",
-          "実質金利上昇",
-          "金利低下・買い戻し"
-        ],
-        [
-          "日経225先物",
-          "米株と円相場に反応",
-          "USD/JPYとの組み合わせを見る",
-          "米株安・円高",
-          "米株高・円安"
-        ],
-        [
-          "USD/JPY",
-          "米金利差とドルに反応",
-          "米2年・10年債との連動を確認",
-          "米金利上昇・ドル高",
-          "米金利低下・ドル安"
-        ],
-        [
-          "EUR/USD",
-          "ドルと欧州固有材料に反応",
-          "ドル全面高かを確認",
-          "米金利上昇・ドル高",
-          "米金利低下・ドル安"
-        ],
-        [
-          "金",
-          "実質金利とドルに反応",
-          "安全資産需要との整合性を確認",
-          "実質金利上昇・ドル高",
-          "実質金利低下・ドル安"
-        ],
-        [
-          "原油",
-          "需要見通しと供給材料に反応",
-          "景気と在庫のどちらが主導か確認",
-          "需要上振れ・供給不安",
-          "需要鈍化・供給懸念後退"
-        ]
-      ],
-      "postReleaseReactions": [],
-      "comparison": [
-        [
-          "米2年債",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "米10年債",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "ダウ先物",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "ナスダック先物",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "日経225先物",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "USD/JPY",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "EUR/USD",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "金",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ],
-        [
-          "原油",
-          "データ次第",
-          "未計測",
-          "確認中"
-        ]
-      ],
-      "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
-        "watch": [
-          "米2年債の初動",
-          "米10年債への波及",
-          "ダウ・ナスダック先物",
-          "USD/JPYとEUR/USD",
-          "日経225先物・金・原油"
-        ]
-      },
-      "officialSource": {
-        "id": "us_treasury",
-        "name": "U.S. Treasury auction information",
-        "url": "https://www.treasurydirect.gov/auctions/upcoming/"
-      },
-      "sourceType": "forex_factory_weekly",
-      "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
-      "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
-      "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
-    },
     {
       "id": "event-01547fb21e44ae",
       "sourceKey": "2026-12-09|06:30|USD|api weekly statistical bulletin",
@@ -771,7 +279,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-36c260f15adf82",
@@ -1018,7 +526,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-40ec2de3adb008",
@@ -1265,7 +773,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-c7a192bf6d9ead",
@@ -1512,7 +1020,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-7574d06d4aa2a5",
@@ -1759,7 +1267,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-6aaeda19604bcd",
@@ -2004,7 +1512,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-95785f6f1b8d35",
@@ -2251,7 +1759,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-cec87ae7ba5686",
@@ -2498,7 +2006,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-c6c77be1ee698e",
@@ -2745,7 +2253,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-181be9e56293c9",
@@ -2764,7 +2272,7 @@
       "ffImportance": 1,
       "importance": 2,
       "importanceLabel": "中",
-      "forecast": "",
+      "forecast": "1.5M",
       "previous": "3.3M",
       "actual": "",
       "revised": "",
@@ -2788,7 +2296,7 @@
         "金"
       ],
       "pricedIn": [
-        "市場予想：予想なし",
+        "市場予想：1.5M",
         "前回値：3.3M",
         "発表直後は米2年債、米10年債、株価指数先物、為替の順に確認"
       ],
@@ -2990,7 +2498,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-4f16cb12d0fe77",
@@ -3237,7 +2745,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-e6ac549477b898",
@@ -3484,7 +2992,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-0e23cb4809bddd",
@@ -3731,7 +3239,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-8bfb89ccccf991",
@@ -3978,7 +3486,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-45a16e57396d56",
@@ -4225,7 +3733,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-1be39179f9dbb9",
@@ -4472,7 +3980,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-f6cc3235f6c32c",
@@ -4719,7 +4227,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-5526a5e95e871b",
@@ -4966,7 +4474,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-364e62bb84f3b8",
@@ -5213,7 +4721,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-f97f197e6da188",
@@ -5460,7 +4968,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-1fd9361c518ba6",
@@ -5707,7 +5215,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-3c8a6e2ab2ca21",
@@ -5953,7 +5461,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-6ecaed5d5da30d",
@@ -6200,7 +5708,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-316736fa66b5ca",
@@ -6447,7 +5955,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-30671e58a14e3d",
@@ -6694,7 +6202,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-ded54e794900d5",
@@ -6941,7 +6449,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     },
     {
       "id": "event-138fc2e25e9562",
@@ -7188,7 +6696,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-06T19:45:14+09:00",
-      "updatedAt": "2026-12-08T17:24:12+09:00"
+      "updatedAt": "2026-12-09T05:43:13+09:00"
     }
   ]
 }
