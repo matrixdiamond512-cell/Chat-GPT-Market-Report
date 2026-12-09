@@ -1,60 +1,60 @@
 {
   "schemaVersion": "1.2.0",
-  "generatedAt": "2026-12-09T09:40:36+09:00",
-  "dataDate": "2026-12-08",
+  "generatedAt": "2026-12-10T08:22:30+09:00",
+  "dataDate": "2026-12-09",
   "complete": false,
   "items": {
     "日経225予想PER": {
-      "value": "15.34倍",
-      "date": "2026-12-08",
+      "value": "15.24倍",
+      "date": "2026-12-09",
       "sourceName": "投資の森 日経平均PER・PBR",
       "sourceUrl": "https://nikkeiyosoku.com/nikkeiper/"
     },
     "日経225 PBR": {
-      "value": "1.78倍",
-      "date": "2026-12-08",
+      "value": "1.77倍",
+      "date": "2026-12-09",
       "sourceName": "投資の森 日経平均PER・PBR",
       "sourceUrl": "https://nikkeiyosoku.com/nikkeiper/"
     },
     "日経225予想EPS": {
-      "value": "3,912.15円",
-      "date": "2026-12-08",
+      "value": "3,894.68円",
+      "date": "2026-12-09",
       "sourceName": "投資の森 日経平均PER・PBR",
       "sourceUrl": "https://nikkeiyosoku.com/nikkeiper/"
     },
     "東証プライム値上がり銘柄数": {
-      "value": "739",
-      "date": "2026-12-08",
+      "value": "801",
+      "date": "2026-12-09",
       "sourceName": "投資の森 値上がり・値下がり銘柄数",
       "sourceUrl": "https://nikkeiyosoku.com/jp_index_rate/"
     },
     "東証プライム値下がり銘柄数": {
-      "value": "758",
-      "date": "2026-12-08",
+      "value": "706",
+      "date": "2026-12-09",
       "sourceName": "投資の森 値上がり・値下がり銘柄数",
       "sourceUrl": "https://nikkeiyosoku.com/jp_index_rate/"
     },
     "東証プライム25日騰落レシオ": {
-      "value": "98.25%",
-      "date": "2026-12-08",
+      "value": "101.42%",
+      "date": "2026-12-09",
       "sourceName": "投資の森 東証プライム騰落銘柄数の保存履歴から25営業日で算出",
       "sourceUrl": "https://nikkeiyosoku.com/jp_index_rate/",
       "method": "25 exact-date Prime breadth sessions"
     },
     "日経225現物": {
-      "value": "60,012.33",
-      "change": "+388.97",
-      "rate": "+0.65%",
-      "direction": "上昇",
-      "date": "2026-12-08",
+      "value": "59,354.99",
+      "change": "-657.34",
+      "rate": "-1.10%",
+      "direction": "下落",
+      "date": "2026-12-09",
       "sourceName": "投資の森 日経平均PER・PBR（同日終値・前日差）",
       "sourceUrl": "https://nikkeiyosoku.com/nikkeiper/",
       "status": "exact_date_close_anchor"
     }
   },
   "unavailable": {
-    "日経225現物": "2026-12-08の確定日足がソースに未反映",
-    "東証プライム売買高": "2026-12-08の大引けブロックがトレーダーズ・ウェブに取得時点で見つからず"
+    "日経225現物": "2026-12-09の確定日足がソースに未反映",
+    "東証プライム売買高": "2026-12-09の大引けブロックがトレーダーズ・ウェブに取得時点で見つからず"
   },
   "breadthHistory": [
     {
@@ -805,16 +805,23 @@
       "primeDecliners": 758,
       "sourceName": "投資の森 値上がり・値下がり銘柄数",
       "sourceUrl": "https://nikkeiyosoku.com/jp_index_rate/"
+    },
+    {
+      "date": "2026-12-09",
+      "primeAdvancers": 801,
+      "primeDecliners": 706,
+      "sourceName": "投資の森 値上がり・値下がり銘柄数",
+      "sourceUrl": "https://nikkeiyosoku.com/jp_index_rate/"
     }
   ],
   "rule": "accept exact target-date records only; never carry stale records forward",
   "qualityChecks": {
     "nikkeiCloseCrossCheck": {
-      "checkedAt": "2026-12-09T09:40:36+09:00",
-      "targetDate": "2026-12-08",
-      "authoritativeClose": 60012.33,
-      "authoritativeChange": 388.97,
-      "previousCloseDerived": 59623.36,
+      "checkedAt": "2026-12-10T08:22:30+09:00",
+      "targetDate": "2026-12-09",
+      "authoritativeClose": 59354.99,
+      "authoritativeChange": -657.34,
+      "previousCloseDerived": 60012.329999999994,
       "oldReferenceClose": null,
       "yahooTargetDayRawClose": null,
       "differenceVsYahoo": null,
