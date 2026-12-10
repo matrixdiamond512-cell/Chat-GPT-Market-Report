@@ -3,12 +3,12 @@
   "pageId": "rates-bonds",
   "pageTitle": "金利・債券市場分析",
   "subtitle": "米・日・欧の金利、イールドカーブ、実質金利、入札需給、他市場への波及を一画面で確認",
-  "generatedAt": "2026-12-11T02:20:51+09:00",
+  "generatedAt": "2026-12-11T08:38:08+09:00",
   "meta": {
     "page": "rates-bonds",
     "asOfDate": "2026-12-10",
     "asOfTime": "各市場の公表時点",
-    "updatedAt": "2026-12-11T02:20:51+09:00",
+    "updatedAt": "2026-12-11T08:38:08+09:00",
     "status": "confirmed",
     "sourceStatus": "自動取得",
     "isStale": false,
@@ -16,67 +16,67 @@
     "missingData": []
   },
   "summary": {
-    "headline": "米2年 4.830%（+4.0bp）、米10年 5.010%（+0.0bp）",
-    "theme": "米国はツイスト、日本はツイスト。日米金利差は方向混在。",
-    "conclusion": "米国はツイスト、日本はツイスト。日米金利差は方向混在。米国債は年限ごとに方向が分かれる。2年が前日 +4.0bp、週間 -1.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。10年が前日 -6.0bp、週間 -17.6bpで変化を主導。",
+    "headline": "米2年 4.780%（-5.0bp）、米10年 4.920%（-9.0bp）",
+    "theme": "米国はブル・フラットニング、日本はツイスト。日米金利差は方向混在。",
+    "conclusion": "米国はブル・フラットニング、日本はツイスト。日米金利差は方向混在。米国債は全面的な金利低下。10年が前日 -9.0bp、週間 -15.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。10年が前日 -5.6bp、週間 -17.2bpで変化を主導。",
     "consistency": "米10年・実質金利・期待インフレは最新公表日が一致していないため、同日内訳としては扱わない。各系列の基準日を確認しながら株・為替・金との反応を見る。"
   },
   "analysis": {
     "topLines": [
-      "米国：ツイスト｜年限ごとに方向が分かれる",
+      "米国：ブル・フラットニング｜全面的な金利低下",
       "日本：ツイスト｜年限ごとに方向が分かれる",
       "クロスアセット：USD/JPYは混合、金は逆行、BTCUSDは逆行"
     ],
-    "theme": "米国はツイスト、日本はツイスト。日米金利差は方向混在。",
+    "theme": "米国はブル・フラットニング、日本はツイスト。日米金利差は方向混在。",
     "usRates": {
-      "structure": "ツイスト",
-      "direction": "年限ごとに方向が分かれる",
-      "interpretation": "米国債は年限ごとに方向が分かれる。2年が前日 +4.0bp、週間 -1.0bpで変化を主導。",
-      "leadingTenor": "2年",
-      "risk": "ほぼフラット。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
+      "structure": "ブル・フラットニング",
+      "direction": "全面的な金利低下",
+      "interpretation": "米国債は全面的な金利低下。10年が前日 -9.0bp、週間 -15.0bpで変化を主導。",
+      "leadingTenor": "10年",
+      "risk": "ほぼフラット。前日では長期側主導の金利低下。景気・インフレ期待や安全資産需要を確認。"
     },
     "jpRates": {
       "structure": "ツイスト",
       "direction": "年限ごとに方向が分かれる",
-      "interpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -6.0bp、週間 -17.6bpで変化を主導。",
+      "interpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -5.6bp、週間 -17.2bpで変化を主導。",
       "leadingTenor": "10年",
       "risk": "順イールド。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
     },
     "usCurveAnalysis": {
-      "type": "ツイスト",
-      "interpretation": "ほぼフラット。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
+      "type": "ブル・フラットニング",
+      "interpretation": "ほぼフラット。前日では長期側主導の金利低下。景気・インフレ期待や安全資産需要を確認。"
     },
     "jpCurveAnalysis": {
       "type": "ツイスト",
       "interpretation": "順イールド。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
     },
     "usJapanComparison": {
-      "usDirection": "年限ごとに方向が分かれる",
+      "usDirection": "全面的な金利低下",
       "jpDirection": "年限ごとに方向が分かれる",
       "rateGapDirection": "方向混在",
       "usdJpyImplication": "中立",
       "actualUsdJpy": "横ばい",
       "verdict": "混合",
-      "confidence": "中",
-      "interpretation": "金利示唆は中立、実際は横ばい。金利差以外のドル需要・円売りフローを確認。金利基準日2026-12-08、市場基準日2026-12-09。因果ではなく方向比較。",
+      "confidence": "低",
+      "interpretation": "金利示唆は中立、実際は横ばい。金利差以外のドル需要・円売りフローを確認。基準日が2日ずれるため参考方向として表示。",
       "tenors": [
         {
           "tenor": "2年",
-          "usValue": 4.83,
-          "usChangeBp": 4.0000000000000036,
-          "usWeekChangeBp": -0.9999999999999787,
-          "jpValue": 1.83,
-          "jpChangeBp": 0.8000000000000007,
-          "jpWeekChangeBp": -3.200000000000003
+          "usValue": 4.78,
+          "usChangeBp": -4.999999999999982,
+          "usWeekChangeBp": -8.000000000000007,
+          "jpValue": 1.823,
+          "jpChangeBp": 0.09999999999998899,
+          "jpWeekChangeBp": -3.9000000000000146
         },
         {
           "tenor": "10年",
-          "usValue": 5.01,
-          "usChangeBp": 0.0,
-          "usWeekChangeBp": -4.999999999999982,
-          "jpValue": 2.634,
-          "jpChangeBp": -6.000000000000005,
-          "jpWeekChangeBp": -17.600000000000016
+          "usValue": 4.92,
+          "usChangeBp": -8.999999999999986,
+          "usWeekChangeBp": -15.000000000000036,
+          "jpValue": 2.638,
+          "jpChangeBp": -5.600000000000005,
+          "jpWeekChangeBp": -17.200000000000017
         }
       ]
     },
@@ -91,55 +91,55 @@
         "market": "USD/JPY",
         "expectedDirection": "中立",
         "actualDirection": "横ばい",
-        "actualChangePct": 1.5193741154106988e-06,
+        "actualChangePct": 3.4761075351497084e-06,
         "verdict": "混合",
-        "confidence": "中",
+        "confidence": "低",
         "interpretation": "金利示唆は中立、実際は横ばい。金利差以外のドル需要・円売りフローを確認。",
-        "timingNote": "金利基準日2026-12-08、市場基準日2026-12-09。因果ではなく方向比較。"
+        "timingNote": "基準日が2日ずれるため参考方向として表示。"
       },
       {
         "market": "EUR/USD",
-        "expectedDirection": "下落",
+        "expectedDirection": "上昇",
         "actualDirection": "横ばい",
-        "actualChangePct": -0.00020347819218446972,
+        "actualChangePct": 0.000940434977958482,
         "verdict": "逆行",
-        "confidence": "中",
-        "interpretation": "金利示唆は下落、実際は横ばい。米欧金利差とドル需要を確認。",
-        "timingNote": "金利基準日2026-12-08、市場基準日2026-12-09。因果ではなく方向比較。"
+        "confidence": "低",
+        "interpretation": "金利示唆は上昇、実際は横ばい。米欧金利差とドル需要を確認。",
+        "timingNote": "基準日が2日ずれるため参考方向として表示。"
       },
       {
         "market": "金",
         "expectedDirection": "上昇",
         "actualDirection": "横ばい",
-        "actualChangePct": -2.5810404813420007e-06,
+        "actualChangePct": 2.635511764381704e-06,
         "verdict": "逆行",
-        "confidence": "中",
+        "confidence": "低",
         "interpretation": "金利示唆は上昇、実際は横ばい。実質金利とドル・ETFフローを確認。",
-        "timingNote": "金利基準日2026-12-08、市場基準日2026-12-09。因果ではなく方向比較。"
+        "timingNote": "基準日が2日ずれるため参考方向として表示。"
       },
       {
         "market": "BTCUSD",
         "expectedDirection": "上昇",
         "actualDirection": "横ばい",
-        "actualChangePct": 2.309724678184466e-06,
+        "actualChangePct": 1.9780655557966043e-06,
         "verdict": "逆行",
-        "confidence": "中",
+        "confidence": "低",
         "interpretation": "金利示唆は上昇、実際は横ばい。暗号資産固有需給・ETF・レバレッジを確認。",
-        "timingNote": "金利基準日2026-12-08、市場基準日2026-12-09。因果ではなく方向比較。"
+        "timingNote": "基準日が2日ずれるため参考方向として表示。"
       },
       {
         "market": "日経225先物",
         "expectedDirection": "混合",
         "actualDirection": "下落",
-        "actualChangePct": -0.5506424161521806,
+        "actualChangePct": -2.8818923871397617,
         "verdict": "混合",
-        "confidence": "中",
+        "confidence": "低",
         "interpretation": "金利示唆は混合、実際は下落。米金利の追い風と日本金利の逆風を併せて確認。",
-        "timingNote": "金利基準日2026-12-08、市場基準日2026-12-09。因果ではなく方向比較。"
+        "timingNote": "基準日が2日ずれるため参考方向として表示。"
       }
     ],
-    "marketConclusion": "米国はツイスト、日本はツイスト。日米金利差は方向混在。米国債は年限ごとに方向が分かれる。2年が前日 +4.0bp、週間 -1.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。10年が前日 -6.0bp、週間 -17.6bpで変化を主導。",
-    "mainScenario": "2年の方向が続く間はツイストを基本シナリオとし、ドルは中立、金は上昇方向を確認。",
+    "marketConclusion": "米国はブル・フラットニング、日本はツイスト。日米金利差は方向混在。米国債は全面的な金利低下。10年が前日 -9.0bp、週間 -15.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。10年が前日 -5.6bp、週間 -17.2bpで変化を主導。",
+    "mainScenario": "10年の方向が続く間はブル・フラットニングを基本シナリオとし、ドルは中立、金は上昇方向を確認。",
     "alternativeScenario": "米2年が反転しカーブ分類が変わる場合、政策期待の巻き戻しとクロスアセットの再連動を確認。",
     "breakConditions": [
       "米2年が前日比で明確に反転",
@@ -152,102 +152,102 @@
   "cards": [
     {
       "label": "米金利",
-      "direction": "横ばい",
+      "direction": "低下",
       "status": "confirmed",
-      "reason": "米10年 5.010% / 前日比 +0.0bp",
-      "asOf": "2026-12-08",
-      "interpretation": "米国債は年限ごとに方向が分かれる。2年が前日 +4.0bp、週間 -1.0bpで変化を主導。"
+      "reason": "米10年 4.920% / 前日比 -9.0bp",
+      "asOf": "2026-12-09",
+      "interpretation": "米国債は全面的な金利低下。10年が前日 -9.0bp、週間 -15.0bpで変化を主導。"
     },
     {
       "label": "日本金利",
       "direction": "低下",
       "status": "confirmed",
-      "reason": "日本10年 2.634% / 前日比 -6.0bp",
+      "reason": "日本10年 2.638% / 前日比 -5.6bp",
       "asOf": "2026-12-10",
-      "interpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -6.0bp、週間 -17.6bpで変化を主導。"
+      "interpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -5.6bp、週間 -17.2bpで変化を主導。"
     },
     {
       "label": "米イールドカーブ",
       "direction": "フラット化",
       "status": "calculated",
-      "reason": "10年－2年 18.0bp / ほぼフラット",
-      "asOf": "2026-12-08",
-      "interpretation": "ほぼフラット。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
+      "reason": "10年－2年 14.0bp / ほぼフラット",
+      "asOf": "2026-12-09",
+      "interpretation": "ほぼフラット。前日では長期側主導の金利低下。景気・インフレ期待や安全資産需要を確認。"
     },
     {
       "label": "実質金利",
       "direction": "低下",
       "status": "confirmed",
-      "reason": "米10年実質 2.880% / 前日比 -1.0bp",
-      "asOf": "2026-12-08",
+      "reason": "米10年実質 2.810% / 前日比 -7.0bp",
+      "asOf": "2026-12-09",
       "interpretation": "実質金利は低下。金は逆行、BTCUSDは逆行。"
     }
   ],
   "rates": [
     {
       "name": "米2年債利回り",
-      "value": 4.83,
+      "value": 4.78,
       "unit": "%",
-      "changeBp": 4.0,
-      "weekChangeBp": -1.0,
-      "direction": "上昇",
-      "asOf": "2026-12-08",
+      "changeBp": -5.0,
+      "weekChangeBp": -8.0,
+      "direction": "低下",
+      "asOf": "2026-12-09",
       "status": "confirmed",
       "source": "FRED DGS2",
       "missingReason": null,
       "staticMeaning": "金融政策・FF金利見通しを最も反映しやすい年限",
-      "currentInterpretation": "金融引締め期待が強まる。米2年は前日 +4.0bp、1週間 -1.0bp。 2年債には政策経路やリスクプレミアムも含まれるため、確率とは解釈しない。"
+      "currentInterpretation": "金融緩和期待が強まる。米2年は前日 -5.0bp、1週間 -8.0bp。 2年債には政策経路やリスクプレミアムも含まれるため、確率とは解釈しない。"
     },
     {
       "name": "米5年債利回り",
-      "value": 4.85,
+      "value": 4.78,
       "unit": "%",
-      "changeBp": 1.0,
-      "weekChangeBp": -4.0,
-      "direction": "上昇",
-      "asOf": "2026-12-08",
+      "changeBp": -7.0,
+      "weekChangeBp": -13.0,
+      "direction": "低下",
+      "asOf": "2026-12-09",
       "status": "confirmed",
       "source": "FRED DGS5",
       "missingReason": null,
       "staticMeaning": "中期の政策・景気・インフレ期待を確認",
-      "currentInterpretation": "米国債は年限ごとに方向が分かれる。2年が前日 +4.0bp、週間 -1.0bpで変化を主導。"
+      "currentInterpretation": "米国債は全面的な金利低下。10年が前日 -9.0bp、週間 -15.0bpで変化を主導。"
     },
     {
       "name": "米10年債利回り",
-      "value": 5.01,
+      "value": 4.92,
       "unit": "%",
-      "changeBp": 0.0,
-      "weekChangeBp": -5.0,
-      "direction": "横ばい",
-      "asOf": "2026-12-08",
+      "changeBp": -9.0,
+      "weekChangeBp": -15.0,
+      "direction": "低下",
+      "asOf": "2026-12-09",
       "status": "confirmed",
       "source": "FRED DGS10",
       "missingReason": null,
       "staticMeaning": "株式・為替・金の基準となる長期金利",
-      "currentInterpretation": "ほぼフラット。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
+      "currentInterpretation": "ほぼフラット。前日では長期側主導の金利低下。景気・インフレ期待や安全資産需要を確認。"
     },
     {
       "name": "米30年債利回り",
-      "value": 5.38,
+      "value": 5.31,
       "unit": "%",
-      "changeBp": 1.0,
-      "weekChangeBp": -3.0,
-      "direction": "上昇",
-      "asOf": "2026-12-08",
+      "changeBp": -7.0,
+      "weekChangeBp": -11.0,
+      "direction": "低下",
+      "asOf": "2026-12-09",
       "status": "confirmed",
       "source": "FRED DGS30",
       "missingReason": null,
       "staticMeaning": "財政・国債供給・長期インフレリスクを確認",
-      "currentInterpretation": "ほぼフラット。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
+      "currentInterpretation": "ほぼフラット。前日では長期側主導の金利低下。景気・インフレ期待や安全資産需要を確認。"
     },
     {
       "name": "米10年実質金利",
-      "value": 2.88,
+      "value": 2.81,
       "unit": "%",
-      "changeBp": -1.0,
-      "weekChangeBp": 0.0,
+      "changeBp": -7.0,
+      "weekChangeBp": -10.0,
       "direction": "低下",
-      "asOf": "2026-12-08",
+      "asOf": "2026-12-09",
       "status": "confirmed",
       "source": "FRED DFII10",
       "missingReason": null,
@@ -256,17 +256,17 @@
     },
     {
       "name": "米10年期待インフレ率",
-      "value": 2.11,
+      "value": 2.13,
       "unit": "%",
-      "changeBp": -2.0,
-      "weekChangeBp": -5.0,
-      "direction": "低下",
-      "asOf": "2026-12-09",
+      "changeBp": 2.0,
+      "weekChangeBp": 0.0,
+      "direction": "上昇",
+      "asOf": "2026-12-10",
       "status": "confirmed",
       "source": "FRED T10YIE",
       "missingReason": null,
       "staticMeaning": "市場のインフレ期待を確認",
-      "currentInterpretation": "前日 -2.0bp、週間 -5.0bp。低下が継続しているかを確認。"
+      "currentInterpretation": "前日 +2.0bp、週間 +0.0bp。上昇が継続しているかを確認。"
     },
     {
       "name": "米10年タームプレミアム",
@@ -284,38 +284,38 @@
     },
     {
       "name": "日本2年国債利回り",
-      "value": 1.83,
+      "value": 1.823,
       "unit": "%",
-      "changeBp": 0.8,
-      "weekChangeBp": -3.2,
+      "changeBp": 0.1,
+      "weekChangeBp": -3.9,
       "direction": "上昇",
       "asOf": "2026-12-10",
       "status": "confirmed",
       "source": "TradingView JGB market snapshot (LSEG)",
       "missingReason": null,
       "staticMeaning": "日銀の政策正常化・短期金利期待を確認",
-      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -6.0bp、週間 -17.6bpで変化を主導。"
+      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -5.6bp、週間 -17.2bpで変化を主導。"
     },
     {
       "name": "日本5年国債利回り",
-      "value": 2.061,
+      "value": 2.068,
       "unit": "%",
-      "changeBp": -2.7,
-      "weekChangeBp": -13.2,
+      "changeBp": -2.0,
+      "weekChangeBp": -12.5,
       "direction": "低下",
       "asOf": "2026-12-10",
       "status": "confirmed",
       "source": "TradingView JGB market snapshot (LSEG)",
       "missingReason": null,
       "staticMeaning": "日本の中期金利とカーブ形状を確認",
-      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -6.0bp、週間 -17.6bpで変化を主導。"
+      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -5.6bp、週間 -17.2bpで変化を主導。"
     },
     {
       "name": "日本10年国債利回り",
-      "value": 2.634,
+      "value": 2.638,
       "unit": "%",
-      "changeBp": -6.0,
-      "weekChangeBp": -17.6,
+      "changeBp": -5.6,
+      "weekChangeBp": -17.2,
       "direction": "低下",
       "asOf": "2026-12-10",
       "status": "confirmed",
@@ -326,10 +326,10 @@
     },
     {
       "name": "日本30年国債利回り",
-      "value": 3.891,
+      "value": 3.91,
       "unit": "%",
-      "changeBp": -6.0,
-      "weekChangeBp": -14.8,
+      "changeBp": -4.1,
+      "weekChangeBp": -12.9,
       "direction": "低下",
       "asOf": "2026-12-10",
       "status": "confirmed",
@@ -355,24 +355,24 @@
   ],
   "decomposition": {
     "formula": "米10年金利の構成要因（公表日をそろえた場合のみ同日分解）",
-    "point": "公表日が異なるため同日分解は行わない。米10年=2026-12-08、実質金利=2026-12-08、期待インフレ=2026-12-09、タームプレミアム=2026-12-04。各系列の方向は確認するが、差分を一つの要因として断定しない。",
+    "point": "公表日が異なるため同日分解は行わない。米10年=2026-12-09、実質金利=2026-12-09、期待インフレ=2026-12-10、タームプレミアム=2026-12-04。各系列の方向は確認するが、差分を一つの要因として断定しない。",
     "status": "confirmed",
     "factors": [
       {
         "name": "実質金利",
-        "value": -1.0,
+        "value": -7.0,
         "unit": "bp",
         "direction": "低下",
         "status": "confirmed",
-        "interpretation": "前日比 / 基準日 2026-12-08。前日比。出所: FRED DFII10"
+        "interpretation": "前日比 / 基準日 2026-12-09。前日比。出所: FRED DFII10"
       },
       {
         "name": "期待インフレ",
-        "value": -2.0,
+        "value": 2.0,
         "unit": "bp",
-        "direction": "低下",
+        "direction": "上昇",
         "status": "confirmed",
-        "interpretation": "前日比 / 基準日 2026-12-09。前日比。出所: FRED T10YIE"
+        "interpretation": "前日比 / 基準日 2026-12-10。前日比。出所: FRED T10YIE"
       },
       {
         "name": "タームプレミアム",
@@ -383,7 +383,7 @@
         "interpretation": "前日比 / 基準日 2026-12-04。前日比。出所: FRED THREEFYTP10"
       }
     ],
-    "analysis": "米10年は前日比+0.0bp。実質金利-1.0bp、期待インフレ-2.0bp。単純差分は+3.0bpだが、これをタームプレミアムと断定しない。"
+    "analysis": "米10年は前日比-9.0bp。実質金利-7.0bp、期待インフレ+2.0bp。単純差分は-4.0bpだが、これをタームプレミアムと断定しない。"
   },
   "curve": {
     "summary": "米2年－10年は前日比-4.0bpフラット化。長短金利差が縮小。",
@@ -391,10 +391,10 @@
     "rows": [
       {
         "spread": "米10年－2年",
-        "value": 18.0,
+        "value": 14.0,
         "unit": "bp",
         "changeBp": -4.0,
-        "weekChangeBp": -4.0,
+        "weekChangeBp": -7.0,
         "shape": "ほぼフラット",
         "reading": "フラット化",
         "status": "calculated"
@@ -403,84 +403,84 @@
         "spread": "米30年－5年",
         "value": 53.0,
         "unit": "bp",
-        "changeBp": 0.0,
-        "weekChangeBp": 1.0,
-        "shape": "順イールド",
-        "reading": "形状は概ね不変",
-        "status": "calculated"
-      },
-      {
-        "spread": "米30年－10年",
-        "value": 37.0,
-        "unit": "bp",
-        "changeBp": 1.0,
+        "changeBp": -0.0,
         "weekChangeBp": 2.0,
         "shape": "順イールド",
         "reading": "形状は概ね不変",
         "status": "calculated"
       },
       {
-        "spread": "日本10年－2年",
-        "value": 80.4,
+        "spread": "米30年－10年",
+        "value": 39.0,
         "unit": "bp",
-        "changeBp": -6.8,
-        "weekChangeBp": -14.4,
+        "changeBp": 2.0,
+        "weekChangeBp": 4.0,
+        "shape": "順イールド",
+        "reading": "スティープ化",
+        "status": "calculated"
+      },
+      {
+        "spread": "日本10年－2年",
+        "value": 81.5,
+        "unit": "bp",
+        "changeBp": -5.7,
+        "weekChangeBp": -13.3,
         "shape": "順イールド",
         "reading": "フラット化",
         "status": "calculated"
       },
       {
         "spread": "日本30年－10年",
-        "value": 125.7,
+        "value": 127.2,
         "unit": "bp",
-        "changeBp": 0.0,
-        "weekChangeBp": 2.8,
+        "changeBp": 1.5,
+        "weekChangeBp": 4.3,
         "shape": "順イールド",
-        "reading": "形状は概ね不変",
+        "reading": "スティープ化",
         "status": "calculated"
       }
     ],
     "usCurve": [
       {
         "tenor": "2年",
-        "value": 4.83,
+        "value": 4.78,
         "status": "confirmed"
       },
       {
         "tenor": "5年",
-        "value": 4.85,
+        "value": 4.78,
         "status": "confirmed"
       },
       {
         "tenor": "10年",
-        "value": 5.01,
+        "value": 4.92,
         "status": "confirmed"
       },
       {
         "tenor": "30年",
-        "value": 5.38,
+        "value": 5.31,
         "status": "confirmed"
       }
     ],
     "jpCurve": [
       {
         "tenor": "2年",
-        "value": 1.83,
+        "value": 1.823,
         "status": "confirmed"
       },
       {
         "tenor": "5年",
-        "value": 2.061,
+        "value": 2.068,
         "status": "confirmed"
       },
       {
         "tenor": "10年",
-        "value": 2.634,
+        "value": 2.638,
         "status": "confirmed"
       },
       {
         "tenor": "30年",
-        "value": 3.891,
+        "value": 3.91,
         "status": "confirmed"
       }
     ]
@@ -505,24 +505,24 @@
     "currentTargetRange": "3.75－4.00%",
     "midpoint": 3.875,
     "effr": 3.89,
-    "effrAsOf": "2026-12-08",
-    "us2y": 4.83,
-    "us2yPrevious": 4.79,
-    "us2yAsOf": "2026-12-08",
-    "us2yChangeBp": 4.0,
-    "us2yWeekChangeBp": -1.0,
-    "us10y": 5.01,
-    "us10yChangeBp": 0.0,
-    "us10yAsOf": "2026-12-08",
-    "curve2s10sBp": 18.0,
+    "effrAsOf": "2026-12-09",
+    "us2y": 4.78,
+    "us2yPrevious": 4.83,
+    "us2yAsOf": "2026-12-09",
+    "us2yChangeBp": -5.0,
+    "us2yWeekChangeBp": -8.0,
+    "us10y": 4.92,
+    "us10yChangeBp": -9.0,
+    "us10yAsOf": "2026-12-09",
+    "curve2s10sBp": 14.0,
     "curveChangeBp": -4.0,
-    "us2yVsFedMidBp": 95.5,
-    "us2yVsFedMidPreviousBp": 91.5,
-    "directionScore": 1,
-    "directionLabel": "やや引締め方向",
-    "dailyDirectionLabel": "金融引締め期待が強まる",
+    "us2yVsFedMidBp": 90.5,
+    "us2yVsFedMidPreviousBp": 95.5,
+    "directionScore": -2,
+    "directionLabel": "緩和方向",
+    "dailyDirectionLabel": "金融緩和期待が強まる",
     "directionMismatch": false,
-    "interpretation": "金融引締め期待が強まる。米2年は前日 +4.0bp、1週間 -1.0bp。 2年債には政策経路やリスクプレミアムも含まれるため、確率とは解釈しない。",
+    "interpretation": "金融緩和期待が強まる。米2年は前日 -5.0bp、1週間 -8.0bp。 2年債には政策経路やリスクプレミアムも含まれるため、確率とは解釈しない。",
     "source": "Federal Reserve / FRED"
   },
   "manualFedWatch": null,
@@ -535,9 +535,9 @@
         "円相場",
         "日本株バリュエーション"
       ],
-      "actualStatus": "下落（-0.55%）／概ね整合",
+      "actualStatus": "下落（-2.88%）／逆行",
       "status": "confirmed",
-      "note": "金利基準日 2026-12-08、日経225先物基準時刻 2026-12-09T06:00:00+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
+      "note": "金利基準日 2026-12-09、日経225先物基準時刻 2026-12-11T06:00:00+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
     },
     {
       "market": "USD/JPY",
@@ -549,7 +549,7 @@
       ],
       "actualStatus": "横ばい（+0.00%）",
       "status": "confirmed",
-      "note": "金利基準日 2026-12-08、USD/JPY基準時刻 2026-12-09T07:24:11+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
+      "note": "金利基準日 2026-12-09、USD/JPY基準時刻 2026-12-11T07:29:51+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
     },
     {
       "market": "EUR/USD",
@@ -559,9 +559,9 @@
         "ドル需要",
         "ユーロ評価"
       ],
-      "actualStatus": "横ばい（-0.00%）",
+      "actualStatus": "横ばい（+0.00%）",
       "status": "confirmed",
-      "note": "金利基準日 2026-12-08、EUR/USD基準時刻 2026-12-09T07:24:10+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
+      "note": "金利基準日 2026-12-09、EUR/USD基準時刻 2026-12-11T07:29:08+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
     },
     {
       "market": "金",
@@ -571,9 +571,9 @@
         "ドル",
         "安全資産需要"
       ],
-      "actualStatus": "横ばい（-0.00%）／概ね整合",
+      "actualStatus": "横ばい（+0.00%）／概ね整合",
       "status": "confirmed",
-      "note": "金利基準日 2026-12-08、金基準時刻 2026-12-09T06:59:58+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
+      "note": "金利基準日 2026-12-09、金基準時刻 2026-12-11T06:59:59+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
     },
     {
       "market": "BTCUSD",
@@ -585,20 +585,20 @@
       ],
       "actualStatus": "横ばい（+0.00%）／概ね整合",
       "status": "confirmed",
-      "note": "金利基準日 2026-12-08、BTCUSD基準時刻 2026-12-09T07:24:20+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
+      "note": "金利基準日 2026-12-09、BTCUSD基準時刻 2026-12-11T07:29:58+09:00。同時刻比較ではないため、因果を断定せず方向確認として扱う。"
     }
   ],
   "leadingRate": {
-    "name": "日本10年国債",
+    "name": "米10年債",
     "status": "calculated",
-    "reason": "前日 -6.0bp、週間 -17.6bp。日本国債は年限ごとに方向が分かれる。10年が前日 -6.0bp、週間 -17.6bpで変化を主導。",
-    "changeFromPrevious": "低下 -6.0bp",
+    "reason": "前日 -9.0bp、週間 -15.0bp。米国債は全面的な金利低下。10年が前日 -9.0bp、週間 -15.0bpで変化を主導。",
+    "changeFromPrevious": "低下 -9.0bp",
     "switchCondition": "別年限の変化幅が上回る、または株・為替・商品への波及が別の金利に連動し始めた場合。"
   },
   "scenarios": {
     "main": {
       "title": "メインシナリオ",
-      "body": "2年の方向が続く間はツイストを基本シナリオとし、ドルは中立、金は上昇方向を確認。",
+      "body": "10年の方向が続く間はブル・フラットニングを基本シナリオとし、ドルは中立、金は上昇方向を確認。",
       "status": "calculated"
     },
     "alternative": {
