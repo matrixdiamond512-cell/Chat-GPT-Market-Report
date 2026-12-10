@@ -2,7 +2,7 @@
   "schemaVersion": "2.0.0",
   "pageTitle": "ゴールド需給分析",
   "subtitle": "COMEX先物・投機筋・ETF・中国/インド現物需要から総合判定",
-  "generatedAt": "2026-12-10T07:19:54+09:00",
+  "generatedAt": "2026-12-10T11:55:11+09:00",
   "comex": {
     "status": "preserved_after_fetch_error",
     "asOfDate": "2026-08-06",
@@ -16,7 +16,7 @@
     "sourceUrl": "https://www.cmegroup.com/daily_bulletin/current/Section02B_Summary_Volume_And_Open_Interest_Metals_Futures_And_Options.pdf",
     "note": "CME Daily Bulletin PG02BのGC COMEX GOLD FUTURES。価格×建玉判定は同一基準日の価格取得後に実施。",
     "error": "CME取得失敗: RuntimeError: HTTP取得失敗（3回試行）: HTTPSConnectionPool(host='www.cmegroup.com', port=443): Read timed out. (read timeout=45)",
-    "lastAttemptAt": "2026-12-10T07:21:32+09:00"
+    "lastAttemptAt": "2026-12-10T11:56:49+09:00"
   },
   "cftc": {
     "status": "verified",
@@ -29,7 +29,7 @@
     "judgement": "投機筋の売り増加",
     "sourceName": "CFTC Disaggregated COT - Futures Only",
     "sourceUrl": "https://publicreporting.cftc.gov/Commitments-of-Traders/Disaggregated-Futures-Only/72hh-3qpy",
-    "fetchedAt": "2026-12-10T07:21:33+09:00",
+    "fetchedAt": "2026-12-10T11:56:50+09:00",
     "historyWeeks": [
       {
         "asOfDate": "2025-12-09",
@@ -609,26 +609,26 @@
     "managedMoneyLongChange": -2058,
     "managedMoneyShortChange": 7059,
     "goldPrice": 3627.7,
-    "historyFetchedAt": "2026-12-09T22:21:38+00:00"
+    "historyFetchedAt": "2026-12-10T02:56:53+00:00"
   },
   "etf": {
     "gld": {
       "status": "verified",
-      "asOfDate": "2026-12-08",
-      "tonnes": 1033.01,
-      "changeTonnes": -1.4200000000000728,
+      "asOfDate": "2026-12-09",
+      "tonnes": 1034.43,
+      "changeTonnes": 1.4200000000000728,
       "sourceName": "SPDR Gold Shares Historical Archive",
       "sourceUrl": "https://www.spdrgoldshares.com/usa/gld/",
-      "fetchedAt": "2026-12-10T07:21:33+09:00"
+      "fetchedAt": "2026-12-10T11:56:50+09:00"
     },
     "iau": {
       "status": "verified",
-      "asOfDate": "2026-12-08",
+      "asOfDate": "2026-12-09",
       "tonnes": 460.1,
-      "changeTonnes": 0.7600000000000477,
+      "changeTonnes": 0.0,
       "sourceName": "iShares Gold Trust",
       "sourceUrl": "https://www.ishares.com/us/products/239561/ishares-gold-trust-fund",
-      "fetchedAt": "2026-12-10T07:21:34+09:00"
+      "fetchedAt": "2026-12-10T11:56:51+09:00"
     },
     "global": {
       "status": "verified",
@@ -641,15 +641,10 @@
       "frequency": "monthly",
       "sourceName": "World Gold Council Gold ETF Flows",
       "sourceUrl": "https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12",
-      "fetchedAt": "2026-12-10T07:21:36+09:00",
+      "fetchedAt": "2026-12-10T11:56:53+09:00",
       "note": "WGC公式月次レポート本文から公開値を抽出。週次チャートがログイン必須の場合は月次公開値を使用。"
     },
     "gldHistory": [
-      {
-        "asOfDate": "2026-08-03",
-        "tonnes": 1005.87,
-        "changeTonnes": -1.1399999999999864
-      },
       {
         "asOfDate": "2026-08-04",
         "tonnes": 1009.3,
@@ -1094,6 +1089,11 @@
         "asOfDate": "2026-12-08",
         "tonnes": 1033.01,
         "changeTonnes": -1.4200000000000728
+      },
+      {
+        "asOfDate": "2026-12-09",
+        "tonnes": 1034.43,
+        "changeTonnes": 1.4200000000000728
       }
     ],
     "iauHistory": [
@@ -1526,6 +1526,11 @@
         "asOfDate": "2026-12-08",
         "tonnes": 460.1,
         "changeTonnes": 0.7600000000000477
+      },
+      {
+        "asOfDate": "2026-12-09",
+        "tonnes": 460.1,
+        "changeTonnes": 0.0
       }
     ],
     "historyDaily": [
@@ -2302,9 +2307,18 @@
         "iauChangeTonnes": 0.7600000000000477,
         "combinedChangeTonnes": -0.660000000000025,
         "aligned": true
+      },
+      {
+        "asOfDate": "2026-12-09",
+        "gldTonnes": 1034.43,
+        "iauTonnes": 460.1,
+        "gldChangeTonnes": 1.4200000000000728,
+        "iauChangeTonnes": 0.0,
+        "combinedChangeTonnes": 1.4200000000000728,
+        "aligned": true
       }
     ],
-    "historyDaysCount": 86,
+    "historyDaysCount": 87,
     "historyStatus": "verified",
     "historyFallback": null
   },
@@ -2313,7 +2327,7 @@
     "frequency": "weekly",
     "sourceName": "World Gold Council Local gold price premium/discount",
     "sourceUrl": "https://www.gold.org/goldhub/data/gold-premium",
-    "fetchedAt": "2026-12-10T07:21:34+09:00",
+    "fetchedAt": "2026-12-10T11:56:52+09:00",
     "error": "WGC現物プレミアム取得不能: RuntimeError: HTTP取得失敗（1回試行）: 403 Client Error: Forbidden for url: https://www.gold.org/download/file/11657/gold-premiums.xlsx",
     "note": "一般公開経路を確認できないため旧値を最新値として表示しません。"
   },
@@ -2354,7 +2368,7 @@
       "sourceName": "FRED DFII10",
       "sourceUrl": "https://fred.stlouisfed.org/series/DFII10",
       "label": "米10年実質金利",
-      "fetchedAt": "2026-12-10T07:21:35+09:00"
+      "fetchedAt": "2026-12-10T11:56:52+09:00"
     },
     "dollarBroad": {
       "status": "verified",
@@ -2364,7 +2378,7 @@
       "sourceName": "FRED DTWEXBGS",
       "sourceUrl": "https://fred.stlouisfed.org/series/DTWEXBGS",
       "label": "米ドル実効指数（Broad）",
-      "fetchedAt": "2026-12-10T07:21:35+09:00"
+      "fetchedAt": "2026-12-10T11:56:52+09:00"
     },
     "usdjpy": {
       "status": "verified",
@@ -2377,9 +2391,9 @@
     }
   },
   "assessment": {
-    "shortTerm": "中立",
+    "shortTerm": "買い優勢",
     "structural": "買い需要あり（確認項目限定）",
-    "score": 50,
+    "score": 68,
     "components": [
       {
         "name": "CFTC",
@@ -2387,7 +2401,7 @@
       },
       {
         "name": "ETF",
-        "score": -1.0
+        "score": 1.0
       },
       {
         "name": "実質金利",
@@ -2407,7 +2421,7 @@
     "金先物は前回比-0.00%です。COMEXの出来高・建玉は別の基準日で表示し、日付を合わせられた場合だけ価格×建玉判定を行います。",
     "COMEX出来高・建玉は取得待ちです。取得不能時は推測値を表示しません。",
     "CFTC Managed Moneyのネットは92,294枚、前週比-9,117枚です。週次データとして短期需給に反映します。",
-    "主要金ETF保有量は GLD 1033.01t / IAU 460.10t。金融需要の実流入・流出を先物と分けて確認します。",
+    "主要金ETF保有量は GLD 1034.43t / IAU 460.10t。金融需要の実流入・流出を先物と分けて確認します。",
     "中国・インドの現物プレミアムはWGCの公開更新を確認できる場合だけ表示します。ログイン等で取得できない場合は前回値を捏造せず保留します。"
   ]
 }
