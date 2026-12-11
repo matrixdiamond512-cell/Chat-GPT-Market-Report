@@ -1,45 +1,39 @@
 {
-  "schemaVersion": "2.1.0",
-  "generatedAt": "2026-12-11T13:21:58+09:00",
-  "dataAsOf": "2026-12-10",
-  "sourceMode": "東京市場確定値統合（複数ソース・項目別基準日）",
+  "schemaVersion": "1.1.0",
+  "generatedAt": "2026-12-11T20:06:27+09:00",
+  "dataAsOf": "2026-12-09",
   "sourceSheet": "終値一覧",
-  "reference": "data/market/japan-close-reference.json",
+  "sourceRow": 10,
   "metrics": {
     "日経VI": {
-      "raw": "32.77",
-      "display": "32.77",
-      "change": "-2.50（-7.09%）",
-      "evaluation": "Nikkei 225 VI official profileの確認済み値。基準日 2026-12-10。",
-      "source": "Nikkei 225 VI official profile"
+      "raw": "35.27",
+      "display": "35.27",
+      "change": "+0.28（+0.80%）",
+      "evaluation": "高い警戒水準。値幅拡大と急反転に注意。基準日 2026-12-09。"
     },
     "日経225予想PER": {
-      "raw": "15.33倍",
-      "display": "15.33倍",
+      "raw": "15.24",
+      "display": "15.24倍",
       "change": "—",
-      "evaluation": "投資の森 日経平均PER・PBRの確定値。基準日 2026-12-10。",
-      "source": "投資"
+      "evaluation": "予想利益に対する株価水準。EPSと指数水準を合わせて確認。基準日 2026-12-09。"
     },
     "日経225予想EPS": {
-      "raw": "3,901.76円",
-      "display": "3,901.76円",
+      "raw": "3894.68",
+      "display": "3,894.68円",
       "change": "—",
-      "evaluation": "投資の森 日経平均PER・PBRの確定値。基準日 2026-12-10。",
-      "source": "投資"
+      "evaluation": "日経225構成銘柄の予想利益水準。PERの分母として確認。基準日 2026-12-09。"
     },
     "日経225 25日乖離率": {
-      "raw": "+0.52%",
-      "display": "+0.52%",
+      "raw": "-0.41%",
+      "display": "-0.41%",
       "change": "—",
-      "evaluation": "Yahoo Finance日足履歴（対象日終値は投資の森同日値で補正）の確定値。基準日 2026-12-10。",
-      "source": "Yahoo Finance日足履歴（対象日終値は投資の森同日値で補正）"
+      "evaluation": "25日線からの乖離は警戒域外。短期の過熱感は限定的。基準日 2026-12-09。"
     },
     "日経225 200日乖離率": {
-      "raw": "-4.41%",
-      "display": "-4.41%",
+      "raw": "-5.12%",
+      "display": "-5.12%",
       "change": "—",
-      "evaluation": "Yahoo Finance日足履歴（対象日終値は投資の森同日値で補正）の確定値。基準日 2026-12-10。",
-      "source": "Yahoo Finance日足履歴（対象日終値は投資の森同日値で補正）"
+      "evaluation": "200日線を下回る。長期トレンドの弱化を確認。基準日 2026-12-09。"
     }
   }
 }
