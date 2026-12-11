@@ -1,8 +1,8 @@
 {
   "schemaVersion": "1.1.0",
   "pageId": "stock-sessions",
-  "updatedAt": "2026-12-10T23:18:17+09:00",
-  "updateMode": "tokyo",
+  "updatedAt": "2026-12-11T13:36:13+09:00",
+  "updateMode": "us",
   "sourcePolicy": "セッション別に基準日・取得時刻を保持。前日終値で当日寄り付き/プレマーケットを代用しない。",
   "sessionAnalysis": {
     "tokyoOpen": {
@@ -50,113 +50,113 @@
       "title": "米国市場 プレマーケット分析",
       "flag": "US",
       "status": "取得不能（当日プレマーケット時間外・休場、または株価データなし）",
-      "dataDate": "2026-12-09",
-      "updatedAt": "2026-12-10T10:39:15+09:00",
+      "dataDate": "2026-12-10",
+      "updatedAt": "2026-12-11T13:36:11+09:00",
       "source": "Yahoo Finance chart API（指数先物・金利・FX・大型株）",
       "metrics": [
         {
           "label": "S&P500先物",
-          "value": "7,226.75",
-          "change": "-0.52%",
+          "value": "7,034.75",
+          "change": "-0.26%",
           "note": "前日通常取引終値比"
         },
         {
           "label": "Nasdaq100先物",
-          "value": "26,630.00",
-          "change": "-0.95%",
-          "note": "前日通常取引終値比"
-        },
-        {
-          "label": "Dow先物",
-          "value": "50,560.00",
-          "change": "-0.46%",
-          "note": "前日通常取引終値比"
-        },
-        {
-          "label": "Russell2000先物",
-          "value": "2,723.50",
+          "value": "25,869.75",
           "change": "-0.56%",
           "note": "前日通常取引終値比"
         },
         {
+          "label": "Dow先物",
+          "value": "49,100.00",
+          "change": "-0.17%",
+          "note": "前日通常取引終値比"
+        },
+        {
+          "label": "Russell2000先物",
+          "value": "2,645.40",
+          "change": "-0.37%",
+          "note": "前日通常取引終値比"
+        },
+        {
           "label": "VIX",
-          "value": "20.73",
-          "change": "-5.04%",
+          "value": "26.23",
+          "change": "+26.53%",
           "note": "前日通常取引終値比"
         },
         {
           "label": "米10年債利回り",
-          "value": "4.94%",
-          "change": "-1.34%",
+          "value": "4.93%",
+          "change": "-0.16%",
           "note": "前日通常取引終値比"
         },
         {
           "label": "ドル指数",
-          "value": "104.64",
-          "change": "-0.01%",
+          "value": "105.68",
+          "change": "+0.01%",
           "note": "前日通常取引終値比"
         },
         {
           "label": "USD/JPY",
-          "value": "160.913",
-          "change": "-0.06%",
+          "value": "161.707",
+          "change": "+0.11%",
           "note": "前日通常取引終値比"
         }
       ],
       "premarketMovers": [
         {
-          "symbol": "MSFT",
-          "price": 465.51,
-          "changePct": -2.3842476094614984,
-          "volume": 0
-        },
-        {
-          "symbol": "TSLA",
-          "price": 359.2,
-          "changePct": -1.5080888401425852,
-          "volume": 0
-        },
-        {
-          "symbol": "AMZN",
-          "price": 259.99,
-          "changePct": 0.2158578421924906,
-          "volume": 0
-        },
-        {
-          "symbol": "META",
-          "price": 661.65,
-          "changePct": 0.15591414126123748,
-          "volume": 0
-        },
-        {
-          "symbol": "AAPL",
-          "price": 353.62,
-          "changePct": -0.12145177234853533,
+          "symbol": "AVGO",
+          "price": 323.6,
+          "changePct": 2.2852988589310064,
           "volume": 0
         },
         {
           "symbol": "NVDA",
-          "price": 129.95,
-          "changePct": 0.06930540582164024,
+          "price": 130.83,
+          "changePct": -1.4982683330823532,
+          "volume": 0
+        },
+        {
+          "symbol": "AAPL",
+          "price": 348.06,
+          "changePct": -1.1951060266273017,
+          "volume": 0
+        },
+        {
+          "symbol": "MSFT",
+          "price": 452.42,
+          "changePct": -1.1946100591845088,
+          "volume": 0
+        },
+        {
+          "symbol": "AMZN",
+          "price": 254.61,
+          "changePct": -1.1415259172976144,
           "volume": 0
         },
         {
           "symbol": "GOOGL",
-          "price": 284.43,
-          "changePct": -0.042171850289929314,
+          "price": 279.49,
+          "changePct": -1.0794931691088028,
           "volume": 0
         },
         {
-          "symbol": "AVGO",
-          "price": 311.96,
-          "changePct": -0.02563773875146058,
+          "symbol": "META",
+          "price": 656.93,
+          "changePct": 0.8845616352104679,
+          "volume": 0
+        },
+        {
+          "symbol": "TSLA",
+          "price": 349.3,
+          "changePct": 0.08022462896108973,
           "volume": 0
         }
       ],
       "insights": [
-        "大型テック・主要株プレマーケット: MSFT -2.38%（出来高 0） / TSLA -1.51%（出来高 0） / AMZN +0.22%（出来高 0） / META +0.16%（出来高 0） / AAPL -0.12%（出来高 0）",
+        "大型テック・主要株プレマーケット: AVGO +2.29%（出来高 0） / NVDA -1.50%（出来高 0） / AAPL -1.20%（出来高 0） / MSFT -1.19%（出来高 0） / AMZN -1.14%（出来高 0）",
         "S&P500先物とNasdaq100先物はともにマイナス圏。NY寄り前はリスクオフ寄りです。",
-        "米10年債利回り 4.94%（前日比 -1.34%）。株先物との整合性を確認します。"
+        "米10年債利回り 4.93%（前日比 -0.16%）。株先物との整合性を確認します。"
       ],
       "judgement": "米株先物は明確に下方向。大型テックも追随する場合はNY寄りのリスクオフを優先します。",
       "errors": []
@@ -170,7 +170,7 @@
         },
         {
           "label": "米国プレマーケット",
-          "text": "2026-12-09 / S&P500先物 7,226.75 -0.52% / Nasdaq100先物 26,630.00 -0.95%"
+          "text": "2026-12-10 / S&P500先物 7,034.75 -0.26% / Nasdaq100先物 25,869.75 -0.56%"
         },
         {
           "label": "米国通常市場（直近終値）",
