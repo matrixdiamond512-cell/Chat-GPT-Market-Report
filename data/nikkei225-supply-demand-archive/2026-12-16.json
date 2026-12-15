@@ -2,12 +2,12 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-16",
-  "generatedAt": "2026-12-16T00:50:46+09:00",
+  "generatedAt": "2026-12-16T07:15:12+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-16T00:50:46+09:00",
+    "generatedAt": "2026-12-16T07:15:12+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
@@ -16,26 +16,26 @@
       "value": 58198.21,
       "asOfDate": "2026-12-15",
       "status": "verified",
-      "fetchedAt": "2026-12-16T00:50:46+09:00"
+      "fetchedAt": "2026-12-16T07:15:12+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
-      "price": 58300.0,
-      "priceChange": -1730.0,
-      "priceChangePercent": -2.8818923871397617,
+      "price": 57710.0,
+      "priceChange": -620.0,
+      "priceChangePercent": -1.0629178810217743,
       "asOfDate": "2026-12-15",
-      "priceAsOf": "2026-12-11T06:00:00+09:00",
+      "priceAsOf": "2026-12-16T06:00:00+09:00",
       "volume": 39697,
       "openInterest": 160364,
       "miniVolume": 604593,
       "miniOpenInterest": 181621,
       "openInterestChange": -1268,
       "miniOpenInterestChange": 4513,
-      "volumeChangePercent": 0.0,
-      "miniVolumeChangePercent": 0.0,
+      "volumeChangePercent": null,
+      "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-16T00:48:35+09:00",
+      "fetchedAt": "2026-12-16T07:13:17+09:00",
       "previousOpenInterest": 161632,
       "miniPreviousOpenInterest": 177108,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261215open_interest.xlsx"
@@ -55,7 +55,7 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-16T00:50:36+09:00",
+      "fetchedAt": "2026-12-16T07:15:04+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
@@ -70,9 +70,9 @@
       "buyChange": -68358,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-16T00:48:23+09:00",
-      "lastSuccessAt": "2026-12-16T00:48:23+09:00",
-      "fetchedAt": "2026-12-16T00:48:23+09:00",
+      "lastAttemptAt": "2026-12-16T07:13:07+09:00",
+      "lastSuccessAt": "2026-12-16T07:13:07+09:00",
+      "fetchedAt": "2026-12-16T07:13:07+09:00",
       "error": null
     },
     "options": {
@@ -87,7 +87,7 @@
       "asOfDate": "2026-12-16",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-16T00:50:46+09:00",
+      "fetchedAt": "2026-12-16T07:15:12+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
@@ -163,7 +163,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261215_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-16T00:50:38+09:00"
+      "fetchedAt": "2026-12-16T07:15:05+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-16T00:50:36+09:00"
+      "fetchedAt": "2026-12-16T07:15:03+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,7 +890,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261211_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-16T00:50:40+09:00"
+      "fetchedAt": "2026-12-16T07:15:07+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
@@ -960,7 +960,7 @@
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-16T00:48:34+09:00"
+      "fetchedAt": "2026-12-16T07:13:16+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -1021,7 +1021,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-16T00:48:36+09:00",
+      "fetchedAt": "2026-12-16T07:13:18+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1317,19 +1317,19 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202612.xlsx",
-      "fetchedAt": "2026-12-16T00:50:43+09:00",
+      "fetchedAt": "2026-12-16T07:15:10+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
       {
         "asOfDate": "2026-12-15",
-        "price": 58300.0,
+        "price": 57710.0,
         "openInterest": 160364,
         "volume": 39697,
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261215open_interest.xlsx",
-        "capturedAt": "2026-12-16T00:50:43+09:00",
+        "capturedAt": "2026-12-16T07:15:10+09:00",
         "status": "verified"
       }
     ],
@@ -1346,7 +1346,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-16T00:50:47+09:00",
+      "fetchedAt": "2026-12-16T07:15:13+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -1785,7 +1785,7 @@
   "market": {
     "schemaVersion": "1.1.0",
     "pageId": "market-data",
-    "generatedAt": "2026-12-11T07:29:47+09:00",
+    "generatedAt": "2026-12-16T06:33:09+09:00",
     "reportSlot": "08:00",
     "overallStatus": "verified",
     "missingRequired": [],
@@ -1795,17 +1795,17 @@
         "id": "gold",
         "displayName": "金",
         "dashboardKey": "gold",
-        "value": 3705.4,
-        "displayValue": "3,705.40",
-        "previousClose": 3705.39990234375,
-        "change": 9.765625009094947e-05,
-        "changePercent": 2.635511764381704e-06,
-        "changeText": "+0.00 / +0.00%",
+        "value": 3730.3,
+        "displayValue": "3,730.30",
+        "previousClose": 3730.300048828125,
+        "change": -4.882812481810106e-05,
+        "changePercent": -1.3089597183935098e-06,
+        "changeText": "-0.00 / -0.00%",
         "unit": "USD/oz",
         "marketType": "continuous_futures",
         "session": "global",
-        "asOf": "2026-12-11T06:59:59+09:00",
-        "fetchedAt": "2026-12-11T07:29:47+09:00",
+        "asOf": "2026-12-16T06:22:53+09:00",
+        "fetchedAt": "2026-12-16T06:33:09+09:00",
         "sourceId": "yahoo_gc_f",
         "sourceName": "Yahoo Finance Gold Futures",
         "sourceUrl": "https://finance.yahoo.com/quote/GC=F/",
@@ -1814,11 +1814,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:29:50+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:12+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "stooq_xauusd: HTTP_404: HTTP 404 https://stooq.com/q/l/?s=xauusd&f=sd2t2ohlcv&h&e=csv",
         "retryPreserved": false
       },
@@ -1826,17 +1826,17 @@
         "id": "wti",
         "displayName": "WTI原油",
         "dashboardKey": "oil",
-        "value": 81.37,
-        "displayValue": "81.37",
-        "previousClose": 81.37000274658203,
-        "change": -2.7465820267025265e-06,
-        "changePercent": -3.375423296425595e-06,
-        "changeText": "-0.00 / -0.00%",
+        "value": 76.0,
+        "displayValue": "76.00",
+        "previousClose": 76.0,
+        "change": 0.0,
+        "changePercent": 0.0,
+        "changeText": "+0.00 / +0.00%",
         "unit": "USD/bbl",
         "marketType": "continuous_futures",
         "session": "global",
-        "asOf": "2026-12-11T06:59:58+09:00",
-        "fetchedAt": "2026-12-11T07:29:50+09:00",
+        "asOf": "2026-12-16T06:21:54+09:00",
+        "fetchedAt": "2026-12-16T06:33:12+09:00",
         "sourceId": "yahoo_cl_f",
         "sourceName": "Yahoo Finance WTI Crude Oil Futures",
         "sourceUrl": "https://finance.yahoo.com/quote/CL=F/",
@@ -1845,11 +1845,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:29:54+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:15+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "stooq_cl_f: HTTP_404: HTTP 404 https://stooq.com/q/l/?s=cl.f&f=sd2t2ohlcv&h&e=csv",
         "retryPreserved": false
       },
@@ -1857,17 +1857,17 @@
         "id": "nikkei225_futures_ose",
         "displayName": "日経225先物（大阪取引所）",
         "dashboardKey": "nikkei",
-        "value": 58300.0,
-        "displayValue": "58,300",
-        "previousClose": 60030.0,
-        "change": -1730.0,
-        "changePercent": -2.8818923871397617,
-        "changeText": "-1,730 / -2.88%",
+        "value": 57710.0,
+        "displayValue": "57,710",
+        "previousClose": 58330.0,
+        "change": -620.0,
+        "changePercent": -1.0629178810217743,
+        "changeText": "-620 / -1.06%",
         "unit": "円",
         "marketType": "futures_ose",
         "session": "day_through",
-        "asOf": "2026-12-11T06:00:00+09:00",
-        "fetchedAt": "2026-12-11T07:29:55+09:00",
+        "asOf": "2026-12-16T06:00:00+09:00",
+        "fetchedAt": "2026-12-16T06:33:16+09:00",
         "sourceId": "jpx_ose_futures_quote",
         "sourceName": "JPX/OSE Futures Quotes",
         "sourceUrl": "https://port.jpx.co.jp/jpxhp/main/index.aspx?disptype=day_through&f=e_future",
@@ -1876,11 +1876,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:29:55+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:16+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "nikkei_nk225f_profile: REFERENCE_ONLY: reference source is not allowed for dashboard publication",
         "retryPreserved": false
       },
@@ -1888,17 +1888,17 @@
         "id": "usdjpy",
         "displayName": "USD/JPY",
         "dashboardKey": "usdjpy",
-        "value": 161.538,
-        "displayValue": "161.54",
-        "previousClose": 161.53799438476562,
-        "change": 5.615234385913936e-06,
-        "changePercent": 3.4761075351497084e-06,
+        "value": 161.765,
+        "displayValue": "161.76",
+        "previousClose": 161.76499938964844,
+        "change": 6.103515488575795e-07,
+        "changePercent": 3.7730754076648054e-07,
         "changeText": "+0.00 / +0.00%",
         "unit": "円",
         "marketType": "spot",
         "session": "continuous",
-        "asOf": "2026-12-11T07:29:51+09:00",
-        "fetchedAt": "2026-12-11T07:29:55+09:00",
+        "asOf": "2026-12-16T06:33:14+09:00",
+        "fetchedAt": "2026-12-16T06:33:16+09:00",
         "sourceId": "yahoo_jpy_x",
         "sourceName": "Yahoo Finance USD/JPY",
         "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
@@ -1907,11 +1907,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:29:58+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:20+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "stooq_usdjpy: HTTP_404: HTTP 404 https://stooq.com/q/l/?s=usdjpy&f=sd2t2ohlcv&h&e=csv",
         "retryPreserved": false
       },
@@ -1919,17 +1919,17 @@
         "id": "eurusd",
         "displayName": "EUR/USD",
         "dashboardKey": "eurusd",
-        "value": 1.0769,
-        "displayValue": "1.07690",
-        "previousClose": 1.0768898725509644,
-        "change": 1.0127449035612912e-05,
-        "changePercent": 0.000940434977958482,
-        "changeText": "+0.00001 / +0.00%",
+        "value": 1.0772,
+        "displayValue": "1.07720",
+        "previousClose": 1.0772379636764526,
+        "change": -3.796367645270138e-05,
+        "changePercent": -0.0035241680791830987,
+        "changeText": "-0.00004 / -0.00%",
         "unit": "USD",
         "marketType": "spot",
         "session": "continuous",
-        "asOf": "2026-12-11T07:29:08+09:00",
-        "fetchedAt": "2026-12-11T07:29:58+09:00",
+        "asOf": "2026-12-16T06:32:45+09:00",
+        "fetchedAt": "2026-12-16T06:33:20+09:00",
         "sourceId": "yahoo_eurusd_x",
         "sourceName": "Yahoo Finance EUR/USD",
         "sourceUrl": "https://finance.yahoo.com/quote/EURUSD=X/",
@@ -1938,11 +1938,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:30:01+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:22+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "stooq_eurusd: HTTP_404: HTTP 404 https://stooq.com/q/l/?s=eurusd&f=sd2t2ohlcv&h&e=csv",
         "retryPreserved": false
       },
@@ -1950,17 +1950,17 @@
         "id": "btcusd",
         "displayName": "BTCUSD",
         "dashboardKey": "btc",
-        "value": 47394.79,
-        "displayValue": "47,395",
-        "previousClose": 47394.7890625,
-        "change": 0.0009375000008731149,
-        "changePercent": 1.9780655557966043e-06,
+        "value": 45228.59,
+        "displayValue": "45,229",
+        "previousClose": 45228.58984375,
+        "change": 0.00015624999650754035,
+        "changePercent": 3.454673214164927e-07,
         "changeText": "+0 / +0.00%",
         "unit": "USD",
         "marketType": "spot_crypto",
         "session": "continuous",
-        "asOf": "2026-12-11T07:29:58+09:00",
-        "fetchedAt": "2026-12-11T07:30:02+09:00",
+        "asOf": "2026-12-16T06:33:19+09:00",
+        "fetchedAt": "2026-12-16T06:33:23+09:00",
         "sourceId": "yahoo_btc_usd",
         "sourceName": "Yahoo Finance Bitcoin USD",
         "sourceUrl": "https://finance.yahoo.com/quote/BTC-USD/",
@@ -1969,11 +1969,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:30:04+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:26+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "stooq_btcusd: HTTP_404: HTTP 404 https://stooq.com/q/l/?s=btcusd&f=sd2t2ohlcv&h&e=csv",
         "retryPreserved": false
       },
@@ -1981,17 +1981,17 @@
         "id": "vix",
         "displayName": "VIX",
         "dashboardKey": "vix",
-        "value": 20.73,
-        "displayValue": "20.73",
-        "previousClose": 21.83,
-        "change": -1.0999999999999979,
-        "changePercent": -5.038937242327068,
-        "changeText": "-1.10 / -5.04%",
+        "value": 24.61,
+        "displayValue": "24.61",
+        "previousClose": 23.25,
+        "change": 1.3599999999999994,
+        "changePercent": 5.849462365591385,
+        "changeText": "+1.36 / +5.85%",
         "unit": "pt",
         "marketType": "index",
         "session": "daily",
-        "asOf": "2026-12-09T09:00:00+09:00",
-        "fetchedAt": "2026-12-11T07:30:05+09:00",
+        "asOf": "2026-12-14T09:00:00+09:00",
+        "fetchedAt": "2026-12-16T06:33:26+09:00",
         "sourceId": "cboe_vix_history",
         "sourceName": "Cboe VIX Historical Data",
         "sourceUrl": "https://www.cboe.com/tradable_products/vix/vix_historical_data/",
@@ -2000,11 +2000,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:30:05+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:26+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "",
         "retryPreserved": false
       },
@@ -2012,17 +2012,17 @@
         "id": "nikkei_vi",
         "displayName": "日経VI",
         "dashboardKey": "nikkei_vi",
-        "value": 32.77,
-        "displayValue": "32.77",
-        "previousClose": 35.27,
-        "change": -2.5,
-        "changePercent": -7.09,
-        "changeText": "-2.50 / -7.09%",
+        "value": 31.86,
+        "displayValue": "31.86",
+        "previousClose": 32.25,
+        "change": -0.39,
+        "changePercent": -1.21,
+        "changeText": "-0.39 / -1.21%",
         "unit": "pt",
         "marketType": "index",
         "session": "daily",
-        "asOf": "2026-12-10T15:50:00+09:00",
-        "fetchedAt": "2026-12-11T07:30:06+09:00",
+        "asOf": "2026-12-15T15:50:00+09:00",
+        "fetchedAt": "2026-12-16T06:33:26+09:00",
         "sourceId": "nikkei_nk225vi_profile",
         "sourceName": "Nikkei 225 VI official profile",
         "sourceUrl": "https://indexes.nikkei.co.jp/en/nkave/index/profile?cid=1&idx=nk225vi",
@@ -2031,11 +2031,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:30:06+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:26+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "",
         "retryPreserved": false
       },
@@ -2043,17 +2043,17 @@
         "id": "fear_greed",
         "displayName": "Fear & Greed Index",
         "dashboardKey": "fear_greed",
-        "value": 24.1142857142857,
-        "displayValue": "24",
-        "previousClose": 28.8285714285714,
-        "change": -4.714285714285701,
-        "changePercent": -16.352824578790848,
-        "changeText": "-5 / -16.35%",
+        "value": 22.0857142857143,
+        "displayValue": "22",
+        "previousClose": 23.9428571428571,
+        "change": -1.8571428571428008,
+        "changePercent": -7.756563245823167,
+        "changeText": "-2 / -7.76%",
         "unit": "score",
         "marketType": "sentiment",
         "session": "daily",
-        "asOf": "2026-12-11T07:11:24+09:00",
-        "fetchedAt": "2026-12-11T07:30:06+09:00",
+        "asOf": "2026-12-16T06:20:01+09:00",
+        "fetchedAt": "2026-12-16T06:33:26+09:00",
         "sourceId": "cnn_fear_greed_graphdata",
         "sourceName": "CNN Fear & Greed graphdata",
         "sourceUrl": "https://edition-prod-cf.sitemirror.cnn.com/markets/fear-and-greed",
@@ -2062,11 +2062,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:30:06+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:26+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "",
         "retryPreserved": false
       },
@@ -2076,15 +2076,15 @@
         "dashboardKey": "crypto_fear_greed",
         "value": 5.0,
         "displayValue": "5",
-        "previousClose": 3.0,
-        "change": 2.0,
-        "changePercent": 66.66666666666667,
-        "changeText": "+2 / +66.67%",
+        "previousClose": 5.0,
+        "change": 0.0,
+        "changePercent": 0.0,
+        "changeText": "+0 / +0.00%",
         "unit": "score",
         "marketType": "crypto_sentiment",
         "session": "daily",
-        "asOf": "2026-12-09T09:00:00+09:00",
-        "fetchedAt": "2026-12-11T07:30:06+09:00",
+        "asOf": "2026-12-14T09:00:00+09:00",
+        "fetchedAt": "2026-12-16T06:33:27+09:00",
         "sourceId": "coinmarketcap_crypto_fear_greed",
         "sourceName": "CoinMarketCap Crypto Fear and Greed Index",
         "sourceUrl": "https://coinmarketcap.com/ja/charts/fear-and-greed-index/",
@@ -2093,11 +2093,11 @@
         "verificationStatus": "verified",
         "freshnessStatus": "fresh",
         "fallbackUsed": false,
-        "lastVerifiedAt": "2026-12-11T07:30:06+09:00",
+        "lastVerifiedAt": "2026-12-16T06:33:27+09:00",
         "error": null,
         "note": "",
         "attemptCount": 1,
-        "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+        "lastAttemptAt": "2026-12-16T06:33:09+09:00",
         "lastError": "",
         "retryPreserved": false
       }
@@ -2217,8 +2217,8 @@
     ],
     "acquisition": {
       "strategy": "staged_retry",
-      "windowStartedAt": "2026-12-11T07:29:47+09:00",
-      "lastAttemptAt": "2026-12-11T07:29:47+09:00",
+      "windowStartedAt": "2026-12-16T06:33:09+09:00",
+      "lastAttemptAt": "2026-12-16T06:33:09+09:00",
       "runCount": 1,
       "mode": "full",
       "targetedSymbols": [
@@ -2384,7 +2384,7 @@
         "items": [
           "日本：値上がり/値下がり 735 / 737、東証プライム売買代金 6.76 兆円。",
           "海外投資家動向（週次）：-2,749.34億円。",
-          "米国：NYSE 1,010 / 1,016、NASDAQ 1,512 / 1,680で下落優勢。"
+          "米国：NYSE 747 / 1,280、NASDAQ 1,312 / 1,884で下落優勢。"
         ]
       },
       {
@@ -2392,31 +2392,31 @@
         "items": [
           "日本：TOPIX -29.52（-0.77%）に対し、グロース250 -5.13（-0.75%）。指数間の強弱が残る。",
           "日本の上位セクター：電気機器 +1.72%、情報・通信業 +1.34%、輸送用機器 +1.05%。米国の上位セクター：コミュニケーション・サービス +1.78%、ヘルスケア +1.33%、一般消費財・サービス +1.07%。",
-          "米国：SOX +372.89（+4.24%）、Russell2000 -6.87（-0.26%）。資金の広がりは未確認。"
+          "米国：SOX +54.08（+0.61%）、Russell2000 -6.79（-0.26%）。資金の広がりは未確認。"
         ]
       },
       {
         "title": "メインシナリオ",
         "items": [
           "TOPIX -29.52（-0.77%）の相対優位が続くか、グロース250 -5.13（-0.75%）の下落が縮小するかを確認。",
-          "米国はSOX +372.89（+4.24%）の底堅さが、S&P500 +19.60（+0.28%）・Nasdaq +253.62（+1.09%）の下落を吸収できるかが分岐。",
+          "米国はSOX +54.08（+0.61%）の底堅さが、S&P500 -25.23（-0.36%）・Nasdaq +20.60（+0.09%）の下落を吸収できるかが分岐。",
           "寄り付き確認：TOPIX 3,800.12 +0.56%。"
         ]
       },
       {
         "title": "崩れる条件",
         "items": [
-          "米国でS&P500/Nasdaqの下落とVIX -2.98（-11.36%）の上昇が同時に続く場合。",
+          "米国でS&P500/Nasdaqの下落とVIX +0.61（+2.48%）の上昇が同時に続く場合。",
           "日本でTOPIXの上昇が広がりを伴わず、グロース250 -5.13（-0.75%）の下落が拡大する場合。",
-          "個別株の下落が拡大：。"
+          "個別株の下落が拡大：シュッピン（3179） -20.79%、アイモバイル（6535） -16.17%、チェンジＨＤ（3962） -13.46%。"
         ]
       },
       {
         "title": "監視ポイント",
         "items": [
-          "日本の上昇率上位：。",
-          "日本の下落率上位：。",
-          "米国の主要指数：S&P500 +19.60（+0.28%）、Nasdaq +253.62（+1.09%）、SOX +372.89（+4.24%）。"
+          "日本の上昇率上位：ＪＤＩ（6740） +14.29%、ＨＥＮＮＧＥ（4475） +12.75%、セグエ（3968） +8.89%。",
+          "日本の下落率上位：シュッピン（3179） -20.79%、アイモバイル（6535） -16.17%、チェンジＨＤ（3962） -13.46%。",
+          "米国の主要指数：S&P500 -25.23（-0.36%）、Nasdaq +20.60（+0.09%）、SOX +54.08（+0.61%）。"
         ]
       }
     ],
@@ -5279,7 +5279,7 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-16T00:43:28+09:00",
+        "updatedAt": "2026-12-16T01:05:31+09:00",
         "source": {
           "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
           "url": "https://www.slickcharts.com/sp500",
@@ -5292,277 +5292,7 @@
         "validation": {},
         "top": [],
         "bottom": [],
-        "lastGood": {
-          "title": "米国市場（S&P500寄与度 推計・bp）",
-          "flag": "US",
-          "status": "verified-estimate",
-          "freshness": "stale",
-          "dataDate": "2026-12-11",
-          "asOf": "2026-12-11T16:00:00-04:00",
-          "updatedAt": "2026-12-12T20:48:09+09:00",
-          "source": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
-          "error": null,
-          "unit": "bp",
-          "official": false,
-          "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
-          "validation": {
-            "estimatedWeightedReturnPct": 0.3285,
-            "verifiedSP500ReturnPct": 0.28,
-            "differencePt": 0.0485,
-            "tolerancePt": 0.2,
-            "status": "passed"
-          },
-          "top": [
-            {
-              "rank": 1,
-              "symbol": "AVGO",
-              "name": "Broadcom Inc. Common Stock（AVGO）",
-              "close": "350.8",
-              "change": "+8.72%",
-              "weight": "2.60%",
-              "contribution": "+22.67bp",
-              "contributionBps": 22.672,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 2,
-              "symbol": "META",
-              "name": "Meta Platforms, Inc. Class A Common Stock（META）",
-              "close": "687.34",
-              "change": "+5.85%",
-              "weight": "2.73%",
-              "contribution": "+15.97bp",
-              "contributionBps": 15.9705,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 3,
-              "symbol": "MU",
-              "name": "Micron Technology, Inc.（MU）",
-              "close": "756.75",
-              "change": "+6.62%",
-              "weight": "1.33%",
-              "contribution": "+8.80bp",
-              "contributionBps": 8.8046,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 4,
-              "symbol": "NVDA",
-              "name": "Nvidia Corp（NVDA）",
-              "close": "127.53",
-              "change": "+1.56%",
-              "weight": "4.76%",
-              "contribution": "+7.43bp",
-              "contributionBps": 7.4256,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 5,
-              "symbol": "AMZN",
-              "name": "Amazon.Com Inc（AMZN）",
-              "close": "252.39",
-              "change": "+1.00%",
-              "weight": "4.24%",
-              "contribution": "+4.24bp",
-              "contributionBps": 4.24,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            }
-          ],
-          "bottom": [
-            {
-              "rank": 1,
-              "symbol": "AAPL",
-              "name": "Apple Inc.（AAPL）",
-              "close": "338.65",
-              "change": "-0.81%",
-              "weight": "7.65%",
-              "contribution": "-6.20bp",
-              "contributionBps": -6.1965,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 2,
-              "symbol": "XOM",
-              "name": "ExxonMobil Holdings Corporation（XOM）",
-              "close": "152.54",
-              "change": "-5.26%",
-              "weight": "0.97%",
-              "contribution": "-5.10bp",
-              "contributionBps": -5.1022,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 3,
-              "symbol": "CVX",
-              "name": "Chevron Corporation（CVX）",
-              "close": "198.47",
-              "change": "-5.53%",
-              "weight": "0.60%",
-              "contribution": "-3.32bp",
-              "contributionBps": -3.318,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 4,
-              "symbol": "GOOG",
-              "name": "Alphabet Inc. Class C Capital Stock（GOOG）",
-              "close": "264.8",
-              "change": "-1.32%",
-              "weight": "2.46%",
-              "contribution": "-3.25bp",
-              "contributionBps": -3.2472,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            },
-            {
-              "rank": 5,
-              "symbol": "GOOGL",
-              "name": "Alphabet Inc. Class A Common Stock（GOOGL）",
-              "close": "268.85",
-              "change": "-1.15%",
-              "weight": "2.64%",
-              "contribution": "-3.04bp",
-              "contributionBps": -3.036,
-              "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-            }
-          ],
-          "lastGood": {
-            "title": "米国市場（S&P500寄与度 推計・bp）",
-            "flag": "US",
-            "status": "verified-estimate",
-            "freshness": "stale",
-            "dataDate": "2026-12-11",
-            "asOf": "2026-12-11T16:00:00-04:00",
-            "updatedAt": "2026-12-12T20:30:28+09:00",
-            "source": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
-            "error": null,
-            "unit": "bp",
-            "official": false,
-            "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
-            "validation": {
-              "estimatedWeightedReturnPct": 0.3289,
-              "verifiedSP500ReturnPct": 0.28,
-              "differencePt": 0.0489,
-              "tolerancePt": 0.2,
-              "status": "passed"
-            },
-            "top": [
-              {
-                "rank": 1,
-                "symbol": "AVGO",
-                "name": "Broadcom Inc. Common Stock（AVGO）",
-                "close": "350.8",
-                "change": "+8.72%",
-                "weight": "2.60%",
-                "contribution": "+22.67bp",
-                "contributionBps": 22.672,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 2,
-                "symbol": "META",
-                "name": "Meta Platforms, Inc. Class A Common Stock（META）",
-                "close": "687.34",
-                "change": "+5.85%",
-                "weight": "2.73%",
-                "contribution": "+15.97bp",
-                "contributionBps": 15.9705,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 3,
-                "symbol": "MU",
-                "name": "Micron Technology, Inc.（MU）",
-                "close": "756.75",
-                "change": "+6.62%",
-                "weight": "1.33%",
-                "contribution": "+8.80bp",
-                "contributionBps": 8.8046,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 4,
-                "symbol": "NVDA",
-                "name": "Nvidia Corp（NVDA）",
-                "close": "127.53",
-                "change": "+1.56%",
-                "weight": "4.78%",
-                "contribution": "+7.46bp",
-                "contributionBps": 7.4568,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 5,
-                "symbol": "AMZN",
-                "name": "Amazon.Com Inc（AMZN）",
-                "close": "252.39",
-                "change": "+1.00%",
-                "weight": "4.24%",
-                "contribution": "+4.24bp",
-                "contributionBps": 4.24,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              }
-            ],
-            "bottom": [
-              {
-                "rank": 1,
-                "symbol": "AAPL",
-                "name": "Apple Inc.（AAPL）",
-                "close": "338.65",
-                "change": "-0.81%",
-                "weight": "7.64%",
-                "contribution": "-6.19bp",
-                "contributionBps": -6.1884,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 2,
-                "symbol": "XOM",
-                "name": "ExxonMobil Holdings Corporation（XOM）",
-                "close": "152.54",
-                "change": "-5.26%",
-                "weight": "0.97%",
-                "contribution": "-5.10bp",
-                "contributionBps": -5.1022,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 3,
-                "symbol": "CVX",
-                "name": "Chevron Corporation（CVX）",
-                "close": "198.47",
-                "change": "-5.53%",
-                "weight": "0.60%",
-                "contribution": "-3.32bp",
-                "contributionBps": -3.318,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 4,
-                "symbol": "GOOG",
-                "name": "Alphabet Inc. Class C Capital Stock（GOOG）",
-                "close": "264.8",
-                "change": "-1.32%",
-                "weight": "2.46%",
-                "contribution": "-3.25bp",
-                "contributionBps": -3.2472,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 5,
-                "symbol": "GOOGL",
-                "name": "Alphabet Inc. Class A Common Stock（GOOGL）",
-                "close": "268.85",
-                "change": "-1.15%",
-                "weight": "2.64%",
-                "contribution": "-3.04bp",
-                "contributionBps": -3.036,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-11。公式S&P寄与度ではない。"
-              }
-            ],
-            "lastGood": null
-          }
-        }
+        "lastGood": null
       }
     },
     "dataAsOf": "2026-08-17T16:00:00-04:00",
@@ -5571,28 +5301,28 @@
       "conclusion": {
         "title": "今日の結論",
         "main": "米国主要指数は下落、日本はTOPIXが小幅高だがグロース250は下落。大型株・半導体を軸に強弱が分かれる株式市場。",
-        "sub": "日経225 58,198.21 / TOPIX 3,785.84 / S&P500 7,066.17 / Nasdaq 23,587.96。"
+        "sub": "日経225 58,198.21 / TOPIX 3,785.84 / S&P500 6,959.35 / Nasdaq 23,329.35。"
       },
       "reason": {
         "title": "なぜ買われたか／売られたか",
         "items": [
           "日本：TOPIX -29.52（-0.77%）、値上がり/値下がり 735 / 737。",
-          "米国：SOX +372.89（+4.24%）に対し、S&P500 +19.60（+0.28%）、Nasdaq +253.62（+1.09%）。",
-          "日本の強いセクター：電気機器 +1.72%、情報・通信業 +1.34%。個別では。"
+          "米国：SOX +54.08（+0.61%）に対し、S&P500 -25.23（-0.36%）、Nasdaq +20.60（+0.09%）。",
+          "日本の強いセクター：電気機器 +1.72%、情報・通信業 +1.34%。個別ではＪＤＩ（6740） +14.29%、ＨＥＮＮＧＥ（4475） +12.75%。"
         ]
       },
       "risk": {
         "title": "リスク",
         "items": [
-          "米国はVIX -2.98（-11.36%）、NYSE値上がり/値下がり 1,010 / 1,016で内部下落が優勢。",
+          "米国はVIX +0.61（+2.48%）、NYSE値上がり/値下がり 747 / 1,280で内部下落が優勢。",
           "日本はグロース250 -5.13（-0.75%）で、TOPIXとの乖離に注意。",
-          "日本の下落率上位：。"
+          "日本の下落率上位：シュッピン（3179） -20.79%、アイモバイル（6535） -16.17%。"
         ]
       },
       "watch": {
         "title": "次の注目点",
         "items": [
-          "S&P500 +19.60（+0.28%）・Nasdaq +253.62（+1.09%）の下落が続くか、SOX +372.89（+4.24%）が下支えを維持するか。",
+          "S&P500 -25.23（-0.36%）・Nasdaq +20.60（+0.09%）の下落が続くか、SOX +54.08（+0.61%）が下支えを維持するか。",
           "日経225 / TOPIX / グロース250の方向と、値上がり・値下がり 735 / 737の広がり。",
           "次回寄り付き：TOPIX 3,800.12 +0.56%、日経225先物（CME参考） 58,840.00 +0.46%。"
         ]
@@ -5812,7 +5542,7 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-16T00:43:28+09:00",
+        "updatedAt": "2026-12-16T01:05:31+09:00",
         "source": {
           "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
           "url": "https://www.slickcharts.com/sp500",
@@ -5823,241 +5553,7 @@
         "validation": {},
         "gainers": [],
         "losers": [],
-        "lastGood": {
-          "title": "米国市場の大幅上昇・下落銘柄（S&P500構成銘柄）",
-          "flag": "US",
-          "status": "verified",
-          "freshness": "stale",
-          "dataDate": "2026-12-11",
-          "asOf": "2026-12-11T16:00:00-04:00",
-          "updatedAt": "2026-12-12T20:48:09+09:00",
-          "source": {
-            "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
-            "url": "https://www.slickcharts.com/sp500",
-            "basisDateUrl": "https://www.slickcharts.com/sp500/returns/details"
-          },
-          "error": null,
-          "universe": "S&P 500 constituents",
-          "validation": {
-            "estimatedWeightedReturnPct": 0.3285,
-            "verifiedSP500ReturnPct": 0.28,
-            "differencePt": 0.0485,
-            "tolerancePt": 0.2,
-            "status": "passed"
-          },
-          "gainers": [
-            {
-              "rank": 1,
-              "symbol": "UAL",
-              "name": "United Airlines Holdings, Inc. Common Stock（UAL）",
-              "close": "113.19",
-              "dayChange": "+11.04",
-              "change": "+10.81%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 2,
-              "symbol": "AVGO",
-              "name": "Broadcom Inc. Common Stock（AVGO）",
-              "close": "350.8",
-              "dayChange": "+28.14",
-              "change": "+8.72%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 3,
-              "symbol": "COHR",
-              "name": "Coherent Corp.（COHR）",
-              "close": "255.83",
-              "dayChange": "+16.64",
-              "change": "+6.96%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 4,
-              "symbol": "LUV",
-              "name": "Southwest Airlines Co.（LUV）",
-              "close": "43.74",
-              "dayChange": "+2.8",
-              "change": "+6.84%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 5,
-              "symbol": "TER",
-              "name": "Teradyne, Inc. Common Stock（TER）",
-              "close": "225.77",
-              "dayChange": "+14.33",
-              "change": "+6.78%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            }
-          ],
-          "losers": [
-            {
-              "rank": 1,
-              "symbol": "DELL",
-              "name": "Dell Technologies Inc.（DELL）",
-              "close": "300.8",
-              "dayChange": "-29.19",
-              "change": "-8.85%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 2,
-              "symbol": "PFG",
-              "name": "Principal Financial Group, Inc.（PFG）",
-              "close": "89.64",
-              "dayChange": "-8.47",
-              "change": "-8.63%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 3,
-              "symbol": "APA",
-              "name": "APA Corporation Common Stock（APA）",
-              "close": "39.98",
-              "dayChange": "-3.6",
-              "change": "-8.26%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 4,
-              "symbol": "HAL",
-              "name": "Halliburton Company（HAL）",
-              "close": "27.82",
-              "dayChange": "-2.41",
-              "change": "-7.97%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 5,
-              "symbol": "CF",
-              "name": "CF Industries Holding, Inc.（CF）",
-              "close": "107.03",
-              "dayChange": "-8.54",
-              "change": "-7.39%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-            }
-          ],
-          "lastGood": {
-            "title": "米国市場の大幅上昇・下落銘柄（S&P500構成銘柄）",
-            "flag": "US",
-            "status": "verified",
-            "freshness": "stale",
-            "dataDate": "2026-12-11",
-            "asOf": "2026-12-11T16:00:00-04:00",
-            "updatedAt": "2026-12-12T20:30:28+09:00",
-            "source": {
-              "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
-              "url": "https://www.slickcharts.com/sp500",
-              "basisDateUrl": "https://www.slickcharts.com/sp500/returns/details"
-            },
-            "error": null,
-            "universe": "S&P 500 constituents",
-            "validation": {
-              "estimatedWeightedReturnPct": 0.3289,
-              "verifiedSP500ReturnPct": 0.28,
-              "differencePt": 0.0489,
-              "tolerancePt": 0.2,
-              "status": "passed"
-            },
-            "gainers": [
-              {
-                "rank": 1,
-                "symbol": "UAL",
-                "name": "United Airlines Holdings, Inc. Common Stock（UAL）",
-                "close": "113.19",
-                "dayChange": "+11.04",
-                "change": "+10.81%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 2,
-                "symbol": "AVGO",
-                "name": "Broadcom Inc. Common Stock（AVGO）",
-                "close": "350.8",
-                "dayChange": "+28.14",
-                "change": "+8.72%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 3,
-                "symbol": "COHR",
-                "name": "Coherent Corp.（COHR）",
-                "close": "255.83",
-                "dayChange": "+16.64",
-                "change": "+6.96%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 4,
-                "symbol": "LUV",
-                "name": "Southwest Airlines Co.（LUV）",
-                "close": "43.74",
-                "dayChange": "+2.8",
-                "change": "+6.84%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 5,
-                "symbol": "TER",
-                "name": "Teradyne, Inc. Common Stock（TER）",
-                "close": "225.77",
-                "dayChange": "+14.33",
-                "change": "+6.78%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              }
-            ],
-            "losers": [
-              {
-                "rank": 1,
-                "symbol": "DELL",
-                "name": "Dell Technologies Inc.（DELL）",
-                "close": "300.8",
-                "dayChange": "-29.19",
-                "change": "-8.85%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 2,
-                "symbol": "PFG",
-                "name": "Principal Financial Group, Inc.（PFG）",
-                "close": "89.64",
-                "dayChange": "-8.47",
-                "change": "-8.63%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 3,
-                "symbol": "APA",
-                "name": "APA Corporation Common Stock（APA）",
-                "close": "39.98",
-                "dayChange": "-3.6",
-                "change": "-8.26%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 4,
-                "symbol": "HAL",
-                "name": "Halliburton Company（HAL）",
-                "close": "27.82",
-                "dayChange": "-2.41",
-                "change": "-7.97%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 5,
-                "symbol": "CF",
-                "name": "CF Industries Holding, Inc.（CF）",
-                "close": "107.03",
-                "dayChange": "-8.54",
-                "change": "-7.39%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-11。材料要因は別途ニュース確認。"
-              }
-            ],
-            "lastGood": null
-          }
-        }
+        "lastGood": null
       },
       "japan": {
         "title": "日本市場の大幅上昇・下落銘柄（東証プライム）",
@@ -6294,7 +5790,7 @@
       "freshness": "unavailable",
       "dataDate": null,
       "asOf": null,
-      "updatedAt": "2026-12-14T21:50:36+09:00",
+      "updatedAt": "2026-12-16T03:41:44+09:00",
       "source": {
         "tradersWeb": {
           "name": "トレーダーズ・ウェブ Market Flash",
@@ -6305,7 +5801,7 @@
           "url": "https://s.kabutan.jp/news/"
         }
       },
-      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-14",
+      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-16",
       "summary": {},
       "tradersWebHighlights": [],
       "gainers": [],
@@ -6394,41 +5890,27 @@
         "title": "東京市場 朝の寄り付き分析",
         "flag": "JP",
         "status": "東京寄り付きデータ取得済み",
-        "dataDate": "2026-12-14",
-        "updatedAt": "2026-12-14T22:53:07+09:00",
+        "dataDate": "2026-12-16",
+        "updatedAt": "2026-12-16T04:26:32+09:00",
         "source": "Yahoo Finance chart API（日経225・FX・CME参考先物） / Google Finance（TOPIX）",
         "metrics": [
           {
-            "label": "日経225",
-            "value": "58,683.56",
-            "change": "+1.94%",
-            "note": "寄り値 58,118.90 / ギャップ +0.96% / 寄り後 +0.97%"
-          },
-          {
             "label": "TOPIX",
-            "value": "3,800.12",
-            "change": "+0.56%",
-            "note": "寄り値 3,800.12 / ギャップ +0.56% / 寄り後 +0.00%"
-          },
-          {
-            "label": "USD/JPY",
-            "value": "161.587",
-            "change": "+0.11%",
-            "note": "08:55以降の変化 / 08:55近辺 161.413"
+            "value": "3,785.84",
+            "change": "-0.77%",
+            "note": "寄り値 3,806.83 / ギャップ -0.22% / 寄り後 -0.55%"
           },
           {
             "label": "日経225先物（CME参考）",
-            "value": "58,840.00",
-            "change": "+0.46%",
+            "value": "58,085.00",
+            "change": "-0.24%",
             "note": "CME参考値。大阪取引所先物とは別銘柄として表示"
           }
         ],
         "insights": [
-          "日経225はギャップアップ後も買いが継続。寄り付きの強さが維持されています。",
-          "日経225とTOPIXが同方向で、市場全体の方向は比較的整合的です。",
-          "USD/JPYは08:55以降 +0.11%。日本株の外需・先物方向との整合性を確認します。"
+          "当日寄り付きの1分足が取得できていないため、前日終値を寄り付きデータとして代用しません。"
         ],
-        "judgement": "寄り後も買い優勢。先物・USD/JPY・TOPIXが追随する限り、東京時間は上方向を優先します。",
+        "judgement": "寄り後15分の方向と日経225/TOPIXの一致を優先。高寄り・安寄りだけでは方向判定しません。",
         "errors": []
       },
       "usPremarket": {
@@ -6502,7 +5984,7 @@
         "steps": [
           {
             "label": "東京市場",
-            "text": "2026-12-14 / 日経225 58,683.56 +1.94% / TOPIX 3,800.12 +0.56%"
+            "text": "2026-12-16 / 日経225先物（CME参考） 58,085.00 -0.24% / TOPIX 3,785.84 -0.77%"
           },
           {
             "label": "米国プレマーケット",
@@ -6510,13 +5992,13 @@
           },
           {
             "label": "米国通常市場（直近終値）",
-            "text": "S&P500 +19.60（+0.28%） / Nasdaq +253.62（+1.09%）"
+            "text": "S&P500 -25.23（-0.36%） / Nasdaq +20.60（+0.09%）"
           }
         ],
-        "conclusion": "東京市場と米国株先物の方向が一致。日米で同じリスク選好が引き継がれている可能性が高まっています。"
+        "conclusion": "東京寄り付きと米国プレマーケットの方向が同じかを確認し、NY通常取引へ引き継がれるかを判定します。"
       }
     },
-    "sessionDataUpdatedAt": "2026-12-15T17:50:59+09:00",
+    "sessionDataUpdatedAt": "2026-12-16T04:26:33+09:00",
     "sourceStatus": "Google Sheetsから更新＋日経VI・日経バリュエーション自動連携",
     "sources": [
       {
