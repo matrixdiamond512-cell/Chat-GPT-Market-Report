@@ -1,18 +1,162 @@
 {
   "schemaVersion": "1.0.0",
-  "status": "ok",
-  "freshness": "fresh",
-  "dataDate": "2026-12-11",
-  "asOf": "2026-12-11T09:29-05:00",
-  "updatedAt": "2026-12-12T13:29:53+09:00",
+  "status": "unavailable",
+  "freshness": "unavailable",
+  "dataDate": null,
+  "asOf": null,
+  "updatedAt": "2026-12-15T17:55:49+09:00",
   "source": {
     "name": "Yahoo Finance Chart API",
     "method": "1m interval, includePrePost=true, New York 04:00-09:30"
   },
   "error": null,
   "current": {
+    "status": "unavailable",
+    "freshness": "unavailable",
+    "dataDate": null,
+    "asOf": null,
+    "updatedAt": "2026-12-15T17:55:49+09:00",
+    "source": {
+      "name": "Yahoo Finance Chart API",
+      "method": "1m interval, includePrePost=true, New York 04:00-09:30"
+    },
+    "error": null,
+    "universeSize": 50,
+    "fetchedCount": 0,
+    "coverageRatio": 0.0,
+    "topGainers": [],
+    "topLosers": [],
+    "topVolume": [],
+    "breadth": {},
+    "sectorBreadth": {},
+    "indexFutures": {
+      "sp500": {
+        "symbol": "ES=F",
+        "label": "S&P500先物",
+        "status": "unavailable",
+        "error": "ES=F: no 04:00-09:30 data for 2026-12-15"
+      },
+      "nasdaq100": {
+        "symbol": "NQ=F",
+        "label": "Nasdaq100先物",
+        "status": "unavailable",
+        "error": "NQ=F: no 04:00-09:30 data for 2026-12-15"
+      },
+      "dow": {
+        "symbol": "YM=F",
+        "label": "Dow先物",
+        "status": "unavailable",
+        "error": "YM=F: no 04:00-09:30 data for 2026-12-15"
+      },
+      "russell2000": {
+        "symbol": "RTY=F",
+        "label": "Russell2000先物",
+        "status": "unavailable",
+        "error": "RTY=F: no 04:00-09:30 data for 2026-12-15"
+      },
+      "vix": {
+        "symbol": "^VIX",
+        "label": "VIX",
+        "status": "unavailable",
+        "error": "^VIX: no 04:00-09:30 data for 2026-12-15"
+      },
+      "us10y": {
+        "symbol": "^TNX",
+        "label": "米10年債",
+        "status": "unavailable",
+        "error": "^TNX: no 04:00-09:30 data for 2026-12-15"
+      },
+      "dxy": {
+        "symbol": "DX-Y.NYB",
+        "label": "ドル指数",
+        "status": "unavailable",
+        "error": "DX-Y.NYB: no 04:00-09:30 data for 2026-12-15"
+      },
+      "usdjpy": {
+        "symbol": "JPY=X",
+        "label": "USD/JPY",
+        "status": "unavailable",
+        "error": "JPY=X: no 04:00-09:30 data for 2026-12-15"
+      },
+      "gold": {
+        "symbol": "GC=F",
+        "label": "Gold",
+        "status": "unavailable",
+        "error": "GC=F: no 04:00-09:30 data for 2026-12-15"
+      },
+      "wti": {
+        "symbol": "CL=F",
+        "label": "WTI",
+        "status": "unavailable",
+        "error": "CL=F: no 04:00-09:30 data for 2026-12-15"
+      },
+      "btc": {
+        "symbol": "BTC-USD",
+        "label": "BTCUSD",
+        "status": "unavailable",
+        "error": "BTC-USD: no 04:00-09:30 data for 2026-12-15"
+      }
+    },
+    "analysis": {
+      "label": "判定保留",
+      "comment": "取得率70%未満のため、市場全体の強い断定は行いません。"
+    },
+    "errors": [
+      "QCOM: QCOM: no 04:00-09:30 data for 2026-12-15",
+      "INTC: INTC: no 04:00-09:30 data for 2026-12-15",
+      "AMD: AMD: no 04:00-09:30 data for 2026-12-15",
+      "AVGO: AVGO: no 04:00-09:30 data for 2026-12-15",
+      "MU: MU: no 04:00-09:30 data for 2026-12-15",
+      "NVDA: NVDA: no 04:00-09:30 data for 2026-12-15",
+      "AMAT: AMAT: no 04:00-09:30 data for 2026-12-15",
+      "LRCX: LRCX: no 04:00-09:30 data for 2026-12-15",
+      "AAPL: AAPL: no 04:00-09:30 data for 2026-12-15",
+      "MSFT: MSFT: no 04:00-09:30 data for 2026-12-15",
+      "AMZN: AMZN: no 04:00-09:30 data for 2026-12-15",
+      "GOOGL: GOOGL: no 04:00-09:30 data for 2026-12-15",
+      "META: META: no 04:00-09:30 data for 2026-12-15",
+      "CRM: CRM: no 04:00-09:30 data for 2026-12-15",
+      "NFLX: NFLX: no 04:00-09:30 data for 2026-12-15",
+      "PLTR: PLTR: no 04:00-09:30 data for 2026-12-15",
+      "ORCL: ORCL: no 04:00-09:30 data for 2026-12-15",
+      "TSLA: TSLA: no 04:00-09:30 data for 2026-12-15",
+      "UBER: UBER: no 04:00-09:30 data for 2026-12-15",
+      "ABNB: ABNB: no 04:00-09:30 data for 2026-12-15",
+      "JPM: JPM: no 04:00-09:30 data for 2026-12-15",
+      "BAC: BAC: no 04:00-09:30 data for 2026-12-15",
+      "WFC: WFC: no 04:00-09:30 data for 2026-12-15",
+      "C: C: no 04:00-09:30 data for 2026-12-15",
+      "GS: GS: no 04:00-09:30 data for 2026-12-15",
+      "MS: MS: no 04:00-09:30 data for 2026-12-15",
+      "BRK-B: BRK-B: no 04:00-09:30 data for 2026-12-15",
+      "XOM: XOM: no 04:00-09:30 data for 2026-12-15",
+      "CVX: CVX: no 04:00-09:30 data for 2026-12-15",
+      "COP: COP: no 04:00-09:30 data for 2026-12-15",
+      "SLB: SLB: no 04:00-09:30 data for 2026-12-15",
+      "WMT: WMT: no 04:00-09:30 data for 2026-12-15",
+      "COST: COST: no 04:00-09:30 data for 2026-12-15",
+      "HD: HD: no 04:00-09:30 data for 2026-12-15",
+      "MCD: MCD: no 04:00-09:30 data for 2026-12-15",
+      "NKE: NKE: no 04:00-09:30 data for 2026-12-15",
+      "TGT: TGT: no 04:00-09:30 data for 2026-12-15",
+      "UNH: UNH: no 04:00-09:30 data for 2026-12-15",
+      "JNJ: JNJ: no 04:00-09:30 data for 2026-12-15",
+      "LLY: LLY: no 04:00-09:30 data for 2026-12-15",
+      "ABBV: ABBV: no 04:00-09:30 data for 2026-12-15",
+      "MRK: MRK: no 04:00-09:30 data for 2026-12-15",
+      "PFE: PFE: no 04:00-09:30 data for 2026-12-15",
+      "CAT: CAT: no 04:00-09:30 data for 2026-12-15",
+      "GE: GE: no 04:00-09:30 data for 2026-12-15",
+      "BA: BA: no 04:00-09:30 data for 2026-12-15",
+      "LMT: LMT: no 04:00-09:30 data for 2026-12-15",
+      "RTX: RTX: no 04:00-09:30 data for 2026-12-15",
+      "DIS: DIS: no 04:00-09:30 data for 2026-12-15",
+      "T: T: no 04:00-09:30 data for 2026-12-15"
+    ]
+  },
+  "lastGood": {
     "status": "ok",
-    "freshness": "fresh",
+    "freshness": "stale",
     "dataDate": "2026-12-11",
     "asOf": "2026-12-11T09:29-05:00",
     "updatedAt": "2026-12-12T13:29:53+09:00",
@@ -576,1124 +720,137 @@
     },
     "errors": []
   },
-  "lastGood": {
-    "status": "ok",
-    "freshness": "stale",
-    "dataDate": "2026-12-10",
-    "asOf": "2026-12-10T09:29-05:00",
-    "updatedAt": "2026-12-11T13:44:54+09:00",
-    "source": {
-      "name": "Yahoo Finance Chart API",
-      "method": "1m interval, includePrePost=true, New York 04:00-09:30"
-    },
-    "error": null,
-    "universeSize": 50,
-    "fetchedCount": 50,
-    "coverageRatio": 100.0,
-    "topGainers": [
-      {
-        "symbol": "AVGO",
-        "name": "AVGO",
-        "sector": "半導体・AI",
-        "price": 323.6,
-        "changePct": 2.285299,
-        "change": "+2.29%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "META",
-        "name": "META",
-        "sector": "大型テック",
-        "price": 656.93,
-        "changePct": 0.884562,
-        "change": "+0.88%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:13-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "TSLA",
-        "name": "TSLA",
-        "sector": "高β・成長",
-        "price": 349.3,
-        "changePct": 0.080225,
-        "change": "+0.08%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "SLB",
-        "name": "SLB",
-        "sector": "エネルギー",
-        "price": 48.6,
-        "changePct": 0.0,
-        "change": "+0.00%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T05:02-05:00",
-        "volumeWindowEnd": "2026-12-10T05:04-05:00",
-        "asOf": "2026-12-10T05:04-05:00"
-      },
-      {
-        "symbol": "XOM",
-        "name": "XOM",
-        "sector": "エネルギー",
-        "price": 163.13,
-        "changePct": -0.11022,
-        "change": "-0.11%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:24-05:00",
-        "volumeWindowEnd": "2026-12-10T09:12-05:00",
-        "asOf": "2026-12-10T09:12-05:00"
-      },
-      {
-        "symbol": "COP",
-        "name": "COP",
-        "sector": "エネルギー",
-        "price": 135.9,
-        "changePct": -0.161622,
-        "change": "-0.16%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T07:21-05:00",
-        "volumeWindowEnd": "2026-12-10T09:01-05:00",
-        "asOf": "2026-12-10T09:01-05:00"
-      },
-      {
-        "symbol": "PFE",
-        "name": "PFE",
-        "sector": "ヘルスケア",
-        "price": 28.29,
-        "changePct": -0.281988,
-        "change": "-0.28%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:01-05:00",
-        "volumeWindowEnd": "2026-12-10T09:12-05:00",
-        "asOf": "2026-12-10T09:12-05:00"
-      },
-      {
-        "symbol": "CVX",
-        "name": "CVX",
-        "sector": "エネルギー",
-        "price": 211.65,
-        "changePct": -0.339031,
-        "change": "-0.34%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T06:27-05:00",
-        "volumeWindowEnd": "2026-12-10T08:36-05:00",
-        "asOf": "2026-12-10T08:36-05:00"
-      },
-      {
-        "symbol": "LLY",
-        "name": "LLY",
-        "sector": "ヘルスケア",
-        "price": 1401.0,
-        "changePct": -0.475247,
-        "change": "-0.48%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:14-05:00",
-        "asOf": "2026-12-10T09:14-05:00"
-      },
-      {
-        "symbol": "ABBV",
-        "name": "ABBV",
-        "sector": "ヘルスケア",
-        "price": 290.15,
-        "changePct": -0.476778,
-        "change": "-0.48%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T06:19-05:00",
-        "volumeWindowEnd": "2026-12-10T09:10-05:00",
-        "asOf": "2026-12-10T09:10-05:00"
-      }
-    ],
-    "topLosers": [
-      {
-        "symbol": "TGT",
-        "name": "TGT",
-        "sector": "消費",
-        "price": 165.2494,
-        "changePct": -3.796123,
-        "change": "-3.80%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:17-05:00",
-        "volumeWindowEnd": "2026-12-10T09:13-05:00",
-        "asOf": "2026-12-10T09:13-05:00"
-      },
-      {
-        "symbol": "CAT",
-        "name": "CAT",
-        "sector": "資本財・防衛",
-        "price": 554.75,
-        "changePct": -3.499922,
-        "change": "-3.50%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T05:08-05:00",
-        "volumeWindowEnd": "2026-12-10T09:14-05:00",
-        "asOf": "2026-12-10T09:14-05:00"
-      },
-      {
-        "symbol": "LRCX",
-        "name": "LRCX",
-        "sector": "半導体・AI",
-        "price": 185.3,
-        "changePct": -3.348633,
-        "change": "-3.35%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "AMAT",
-        "name": "AMAT",
-        "sector": "半導体・AI",
-        "price": 315.13,
-        "changePct": -3.328425,
-        "change": "-3.33%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:01-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "INTC",
-        "name": "INTC",
-        "sector": "半導体・AI",
-        "price": 55.64,
-        "changePct": -3.318853,
-        "change": "-3.32%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "QCOM",
-        "name": "QCOM",
-        "sector": "半導体・AI",
-        "price": 156.43,
-        "changePct": -2.820401,
-        "change": "-2.82%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "MU",
-        "name": "MU",
-        "sector": "半導体・AI",
-        "price": 725.44,
-        "changePct": -1.845538,
-        "change": "-1.85%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "AMD",
-        "name": "AMD",
-        "sector": "半導体・AI",
-        "price": 430.0,
-        "changePct": -1.792851,
-        "change": "-1.79%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "NKE",
-        "name": "NKE",
-        "sector": "消費",
-        "price": 34.72,
-        "changePct": -1.503546,
-        "change": "-1.50%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:10-05:00",
-        "asOf": "2026-12-10T09:10-05:00"
-      },
-      {
-        "symbol": "NVDA",
-        "name": "NVDA",
-        "sector": "半導体・AI",
-        "price": 130.83,
-        "changePct": -1.498268,
-        "change": "-1.50%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      }
-    ],
-    "topVolume": [
-      {
-        "symbol": "AAPL",
-        "name": "AAPL",
-        "sector": "大型テック",
-        "price": 348.06,
-        "changePct": -1.195106,
-        "change": "-1.20%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "ABBV",
-        "name": "ABBV",
-        "sector": "ヘルスケア",
-        "price": 290.15,
-        "changePct": -0.476778,
-        "change": "-0.48%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T06:19-05:00",
-        "volumeWindowEnd": "2026-12-10T09:10-05:00",
-        "asOf": "2026-12-10T09:10-05:00"
-      },
-      {
-        "symbol": "ABNB",
-        "name": "ABNB",
-        "sector": "高β・成長",
-        "price": 188.0,
-        "changePct": -0.833421,
-        "change": "-0.83%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T07:43-05:00",
-        "volumeWindowEnd": "2026-12-10T09:27-05:00",
-        "asOf": "2026-12-10T09:27-05:00"
-      },
-      {
-        "symbol": "AMAT",
-        "name": "AMAT",
-        "sector": "半導体・AI",
-        "price": 315.13,
-        "changePct": -3.328425,
-        "change": "-3.33%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:01-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "AMD",
-        "name": "AMD",
-        "sector": "半導体・AI",
-        "price": 430.0,
-        "changePct": -1.792851,
-        "change": "-1.79%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "AMZN",
-        "name": "AMZN",
-        "sector": "大型テック",
-        "price": 254.61,
-        "changePct": -1.141526,
-        "change": "-1.14%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:01-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "AVGO",
-        "name": "AVGO",
-        "sector": "半導体・AI",
-        "price": 323.6,
-        "changePct": 2.285299,
-        "change": "+2.29%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:00-05:00",
-        "volumeWindowEnd": "2026-12-10T09:29-05:00",
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      {
-        "symbol": "BA",
-        "name": "BA",
-        "sector": "資本財・防衛",
-        "price": 161.05,
-        "changePct": -0.831281,
-        "change": "-0.83%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:08-05:00",
-        "volumeWindowEnd": "2026-12-10T09:11-05:00",
-        "asOf": "2026-12-10T09:11-05:00"
-      },
-      {
-        "symbol": "BAC",
-        "name": "BAC",
-        "sector": "金融",
-        "price": 46.0157,
-        "changePct": -0.913652,
-        "change": "-0.91%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:02-05:00",
-        "volumeWindowEnd": "2026-12-10T09:13-05:00",
-        "asOf": "2026-12-10T09:13-05:00"
-      },
-      {
-        "symbol": "BRK-B",
-        "name": "BRK-B",
-        "sector": "金融",
-        "price": 568.5,
-        "changePct": -0.523194,
-        "change": "-0.52%",
-        "volume": 0,
-        "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-        "volumeWindowStart": "2026-12-10T04:10-05:00",
-        "volumeWindowEnd": "2026-12-10T09:14-05:00",
-        "asOf": "2026-12-10T09:14-05:00"
-      }
-    ],
-    "breadth": {
-      "up": 3,
-      "down": 46,
-      "flat": 1,
-      "flatThresholdPct": 0.05,
-      "label": "監視銘柄ベース"
-    },
-    "sectorBreadth": {
-      "半導体・AI": {
-        "up": 1,
-        "down": 7,
-        "flat": 0,
-        "averageChangePct": -1.9585,
-        "judgement": "弱い"
-      },
-      "大型テック": {
-        "up": 1,
-        "down": 7,
-        "flat": 0,
-        "averageChangePct": -0.824,
-        "judgement": "弱い"
-      },
-      "高β・成長": {
-        "up": 1,
-        "down": 3,
-        "flat": 0,
-        "averageChangePct": -0.4483,
-        "judgement": "弱い"
-      },
-      "金融": {
-        "up": 0,
-        "down": 7,
-        "flat": 0,
-        "averageChangePct": -1.111,
-        "judgement": "弱い"
-      },
-      "エネルギー": {
-        "up": 0,
-        "down": 3,
-        "flat": 1,
-        "averageChangePct": -0.1527,
-        "judgement": "弱い"
-      },
-      "消費": {
-        "up": 0,
-        "down": 6,
-        "flat": 0,
-        "averageChangePct": -1.5301,
-        "judgement": "弱い"
-      },
-      "ヘルスケア": {
-        "up": 0,
-        "down": 6,
-        "flat": 0,
-        "averageChangePct": -0.5308,
-        "judgement": "弱い"
-      },
-      "資本財・防衛": {
-        "up": 0,
-        "down": 5,
-        "flat": 0,
-        "averageChangePct": -1.3645,
-        "judgement": "弱い"
-      },
-      "その他": {
-        "up": 0,
-        "down": 2,
-        "flat": 0,
-        "averageChangePct": -0.6303,
-        "judgement": "弱い"
-      }
-    },
-    "indexFutures": {
-      "sp500": {
-        "symbol": "ES=F",
-        "label": "S&P500先物",
-        "change": "+2.04%",
-        "changePct": 2.03814,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "nasdaq100": {
-        "symbol": "NQ=F",
-        "label": "Nasdaq100先物",
-        "change": "+2.20%",
-        "changePct": 2.197771,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "dow": {
-        "symbol": "YM=F",
-        "label": "Dow先物",
-        "change": "+2.03%",
-        "changePct": 2.031148,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "russell2000": {
-        "symbol": "RTY=F",
-        "label": "Russell2000先物",
-        "change": "+2.09%",
-        "changePct": 2.08655,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "vix": {
-        "symbol": "^VIX",
-        "label": "VIX",
-        "change": "+6.37%",
-        "changePct": 6.36758,
-        "asOf": "2026-12-10T09:25-05:00"
-      },
-      "us10y": {
-        "symbol": "^TNX",
-        "label": "米10年債",
-        "change": "+0.61%",
-        "changePct": 0.607657,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "dxy": {
-        "symbol": "DX-Y.NYB",
-        "label": "ドル指数",
-        "change": "-0.54%",
-        "changePct": -0.542254,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "usdjpy": {
-        "symbol": "JPY=X",
-        "label": "USD/JPY",
-        "status": "unavailable",
-        "error": "JPY=X: no 04:00-09:30 data for 2026-12-10"
-      },
-      "gold": {
-        "symbol": "GC=F",
-        "label": "Gold",
-        "change": "+1.67%",
-        "changePct": 1.671202,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "wti": {
-        "symbol": "CL=F",
-        "label": "WTI",
-        "change": "+1.03%",
-        "changePct": 1.025516,
-        "asOf": "2026-12-10T09:29-05:00"
-      },
-      "btc": {
-        "symbol": "BTC-USD",
-        "label": "BTCUSD",
-        "status": "unavailable",
-        "error": "BTC-USD: no 04:00-09:30 data for 2026-12-10"
-      }
-    },
-    "analysis": {
-      "label": "監視銘柄ベースの総合判定",
-      "comment": "指数は上昇しているが、監視銘柄の広がりは限定的。全面的なリスクオンとは断定しません。"
-    },
-    "errors": []
-  },
   "universeSize": 50,
-  "fetchedCount": 50,
-  "coverageRatio": 100.0,
-  "topGainers": [
-    {
-      "symbol": "META",
-      "name": "META",
-      "sector": "大型テック",
-      "price": 668.94,
-      "changePct": 3.01845,
-      "change": "+3.02%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "ABNB",
-      "name": "ABNB",
-      "sector": "高β・成長",
-      "price": 189.07,
-      "changePct": 2.716358,
-      "change": "+2.72%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:07-05:00",
-      "volumeWindowEnd": "2026-12-11T09:27-05:00",
-      "asOf": "2026-12-11T09:27-05:00"
-    },
-    {
-      "symbol": "MU",
-      "name": "MU",
-      "sector": "半導体・AI",
-      "price": 727.67,
-      "changePct": 2.521944,
-      "change": "+2.52%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "AVGO",
-      "name": "AVGO",
-      "sector": "半導体・AI",
-      "price": 330.0,
-      "changePct": 2.27484,
-      "change": "+2.27%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "AMAT",
-      "name": "AMAT",
-      "sector": "半導体・AI",
-      "price": 302.52,
-      "changePct": 1.892893,
-      "change": "+1.89%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "GE",
-      "name": "GE",
-      "sector": "資本財・防衛",
-      "price": 339.93,
-      "changePct": 1.471642,
-      "change": "+1.47%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:06-05:00",
-      "volumeWindowEnd": "2026-12-11T09:13-05:00",
-      "asOf": "2026-12-11T09:13-05:00"
-    },
-    {
-      "symbol": "LRCX",
-      "name": "LRCX",
-      "sector": "半導体・AI",
-      "price": 179.96,
-      "changePct": 1.175015,
-      "change": "+1.18%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:02-05:00",
-      "volumeWindowEnd": "2026-12-11T09:28-05:00",
-      "asOf": "2026-12-11T09:28-05:00"
-    },
-    {
-      "symbol": "INTC",
-      "name": "INTC",
-      "sector": "半導体・AI",
-      "price": 53.67,
-      "changePct": 0.731982,
-      "change": "+0.73%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "MRK",
-      "name": "MRK",
-      "sector": "ヘルスケア",
-      "price": 140.48,
-      "changePct": 0.716949,
-      "change": "+0.72%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T07:01-05:00",
-      "volumeWindowEnd": "2026-12-11T07:28-05:00",
-      "asOf": "2026-12-11T07:28-05:00"
-    },
-    {
-      "symbol": "HD",
-      "name": "HD",
-      "sector": "消費",
-      "price": 347.2,
-      "changePct": 0.593945,
-      "change": "+0.59%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:28-05:00",
-      "volumeWindowEnd": "2026-12-11T09:14-05:00",
-      "asOf": "2026-12-11T09:14-05:00"
-    }
-  ],
-  "topLosers": [
-    {
-      "symbol": "XOM",
-      "name": "XOM",
-      "sector": "エネルギー",
-      "price": 154.8,
-      "changePct": -3.856903,
-      "change": "-3.86%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:14-05:00",
-      "asOf": "2026-12-11T09:14-05:00"
-    },
-    {
-      "symbol": "COP",
-      "name": "COP",
-      "sector": "エネルギー",
-      "price": 130.0858,
-      "changePct": -3.782692,
-      "change": "-3.78%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:09-05:00",
-      "volumeWindowEnd": "2026-12-11T09:07-05:00",
-      "asOf": "2026-12-11T09:07-05:00"
-    },
-    {
-      "symbol": "CVX",
-      "name": "CVX",
-      "sector": "エネルギー",
-      "price": 202.5,
-      "changePct": -3.608149,
-      "change": "-3.61%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:14-05:00",
-      "asOf": "2026-12-11T09:14-05:00"
-    },
-    {
-      "symbol": "SLB",
-      "name": "SLB",
-      "sector": "エネルギー",
-      "price": 45.33,
-      "changePct": -2.683555,
-      "change": "-2.68%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:11-05:00",
-      "asOf": "2026-12-11T09:11-05:00"
-    },
-    {
-      "symbol": "GOOGL",
-      "name": "GOOGL",
-      "sector": "大型テック",
-      "price": 266.29,
-      "changePct": -2.092066,
-      "change": "-2.09%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "PLTR",
-      "name": "PLTR",
-      "sector": "高β・成長",
-      "price": 178.38,
-      "changePct": -1.376679,
-      "change": "-1.38%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "NFLX",
-      "name": "NFLX",
-      "sector": "大型テック",
-      "price": 59.31,
-      "changePct": -1.133522,
-      "change": "-1.13%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:02-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "MSFT",
-      "name": "MSFT",
-      "sector": "大型テック",
-      "price": 437.0,
-      "changePct": -1.041667,
-      "change": "-1.04%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "UBER",
-      "name": "UBER",
-      "sector": "高β・成長",
-      "price": 60.08,
-      "changePct": -0.776218,
-      "change": "-0.78%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:14-05:00",
-      "asOf": "2026-12-11T09:14-05:00"
-    },
-    {
-      "symbol": "TSLA",
-      "name": "TSLA",
-      "sector": "高β・成長",
-      "price": 345.84,
-      "changePct": -0.583551,
-      "change": "-0.58%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    }
-  ],
-  "topVolume": [
-    {
-      "symbol": "AAPL",
-      "name": "AAPL",
-      "sector": "大型テック",
-      "price": 341.29,
-      "changePct": -0.041004,
-      "change": "-0.04%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "ABBV",
-      "name": "ABBV",
-      "sector": "ヘルスケア",
-      "price": 293.5,
-      "changePct": 0.156975,
-      "change": "+0.16%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:01-05:00",
-      "volumeWindowEnd": "2026-12-11T08:59-05:00",
-      "asOf": "2026-12-11T08:59-05:00"
-    },
-    {
-      "symbol": "ABNB",
-      "name": "ABNB",
-      "sector": "高β・成長",
-      "price": 189.07,
-      "changePct": 2.716358,
-      "change": "+2.72%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:07-05:00",
-      "volumeWindowEnd": "2026-12-11T09:27-05:00",
-      "asOf": "2026-12-11T09:27-05:00"
-    },
-    {
-      "symbol": "AMAT",
-      "name": "AMAT",
-      "sector": "半導体・AI",
-      "price": 302.52,
-      "changePct": 1.892893,
-      "change": "+1.89%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "AMD",
-      "name": "AMD",
-      "sector": "半導体・AI",
-      "price": 408.23,
-      "changePct": 0.191435,
-      "change": "+0.19%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "AMZN",
-      "name": "AMZN",
-      "sector": "大型テック",
-      "price": 251.19,
-      "changePct": 0.520229,
-      "change": "+0.52%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "AVGO",
-      "name": "AVGO",
-      "sector": "半導体・AI",
-      "price": 330.0,
-      "changePct": 2.27484,
-      "change": "+2.27%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:29-05:00",
-      "asOf": "2026-12-11T09:29-05:00"
-    },
-    {
-      "symbol": "BA",
-      "name": "BA",
-      "sector": "資本財・防衛",
-      "price": 158.9,
-      "changePct": 0.544166,
-      "change": "+0.54%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:01-05:00",
-      "volumeWindowEnd": "2026-12-11T09:14-05:00",
-      "asOf": "2026-12-11T09:14-05:00"
-    },
-    {
-      "symbol": "BAC",
-      "name": "BAC",
-      "sector": "金融",
-      "price": 45.1078,
-      "changePct": -0.468226,
-      "change": "-0.47%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:14-05:00",
-      "asOf": "2026-12-11T09:14-05:00"
-    },
-    {
-      "symbol": "BRK-B",
-      "name": "BRK-B",
-      "sector": "金融",
-      "price": 563.41,
-      "changePct": -0.024843,
-      "change": "-0.02%",
-      "volume": 0,
-      "volumeWindow": "04:00〜最新時刻のプレマーケット累計",
-      "volumeWindowStart": "2026-12-11T04:00-05:00",
-      "volumeWindowEnd": "2026-12-11T09:06-05:00",
-      "asOf": "2026-12-11T09:06-05:00"
-    }
-  ],
-  "breadth": {
-    "up": 20,
-    "down": 21,
-    "flat": 9,
-    "flatThresholdPct": 0.05,
-    "label": "監視銘柄ベース"
-  },
-  "sectorBreadth": {
-    "半導体・AI": {
-      "up": 7,
-      "down": 1,
-      "flat": 0,
-      "averageChangePct": 1.1494,
-      "judgement": "強い"
-    },
-    "大型テック": {
-      "up": 3,
-      "down": 4,
-      "flat": 1,
-      "averageChangePct": -0.1416,
-      "judgement": "弱い"
-    },
-    "高β・成長": {
-      "up": 1,
-      "down": 3,
-      "flat": 0,
-      "averageChangePct": -0.005,
-      "judgement": "弱い"
-    },
-    "金融": {
-      "up": 0,
-      "down": 5,
-      "flat": 2,
-      "averageChangePct": -0.2738,
-      "judgement": "弱い"
-    },
-    "エネルギー": {
-      "up": 0,
-      "down": 4,
-      "flat": 0,
-      "averageChangePct": -3.4828,
-      "judgement": "弱い"
-    },
-    "消費": {
-      "up": 4,
-      "down": 1,
-      "flat": 1,
-      "averageChangePct": 0.1816,
-      "judgement": "強い"
-    },
-    "ヘルスケア": {
-      "up": 2,
-      "down": 2,
-      "flat": 2,
-      "averageChangePct": 0.0861,
-      "judgement": "拮抗"
-    },
-    "資本財・防衛": {
-      "up": 3,
-      "down": 0,
-      "flat": 2,
-      "averageChangePct": 0.5058,
-      "judgement": "強い"
-    },
-    "その他": {
-      "up": 0,
-      "down": 1,
-      "flat": 1,
-      "averageChangePct": -0.1327,
-      "judgement": "弱い"
-    }
-  },
+  "fetchedCount": 0,
+  "coverageRatio": 0.0,
+  "topGainers": [],
+  "topLosers": [],
+  "topVolume": [],
+  "breadth": {},
+  "sectorBreadth": {},
   "indexFutures": {
     "sp500": {
       "symbol": "ES=F",
       "label": "S&P500先物",
-      "change": "-0.15%",
-      "changePct": -0.152417,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "ES=F: no 04:00-09:30 data for 2026-12-15"
     },
     "nasdaq100": {
       "symbol": "NQ=F",
       "label": "Nasdaq100先物",
-      "change": "+0.11%",
-      "changePct": 0.10763,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "NQ=F: no 04:00-09:30 data for 2026-12-15"
     },
     "dow": {
       "symbol": "YM=F",
       "label": "Dow先物",
-      "change": "-0.24%",
-      "changePct": -0.235849,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "YM=F: no 04:00-09:30 data for 2026-12-15"
     },
     "russell2000": {
       "symbol": "RTY=F",
       "label": "Russell2000先物",
-      "change": "-0.14%",
-      "changePct": -0.139358,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "RTY=F: no 04:00-09:30 data for 2026-12-15"
     },
     "vix": {
       "symbol": "^VIX",
       "label": "VIX",
-      "change": "-0.65%",
-      "changePct": -0.648115,
-      "asOf": "2026-12-11T09:25-05:00"
+      "status": "unavailable",
+      "error": "^VIX: no 04:00-09:30 data for 2026-12-15"
     },
     "us10y": {
       "symbol": "^TNX",
       "label": "米10年債",
-      "change": "-1.10%",
-      "changePct": -1.095557,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "^TNX: no 04:00-09:30 data for 2026-12-15"
     },
     "dxy": {
       "symbol": "DX-Y.NYB",
       "label": "ドル指数",
-      "change": "-0.18%",
-      "changePct": -0.178188,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "DX-Y.NYB: no 04:00-09:30 data for 2026-12-15"
     },
     "usdjpy": {
       "symbol": "JPY=X",
       "label": "USD/JPY",
-      "change": "-0.24%",
-      "changePct": -0.235881,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "JPY=X: no 04:00-09:30 data for 2026-12-15"
     },
     "gold": {
       "symbol": "GC=F",
       "label": "Gold",
-      "change": "+0.10%",
-      "changePct": 0.098777,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "GC=F: no 04:00-09:30 data for 2026-12-15"
     },
     "wti": {
       "symbol": "CL=F",
       "label": "WTI",
-      "change": "-5.65%",
-      "changePct": -5.652547,
-      "asOf": "2026-12-11T09:29-05:00"
+      "status": "unavailable",
+      "error": "CL=F: no 04:00-09:30 data for 2026-12-15"
     },
     "btc": {
       "symbol": "BTC-USD",
       "label": "BTCUSD",
       "status": "unavailable",
-      "error": "BTC-USD: no 04:00-09:30 data for 2026-12-11"
+      "error": "BTC-USD: no 04:00-09:30 data for 2026-12-15"
     }
   },
   "analysis": {
-    "label": "監視銘柄ベースの総合判定",
-    "comment": "指数は上昇しているが、監視銘柄の広がりは限定的。全面的なリスクオンとは断定しません。"
+    "label": "判定保留",
+    "comment": "取得率70%未満のため、市場全体の強い断定は行いません。"
   },
-  "errors": [],
-  "marketDate": "2026-12-11"
+  "errors": [
+    "QCOM: QCOM: no 04:00-09:30 data for 2026-12-15",
+    "INTC: INTC: no 04:00-09:30 data for 2026-12-15",
+    "AMD: AMD: no 04:00-09:30 data for 2026-12-15",
+    "AVGO: AVGO: no 04:00-09:30 data for 2026-12-15",
+    "MU: MU: no 04:00-09:30 data for 2026-12-15",
+    "NVDA: NVDA: no 04:00-09:30 data for 2026-12-15",
+    "AMAT: AMAT: no 04:00-09:30 data for 2026-12-15",
+    "LRCX: LRCX: no 04:00-09:30 data for 2026-12-15",
+    "AAPL: AAPL: no 04:00-09:30 data for 2026-12-15",
+    "MSFT: MSFT: no 04:00-09:30 data for 2026-12-15",
+    "AMZN: AMZN: no 04:00-09:30 data for 2026-12-15",
+    "GOOGL: GOOGL: no 04:00-09:30 data for 2026-12-15",
+    "META: META: no 04:00-09:30 data for 2026-12-15",
+    "CRM: CRM: no 04:00-09:30 data for 2026-12-15",
+    "NFLX: NFLX: no 04:00-09:30 data for 2026-12-15",
+    "PLTR: PLTR: no 04:00-09:30 data for 2026-12-15",
+    "ORCL: ORCL: no 04:00-09:30 data for 2026-12-15",
+    "TSLA: TSLA: no 04:00-09:30 data for 2026-12-15",
+    "UBER: UBER: no 04:00-09:30 data for 2026-12-15",
+    "ABNB: ABNB: no 04:00-09:30 data for 2026-12-15",
+    "JPM: JPM: no 04:00-09:30 data for 2026-12-15",
+    "BAC: BAC: no 04:00-09:30 data for 2026-12-15",
+    "WFC: WFC: no 04:00-09:30 data for 2026-12-15",
+    "C: C: no 04:00-09:30 data for 2026-12-15",
+    "GS: GS: no 04:00-09:30 data for 2026-12-15",
+    "MS: MS: no 04:00-09:30 data for 2026-12-15",
+    "BRK-B: BRK-B: no 04:00-09:30 data for 2026-12-15",
+    "XOM: XOM: no 04:00-09:30 data for 2026-12-15",
+    "CVX: CVX: no 04:00-09:30 data for 2026-12-15",
+    "COP: COP: no 04:00-09:30 data for 2026-12-15",
+    "SLB: SLB: no 04:00-09:30 data for 2026-12-15",
+    "WMT: WMT: no 04:00-09:30 data for 2026-12-15",
+    "COST: COST: no 04:00-09:30 data for 2026-12-15",
+    "HD: HD: no 04:00-09:30 data for 2026-12-15",
+    "MCD: MCD: no 04:00-09:30 data for 2026-12-15",
+    "NKE: NKE: no 04:00-09:30 data for 2026-12-15",
+    "TGT: TGT: no 04:00-09:30 data for 2026-12-15",
+    "UNH: UNH: no 04:00-09:30 data for 2026-12-15",
+    "JNJ: JNJ: no 04:00-09:30 data for 2026-12-15",
+    "LLY: LLY: no 04:00-09:30 data for 2026-12-15",
+    "ABBV: ABBV: no 04:00-09:30 data for 2026-12-15",
+    "MRK: MRK: no 04:00-09:30 data for 2026-12-15",
+    "PFE: PFE: no 04:00-09:30 data for 2026-12-15",
+    "CAT: CAT: no 04:00-09:30 data for 2026-12-15",
+    "GE: GE: no 04:00-09:30 data for 2026-12-15",
+    "BA: BA: no 04:00-09:30 data for 2026-12-15",
+    "LMT: LMT: no 04:00-09:30 data for 2026-12-15",
+    "RTX: RTX: no 04:00-09:30 data for 2026-12-15",
+    "DIS: DIS: no 04:00-09:30 data for 2026-12-15",
+    "T: T: no 04:00-09:30 data for 2026-12-15"
+  ],
+  "marketDate": null
 }
