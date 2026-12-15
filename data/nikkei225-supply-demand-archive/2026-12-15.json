@@ -2,21 +2,21 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-15",
-  "generatedAt": "2026-12-15T15:32:48+09:00",
+  "generatedAt": "2026-12-15T17:40:05+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-15T15:32:48+09:00",
+    "generatedAt": "2026-12-15T17:40:05+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
-      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261214tp.csv",
+      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261215tp.csv",
       "comment": "NK225E理論価格ファイルの原資産終値。先物とは同一取引日でも時刻が異なるため、表示差は理論ベーシスではなく単純な現物終値対比。",
-      "value": 58683.56,
-      "asOfDate": "2026-12-14",
+      "value": 58198.21,
+      "asOfDate": "2026-12-15",
       "status": "verified",
-      "fetchedAt": "2026-12-15T15:32:48+09:00"
+      "fetchedAt": "2026-12-15T17:40:05+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -35,7 +35,7 @@
       "volumeChangePercent": null,
       "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-15T15:31:02+09:00",
+      "fetchedAt": "2026-12-15T17:38:40+09:00",
       "previousOpenInterest": 161747,
       "miniPreviousOpenInterest": 178607,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261214open_interest.xlsx"
@@ -55,24 +55,24 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-15T15:32:39+09:00",
+      "fetchedAt": "2026-12-15T17:39:58+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
       "sourceName": "JPX 裁定取引の状況",
       "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/",
       "comment": "裁定買い・売りポジションはJPXの全取引参加者報告合計。前々営業日データとして鮮度を分離表示。",
-      "asOfDate": "2026-12-10",
-      "sellBalance": 22480,
-      "buyBalance": 1086191,
-      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/e89ag20000002qu1-att/261210.pdf",
-      "sellChange": 4774,
-      "buyChange": -14067,
+      "asOfDate": "2026-12-11",
+      "sellBalance": 30361,
+      "buyBalance": 1017833,
+      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/e89ag20000002trj-att/261211.pdf",
+      "sellChange": 7881,
+      "buyChange": -68358,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-15T15:30:54+09:00",
-      "lastSuccessAt": "2026-12-15T15:30:54+09:00",
-      "fetchedAt": "2026-12-15T15:30:54+09:00",
+      "lastAttemptAt": "2026-12-15T17:38:33+09:00",
+      "lastSuccessAt": "2026-12-15T17:38:33+09:00",
+      "fetchedAt": "2026-12-15T17:38:33+09:00",
       "error": null
     },
     "options": {
@@ -82,26 +82,26 @@
       "nextSqDate": "2027-01-08",
       "businessDaysToSq": 17,
       "putCallRatio": null,
-      "iv": 29.18,
+      "iv": 29.25,
       "ivChange": null,
       "asOfDate": "2026-12-15",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-15T15:32:48+09:00",
+      "fetchedAt": "2026-12-15T17:40:05+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
       "putCallReason": "取得不能（ValueError: JPX当日取引総括CSVが見つかりません）",
       "ivStatus": "verified",
       "ivDefinition": "JPX基準ボラティリティ（NK225E・期近限月）",
-      "baseVolatility": 29.18,
-      "referenceStrikePrice": 58625.0,
-      "referencePutSettlementVolatility": 28.2408,
-      "referenceCallSettlementVolatility": 30.1237,
+      "baseVolatility": 29.25,
+      "referenceStrikePrice": 58250.0,
+      "referencePutSettlementVolatility": 28.8539,
+      "referenceCallSettlementVolatility": 29.6417,
       "ivContractMonth": "202701",
-      "ivUnderlyingClose": 58683.56,
-      "ivSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261214tp.csv",
-      "ivAsOfDate": "2026-12-14"
+      "ivUnderlyingClose": 58198.21,
+      "ivSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261215tp.csv",
+      "ivAsOfDate": "2026-12-15"
     },
     "participantFlow": {
       "sourceName": "JPX 取引参加者別取引高（手口上位一覧）",
@@ -163,7 +163,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261214_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-15T15:32:40+09:00"
+      "fetchedAt": "2026-12-15T17:39:59+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-15T15:32:38+09:00"
+      "fetchedAt": "2026-12-15T17:39:57+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,18 +890,18 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261211_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-15T15:32:42+09:00"
+      "fetchedAt": "2026-12-15T17:40:00+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
       "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/",
       "comment": "空売り比率は価格規制あり・なしの合計。5日・20日平均と比較し、単独で弱気判定しません。",
-      "asOfDate": "2026-12-14",
-      "ratio": 44.4,
-      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000002sq8-att/261214-m.pdf",
-      "avg5": 44.5,
+      "asOfDate": "2026-12-15",
+      "ratio": 43.900000000000006,
+      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000002v9h-att/261215-m.pdf",
+      "avg5": 44.54,
       "avg20": null,
-      "sampleCount": 10,
+      "sampleCount": 11,
       "series": [
         {
           "asOfDate": "2026-12-01",
@@ -952,10 +952,15 @@
           "asOfDate": "2026-12-14",
           "ratio": 44.4,
           "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000002sq8-att/261214-m.pdf"
+        },
+        {
+          "asOfDate": "2026-12-15",
+          "ratio": 43.900000000000006,
+          "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000002v9h-att/261215-m.pdf"
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-15T15:31:01+09:00"
+      "fetchedAt": "2026-12-15T17:38:39+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -1016,7 +1021,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-15T15:31:03+09:00",
+      "fetchedAt": "2026-12-15T17:38:41+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1312,7 +1317,7 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202612.xlsx",
-      "fetchedAt": "2026-12-15T15:32:45+09:00",
+      "fetchedAt": "2026-12-15T17:40:03+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1324,7 +1329,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261214open_interest.xlsx",
-        "capturedAt": "2026-12-15T15:32:45+09:00",
+        "capturedAt": "2026-12-15T17:40:03+09:00",
         "status": "verified"
       }
     ],
@@ -1341,7 +1346,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-15T15:32:49+09:00",
+      "fetchedAt": "2026-12-15T17:40:06+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -5750,7 +5755,7 @@
           ]
         ],
         "dataDate": "2026-12-14",
-        "updatedAt": "2026-12-15T13:59:08+09:00",
+        "updatedAt": "2026-12-15T15:30:58+09:00",
         "source": {
           "name": "東京市場確定値統合（複数ソース・項目別基準日）",
           "sheet": "終値一覧",
@@ -5775,7 +5780,7 @@
       }
     },
     "marketUpdatedAt": {
-      "japan": "2026-12-15T13:59:08+09:00",
+      "japan": "2026-12-15T15:30:58+09:00",
       "us": "2026-12-12T20:21:34+09:00"
     },
     "movers": {
@@ -6019,13 +6024,13 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-15T13:59:20+09:00",
+        "updatedAt": "2026-12-15T15:56:01+09:00",
         "source": {
           "name": "トレーダーズ・ウェブ 国内市場ランキング（東証プライム・前日比）",
           "gainersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_up/day/tp/all",
           "losersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_down/day/tp/all"
         },
-        "error": "当日の東証プライムランキングを取得できませんでした: Traders Web ranking is still intraday: 2026-12-15T13:44:00+09:00",
+        "error": "当日の東証プライムランキングを取得できませんでした: Traders Web ranking source is stale: source=2026-12-15, expected=2026-12-14",
         "title": "日本市場の大幅上昇・下落銘柄（東証プライム）",
         "flag": "JP",
         "gainers": [],
