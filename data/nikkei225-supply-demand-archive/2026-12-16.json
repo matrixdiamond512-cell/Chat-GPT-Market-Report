@@ -2,12 +2,12 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-16",
-  "generatedAt": "2026-12-16T13:18:45+09:00",
+  "generatedAt": "2026-12-16T14:03:50+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-16T13:18:45+09:00",
+    "generatedAt": "2026-12-16T14:03:50+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
@@ -16,7 +16,7 @@
       "value": 58198.21,
       "asOfDate": "2026-12-15",
       "status": "verified",
-      "fetchedAt": "2026-12-16T13:18:45+09:00"
+      "fetchedAt": "2026-12-16T14:03:50+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -35,7 +35,7 @@
       "volumeChangePercent": null,
       "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-16T13:16:51+09:00",
+      "fetchedAt": "2026-12-16T14:02:09+09:00",
       "previousOpenInterest": 161632,
       "miniPreviousOpenInterest": 177108,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261215open_interest.xlsx"
@@ -55,7 +55,7 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-16T13:18:35+09:00",
+      "fetchedAt": "2026-12-16T14:03:41+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
@@ -70,9 +70,9 @@
       "buyChange": -68358,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-16T13:16:41+09:00",
-      "lastSuccessAt": "2026-12-16T13:16:41+09:00",
-      "fetchedAt": "2026-12-16T13:16:41+09:00",
+      "lastAttemptAt": "2026-12-16T14:02:01+09:00",
+      "lastSuccessAt": "2026-12-16T14:02:01+09:00",
+      "fetchedAt": "2026-12-16T14:02:01+09:00",
       "error": null
     },
     "options": {
@@ -87,7 +87,7 @@
       "asOfDate": "2026-12-16",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-16T13:18:45+09:00",
+      "fetchedAt": "2026-12-16T14:03:50+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
@@ -163,7 +163,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261215_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-16T13:18:37+09:00"
+      "fetchedAt": "2026-12-16T14:03:43+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-16T13:18:34+09:00"
+      "fetchedAt": "2026-12-16T14:03:41+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,7 +890,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261211_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-16T13:18:39+09:00"
+      "fetchedAt": "2026-12-16T14:03:44+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
@@ -960,7 +960,7 @@
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-16T13:16:49+09:00"
+      "fetchedAt": "2026-12-16T14:02:08+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -1021,7 +1021,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-16T13:16:51+09:00",
+      "fetchedAt": "2026-12-16T14:02:10+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1317,7 +1317,7 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202612.xlsx",
-      "fetchedAt": "2026-12-16T13:18:42+09:00",
+      "fetchedAt": "2026-12-16T14:03:47+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1329,7 +1329,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261215open_interest.xlsx",
-        "capturedAt": "2026-12-16T13:18:42+09:00",
+        "capturedAt": "2026-12-16T14:03:47+09:00",
         "status": "verified"
       }
     ],
@@ -1346,7 +1346,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-16T13:18:46+09:00",
+      "fetchedAt": "2026-12-16T14:03:51+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -5550,7 +5550,7 @@
             "日経225",
             "58,198.21",
             "—",
-            "Yahoo Finance Nikkei 225 daily historyの確定値。基準日 2026-12-15。"
+            "投資の森 日経平均PER・PBR（同日終値・前日差）の確定値。基準日 2026-12-15。"
           ],
           [
             "TOPIX",
@@ -5566,9 +5566,9 @@
           ],
           [
             "日経VI",
-            "31.86",
-            "-0.39（-1.21%）",
-            "警戒域。日本株のボラティリティ上昇に注意。基準日 2026-12-15。"
+            "取得不能（対象日の確定値なし）",
+            "—",
+            "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-15。"
           ],
           [
             "値上がり銘柄 / 値下がり銘柄",
@@ -5592,25 +5592,25 @@
             "日経225予想PER",
             "14.88倍",
             "—",
-            "予想利益に対する株価水準。EPSと指数水準を合わせて確認。基準日 2026-12-15。"
+            "投資の森 日経平均PER・PBRの確定値。基準日 2026-12-15。"
           ],
           [
             "日経225予想EPS",
             "3,911.17円",
             "—",
-            "日経225構成銘柄の予想利益水準。PERの分母として確認。基準日 2026-12-15。"
+            "投資の森 日経平均PER・PBRの確定値。基準日 2026-12-15。"
           ],
           [
             "日経225 25日乖離率",
-            "-2.01%",
+            "取得不能（対象日の確定値なし）",
             "—",
-            "25日線からの乖離は警戒域外。短期の過熱感は限定的。基準日 2026-12-15。"
+            "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-15。"
           ],
           [
             "日経225 200日乖離率",
-            "-7.02%",
+            "取得不能（対象日の確定値なし）",
             "—",
-            "200日線を下回る。長期トレンドの弱化を確認。基準日 2026-12-15。"
+            "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-15。"
           ],
           [
             "海外投資家動向（現物）",
@@ -5620,12 +5620,12 @@
           ]
         ],
         "dataDate": "2026-12-15",
-        "updatedAt": "2026-12-15T20:24:30+09:00",
+        "updatedAt": "2026-12-16T13:16:49+09:00",
         "source": {
           "name": "東京市場確定値統合（複数ソース・項目別基準日）",
-          "sheet": "終値一覧",
+          "sheet": "",
           "reference": "data/market/japan-close-reference.json",
-          "sheetStatus": "ok",
+          "sheetStatus": "Google Sheets read failed: Google Sheets API GET failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The service is currently unavailable.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
           "supportingData": [
             "data/market/latest.json（日経VI）",
             "株探 日次時系列（TOPIX・グロース250）",
@@ -5634,18 +5634,18 @@
           ],
           "repairDiagnostics": {
             "東証プライム売買代金": "repaired from exact-date Traders Web post-close commentary",
-            "日経225予想PER": "exact-date reference unavailable",
-            "日経225予想EPS": "exact-date reference unavailable",
-            "日経VI": "not verified for target date: 2026-12-10",
-            "TOPIX": "repaired from トレーダーズ・ウェブ 国内市場 current-session close",
-            "グロース250": "repaired from トレーダーズ・ウェブ 国内市場 dated current-session close",
+            "日経225予想PER": "repaired from exact-date reference",
+            "日経225予想EPS": "repaired from exact-date reference",
+            "日経VI": "not verified for target date: 2026-12-16",
+            "TOPIX": "exact target-date row not found",
+            "グロース250": "exact target-date row not found",
             "海外投資家動向（現物）": "repaired from verified JPX weekly flow 2026-09-11"
           }
         }
       }
     },
     "marketUpdatedAt": {
-      "japan": "2026-12-15T20:24:30+09:00",
+      "japan": "2026-12-16T13:16:49+09:00",
       "us": "2026-12-16T00:35:28+09:00"
     },
     "movers": {
@@ -5674,13 +5674,13 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-16T12:41:06+09:00",
+        "updatedAt": "2026-12-16T13:29:50+09:00",
         "source": {
           "name": "トレーダーズ・ウェブ 国内市場ランキング（東証プライム・前日比）",
           "gainersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_up/day/tp/all",
           "losersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_down/day/tp/all"
         },
-        "error": "当日の東証プライムランキングを取得できませんでした: Traders Web ranking is still intraday: 2026-12-16T11:35:00+09:00",
+        "error": "当日の東証プライムランキングを取得できませんでした: Traders Web ranking is still intraday: 2026-12-16T13:14:00+09:00",
         "title": "日本市場の大幅上昇・下落銘柄（東証プライム）",
         "flag": "JP",
         "gainers": [],
@@ -6017,7 +6017,7 @@
       }
     },
     "sessionDataUpdatedAt": "2026-12-16T04:26:33+09:00",
-    "sourceStatus": "Google Sheetsから更新＋日経VI・日経バリュエーション自動連携",
+    "sourceStatus": "米国市場と東京市場を独立更新・項目別基準日を明示・欠損は複数ソースで補完",
     "sources": [
       {
         "id": "INITIAL_STOCKS_HTML",
