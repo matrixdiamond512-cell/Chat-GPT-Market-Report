@@ -3171,7 +3171,7 @@
           "日経225",
           "58,198.21",
           "—",
-          "Yahoo Finance Nikkei 225 daily historyの確定値。基準日 2026-12-15。"
+          "投資の森 日経平均PER・PBR（同日終値・前日差）の確定値。基準日 2026-12-15。"
         ],
         [
           "TOPIX",
@@ -3187,9 +3187,9 @@
         ],
         [
           "日経VI",
-          "31.86",
-          "-0.39（-1.21%）",
-          "警戒域。日本株のボラティリティ上昇に注意。基準日 2026-12-15。"
+          "取得不能（対象日の確定値なし）",
+          "—",
+          "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-15。"
         ],
         [
           "値上がり銘柄 / 値下がり銘柄",
@@ -3213,25 +3213,25 @@
           "日経225予想PER",
           "14.88倍",
           "—",
-          "予想利益に対する株価水準。EPSと指数水準を合わせて確認。基準日 2026-12-15。"
+          "投資の森 日経平均PER・PBRの確定値。基準日 2026-12-15。"
         ],
         [
           "日経225予想EPS",
           "3,911.17円",
           "—",
-          "日経225構成銘柄の予想利益水準。PERの分母として確認。基準日 2026-12-15。"
+          "投資の森 日経平均PER・PBRの確定値。基準日 2026-12-15。"
         ],
         [
           "日経225 25日乖離率",
-          "-2.01%",
+          "取得不能（対象日の確定値なし）",
           "—",
-          "25日線からの乖離は警戒域外。短期の過熱感は限定的。基準日 2026-12-15。"
+          "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-15。"
         ],
         [
           "日経225 200日乖離率",
-          "-7.02%",
+          "取得不能（対象日の確定値なし）",
           "—",
-          "200日線を下回る。長期トレンドの弱化を確認。基準日 2026-12-15。"
+          "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-15。"
         ],
         [
           "海外投資家動向（現物）",
@@ -3241,12 +3241,12 @@
         ]
       ],
       "dataDate": "2026-12-15",
-      "updatedAt": "2026-12-15T20:24:30+09:00",
+      "updatedAt": "2026-12-16T13:16:49+09:00",
       "source": {
         "name": "東京市場確定値統合（複数ソース・項目別基準日）",
-        "sheet": "終値一覧",
+        "sheet": "",
         "reference": "data/market/japan-close-reference.json",
-        "sheetStatus": "ok",
+        "sheetStatus": "Google Sheets read failed: Google Sheets API GET failed: 503 {\n  \"error\": {\n    \"code\": 503,\n    \"message\": \"The service is currently unavailable.\",\n    \"status\": \"UNAVAILABLE\"\n  }\n}\n",
         "supportingData": [
           "data/market/latest.json（日経VI）",
           "株探 日次時系列（TOPIX・グロース250）",
@@ -3255,18 +3255,18 @@
         ],
         "repairDiagnostics": {
           "東証プライム売買代金": "repaired from exact-date Traders Web post-close commentary",
-          "日経225予想PER": "exact-date reference unavailable",
-          "日経225予想EPS": "exact-date reference unavailable",
-          "日経VI": "not verified for target date: 2026-12-10",
-          "TOPIX": "repaired from トレーダーズ・ウェブ 国内市場 current-session close",
-          "グロース250": "repaired from トレーダーズ・ウェブ 国内市場 dated current-session close",
+          "日経225予想PER": "repaired from exact-date reference",
+          "日経225予想EPS": "repaired from exact-date reference",
+          "日経VI": "not verified for target date: 2026-12-16",
+          "TOPIX": "exact target-date row not found",
+          "グロース250": "exact target-date row not found",
           "海外投資家動向（現物）": "repaired from verified JPX weekly flow 2026-09-11"
         }
       }
     }
   },
   "marketUpdatedAt": {
-    "japan": "2026-12-15T20:24:30+09:00",
+    "japan": "2026-12-16T13:16:49+09:00",
     "us": "2026-12-16T00:35:28+09:00"
   },
   "movers": {
@@ -3638,7 +3638,7 @@
     }
   },
   "sessionDataUpdatedAt": "2026-12-16T04:26:33+09:00",
-  "sourceStatus": "Google Sheetsから更新＋日経VI・日経バリュエーション自動連携",
+  "sourceStatus": "米国市場と東京市場を独立更新・項目別基準日を明示・欠損は複数ソースで補完",
   "sources": [
     {
       "id": "INITIAL_STOCKS_HTML",
