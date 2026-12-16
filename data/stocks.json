@@ -4234,27 +4234,36 @@
       "flag": "JP",
       "status": "東京寄り付きデータ取得済み",
       "dataDate": "2026-12-16",
-      "updatedAt": "2026-12-16T04:26:32+09:00",
+      "updatedAt": "2026-12-16T20:41:10+09:00",
       "source": "Yahoo Finance chart API（日経225・FX・CME参考先物） / Google Finance（TOPIX）",
       "metrics": [
         {
-          "label": "TOPIX",
-          "value": "3,785.84",
-          "change": "-0.77%",
-          "note": "寄り値 3,806.83 / ギャップ -0.22% / 寄り後 -0.55%"
+          "label": "日経225",
+          "value": "58,033.11",
+          "change": "-0.28%",
+          "note": "寄り値 57,486.67 / ギャップ -1.22% / 寄り後 +0.95%"
+        },
+        {
+          "label": "USD/JPY",
+          "value": "162.041",
+          "change": "+0.15%",
+          "note": "08:55以降の変化 / 08:55近辺 161.801"
         },
         {
           "label": "日経225先物（CME参考）",
-          "value": "58,085.00",
-          "change": "-0.24%",
+          "value": "58,260.00",
+          "change": "+0.99%",
           "note": "CME参考値。大阪取引所先物とは別銘柄として表示"
         }
       ],
       "insights": [
-        "当日寄り付きの1分足が取得できていないため、前日終値を寄り付きデータとして代用しません。"
+        "日経225は安寄り後に切り返し。悪材料の織り込み進展・買い戻しの可能性を確認します。",
+        "USD/JPYは08:55以降 +0.15%。日本株の外需・先物方向との整合性を確認します。"
       ],
-      "judgement": "寄り後15分の方向と日経225/TOPIXの一致を優先。高寄り・安寄りだけでは方向判定しません。",
-      "errors": []
+      "judgement": "寄り後も買い優勢。先物・USD/JPY・TOPIXが追随する限り、東京時間は上方向を優先します。",
+      "errors": [
+        "Google Finance TOPIX source failed: Google Finance TOPIX parse failed current=None previous=None open=None absoluteChange=None percentChange=None; sample=Verifying... | .vVcr7c{animation-name:sgsync-verification-message-fade-in;animation-duration:200ms;animation-delay:2s;animation-fill-mode:both}@keyframes sgsync-verification-message-fade-in {from{opacity:0}to{opacity:1}} | //# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ== (function(){var S=function(c,R,w,W,h,Y,Z,G,D,m){{D=R;while(D!=37)if(D==R)D=7;else if(D==7)D=((w^28)&5)==1?39:0;else if(D==0)D=(w&43)==w?c:38;else if(D==39)m=W,D=0;else if(D==c){a:{if(G=(Z=Q.trustedTypes,W),!Z||!Z.createPolicy){m=G;break a}try{G=Z.createPolicy(h,{createHTML:C,createScript:C,createScriptURL:C})}catch(U){if(Q.console)Q.console[Y](U.message)}m=G}D=38}else if(D==38)return m}},Q=this||self,C=function(c){return S.call(this,42,10,5,c)};if({})(0,eval)(function(c,R){return(R=S(42,10,3,null,\"ks\",\"error\"))&&c.eval(R.createScript(\"1\"))===1?function(w){return R.createScript(w)}:function(w){return\"\"+w}}(Q)(Array(Math.random()*7824|0).join(\"\\n\")+['//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ==', '(function(){/*', '', ' Copyright Google LLC', ' SPDX-License-Identifier: Apache-2.0', '*/', 'var Ca=98,co=252,wK=100,Qr=161,s6=91,E=function(w,c,D,G,Z,m,W,R,h,C,Y){if((c&43)==c)a:{for(undefined;w.W;![\"\"]==Number()){Y=Wo(w,w.I);; ^TOPX fallback: ^TOPX: HTTP Error 404: Not Found"
+      ]
     },
     "usPremarket": {
       "title": "米国市場 プレマーケット分析",
@@ -4327,7 +4336,7 @@
       "steps": [
         {
           "label": "東京市場",
-          "text": "2026-12-16 / 日経225先物（CME参考） 58,085.00 -0.24% / TOPIX 3,785.84 -0.77%"
+          "text": "2026-12-16 / 日経225 58,033.11 -0.28% / 取得不能"
         },
         {
           "label": "米国プレマーケット",
@@ -4338,10 +4347,10 @@
           "text": "S&P500 -25.23（-0.36%） / Nasdaq +20.60（+0.09%）"
         }
       ],
-      "conclusion": "東京寄り付きと米国プレマーケットの方向が同じかを確認し、NY通常取引へ引き継がれるかを判定します。"
+      "conclusion": "東京市場と米国株先物の方向が逆転。欧州時間の金利・為替・ニュースで市場テーマが変化した可能性を優先して確認します。"
     }
   },
-  "sessionDataUpdatedAt": "2026-12-16T14:09:23+09:00",
+  "sessionDataUpdatedAt": "2026-12-16T20:41:15+09:00",
   "sourceStatus": "Google Sheetsから更新＋日経VI・日経バリュエーション自動連携",
   "sources": [
     {
