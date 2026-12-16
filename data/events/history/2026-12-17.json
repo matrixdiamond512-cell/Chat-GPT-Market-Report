@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-16T16:31:33+09:00",
-  "publishedAt": "2026-12-16T16:31:33+09:00",
-  "dataAsOf": "2026-12-16T16:31:33+09:00",
+  "generatedAt": "2026-12-17T03:19:48+09:00",
+  "publishedAt": "2026-12-17T03:19:48+09:00",
+  "dataAsOf": "2026-12-17T03:19:48+09:00",
   "timezone": "Asia/Tokyo",
   "status": "ok",
   "isStale": false,
@@ -20,7 +20,7 @@
       "name": "TradingView Economic Calendar",
       "url": "https://www.tradingview.com/economic-calendar/",
       "status": "ok",
-      "note": "実績値を8件照合。生データは公開保存しません。"
+      "note": "実績値を11件照合。生データは公開保存しません。"
     },
     {
       "id": "official_source_map",
@@ -37,7 +37,7 @@
       "id": "event_result_repair",
       "name": "重要イベント実績値の補完取得",
       "status": "ok",
-      "note": "代替カレンダー照合 1件、公式PDF補完 0件、取得不能理由明記 0件。"
+      "note": "代替カレンダー照合 0件、公式PDF補完 0件、取得不能理由明記 0件。"
     },
     {
       "id": "weekly_claims_validation",
@@ -68,11 +68,11 @@
       "importanceLabel": "中",
       "forecast": "2.1M",
       "previous": "2.4M",
-      "actual": "",
+      "actual": "-1.69M",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を下回る",
+      "resultExplanation": "実績 -1.69M は予想 2.1M に対して市場予想を下回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -273,8 +273,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を下回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -292,7 +292,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "U.S. Energy Information Administration",
+        "url": "https://www.eia.gov"
+      },
+      "resultSavedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-08538e2fe713a8",
@@ -539,7 +545,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-f54d386f916722",
@@ -558,7 +564,7 @@
       "ffImportance": 3,
       "importance": 3,
       "importanceLabel": "高",
-      "forecast": "23.0K",
+      "forecast": "21.5K",
       "previous": "-43.5K",
       "actual": "",
       "revised": "",
@@ -584,7 +590,7 @@
         "ナスダック先物"
       ],
       "pricedIn": [
-        "市場予想：23.0K",
+        "市場予想：21.5K",
         "前回値：-43.5K",
         "発表直後は米2年債、米10年債、株価指数先物、為替の順に確認"
       ],
@@ -786,7 +792,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-f75d9084e2fdd0",
@@ -1033,7 +1039,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-b519b5300b2927",
@@ -1278,7 +1284,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-366478cae00a08",
@@ -1525,7 +1531,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-76daa29c061a6f",
@@ -1772,7 +1778,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-ff7fa5810d7435",
@@ -2019,7 +2025,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-2cf6d98d0e12d6",
@@ -2264,7 +2270,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-6306d9f7231140",
@@ -2509,7 +2515,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-2c3c138b6d64e5",
@@ -2756,7 +2762,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00"
+      "updatedAt": "2026-12-17T03:19:48+09:00"
     },
     {
       "id": "event-941c3892f9d12b",
@@ -3001,7 +3007,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-13T22:52:52+09:00",
-      "updatedAt": "2026-12-16T16:31:33+09:00",
+      "updatedAt": "2026-12-17T03:19:48+09:00",
       "resultExpected": false,
       "resultType": "qualitative"
     }
