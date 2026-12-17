@@ -2,12 +2,12 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-17",
-  "generatedAt": "2026-12-17T05:29:53+09:00",
+  "generatedAt": "2026-12-17T11:00:05+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-17T05:29:53+09:00",
+    "generatedAt": "2026-12-17T11:00:05+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
@@ -16,7 +16,7 @@
       "value": 58033.11,
       "asOfDate": "2026-12-16",
       "status": "verified",
-      "fetchedAt": "2026-12-17T05:29:53+09:00"
+      "fetchedAt": "2026-12-17T11:00:05+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -35,7 +35,7 @@
       "volumeChangePercent": null,
       "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-17T05:27:32+09:00",
+      "fetchedAt": "2026-12-17T10:57:51+09:00",
       "previousOpenInterest": 160364,
       "miniPreviousOpenInterest": 181621,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261216open_interest.xlsx"
@@ -55,7 +55,7 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-17T05:29:42+09:00",
+      "fetchedAt": "2026-12-17T10:59:55+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
@@ -70,9 +70,9 @@
       "buyChange": 14410,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-17T05:27:20+09:00",
-      "lastSuccessAt": "2026-12-17T05:27:20+09:00",
-      "fetchedAt": "2026-12-17T05:27:20+09:00",
+      "lastAttemptAt": "2026-12-17T10:57:38+09:00",
+      "lastSuccessAt": "2026-12-17T10:57:38+09:00",
+      "fetchedAt": "2026-12-17T10:57:38+09:00",
       "error": null
     },
     "options": {
@@ -87,7 +87,7 @@
       "asOfDate": "2026-12-17",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-17T05:29:53+09:00",
+      "fetchedAt": "2026-12-17T11:00:05+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
@@ -163,7 +163,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261216_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-17T05:29:44+09:00"
+      "fetchedAt": "2026-12-17T10:59:56+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-17T05:29:41+09:00"
+      "fetchedAt": "2026-12-17T10:59:54+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,7 +890,7 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261211_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-17T05:29:46+09:00"
+      "fetchedAt": "2026-12-17T10:59:58+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
@@ -965,7 +965,7 @@
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-17T05:27:31+09:00"
+      "fetchedAt": "2026-12-17T10:57:50+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -1026,7 +1026,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-17T05:27:33+09:00",
+      "fetchedAt": "2026-12-17T10:57:52+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1322,7 +1322,7 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202612.xlsx",
-      "fetchedAt": "2026-12-17T05:29:50+09:00",
+      "fetchedAt": "2026-12-17T11:00:02+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1334,7 +1334,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261216open_interest.xlsx",
-        "capturedAt": "2026-12-17T05:29:49+09:00",
+        "capturedAt": "2026-12-17T11:00:02+09:00",
         "status": "verified"
       }
     ],
@@ -1347,37 +1347,29 @@
       "classification": "Leveraged Funds",
       "classificationNote": "金融先物のためTFFのLeveraged Fundsを使用。ゴールド等のDisaggregated COTにあるManaged Moneyとは分類体系が異なります。",
       "comment": "CFTC週次ポジションはCME円建て日経225先物のLeveraged Fundsを示す中期補助指標です。大阪取引所の日経225先物建玉、JPX投資部門別、参加者別建玉とは別データとして扱います。",
-      "asOfDate": "2026-12-08",
+      "asOfDate": "2026-12-14",
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-17T05:29:54+09:00",
+      "fetchedAt": "2026-12-17T11:00:07+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
       "pricePointCount": 52,
       "priceReason": null,
       "latest": {
-        "net": -1846,
-        "netChange": -562,
-        "long": 4103,
-        "longChange": -355,
-        "short": 5949,
-        "shortChange": 207,
-        "judgement": "売り越し拡大",
-        "judgementSub": "ロング減・ショート増"
+        "net": 2034,
+        "netChange": 3880,
+        "long": 5212,
+        "longChange": 1109,
+        "short": 3178,
+        "shortChange": -2771,
+        "judgement": "買い越し拡大",
+        "judgementSub": "ロング増・ショート減"
       },
       "series": [
         {
           "label": "51週前",
-          "week": "2025-12-16",
-          "long": 5515,
-          "short": 3500,
-          "net": 2015,
-          "price": 49383.2890625
-        },
-        {
-          "label": "50週前",
           "week": "2025-12-23",
           "long": 4953,
           "short": 5041,
@@ -1385,7 +1377,7 @@
           "price": 50412.87109375
         },
         {
-          "label": "49週前",
+          "label": "50週前",
           "week": "2025-12-30",
           "long": 5368,
           "short": 6243,
@@ -1393,7 +1385,7 @@
           "price": 50339.48046875
         },
         {
-          "label": "48週前",
+          "label": "49週前",
           "week": "2026-01-06",
           "long": 5365,
           "short": 6151,
@@ -1401,7 +1393,7 @@
           "price": 52518.078125
         },
         {
-          "label": "47週前",
+          "label": "48週前",
           "week": "2026-01-13",
           "long": 6747,
           "short": 8273,
@@ -1409,7 +1401,7 @@
           "price": 53549.16015625
         },
         {
-          "label": "46週前",
+          "label": "47週前",
           "week": "2026-01-20",
           "long": 6577,
           "short": 6538,
@@ -1417,7 +1409,7 @@
           "price": 52991.1015625
         },
         {
-          "label": "45週前",
+          "label": "46週前",
           "week": "2026-01-27",
           "long": 5377,
           "short": 7382,
@@ -1425,7 +1417,7 @@
           "price": 53333.5390625
         },
         {
-          "label": "44週前",
+          "label": "45週前",
           "week": "2026-02-03",
           "long": 8501,
           "short": 8193,
@@ -1433,7 +1425,7 @@
           "price": 54720.66015625
         },
         {
-          "label": "43週前",
+          "label": "44週前",
           "week": "2026-02-10",
           "long": 10225,
           "short": 8867,
@@ -1441,7 +1433,7 @@
           "price": 57650.5390625
         },
         {
-          "label": "42週前",
+          "label": "43週前",
           "week": "2026-02-17",
           "long": 10304,
           "short": 5825,
@@ -1449,7 +1441,7 @@
           "price": 56566.48828125
         },
         {
-          "label": "41週前",
+          "label": "42週前",
           "week": "2026-02-24",
           "long": 11307,
           "short": 6273,
@@ -1457,7 +1449,7 @@
           "price": 57321.08984375
         },
         {
-          "label": "40週前",
+          "label": "41週前",
           "week": "2026-03-03",
           "long": 11503,
           "short": 6878,
@@ -1465,7 +1457,7 @@
           "price": 56279.05078125
         },
         {
-          "label": "39週前",
+          "label": "40週前",
           "week": "2026-03-10",
           "long": 8298,
           "short": 7560,
@@ -1473,7 +1465,7 @@
           "price": 54248.390625
         },
         {
-          "label": "38週前",
+          "label": "39週前",
           "week": "2026-03-17",
           "long": 12265,
           "short": 3690,
@@ -1481,7 +1473,7 @@
           "price": 53700.390625
         },
         {
-          "label": "37週前",
+          "label": "38週前",
           "week": "2026-03-24",
           "long": 10535,
           "short": 8086,
@@ -1489,7 +1481,7 @@
           "price": 52252.28125
         },
         {
-          "label": "36週前",
+          "label": "37週前",
           "week": "2026-03-31",
           "long": 10198,
           "short": 3990,
@@ -1497,7 +1489,7 @@
           "price": 51063.71875
         },
         {
-          "label": "35週前",
+          "label": "36週前",
           "week": "2026-04-07",
           "long": 11127,
           "short": 3198,
@@ -1505,7 +1497,7 @@
           "price": 53429.55859375
         },
         {
-          "label": "34週前",
+          "label": "35週前",
           "week": "2026-04-14",
           "long": 12203,
           "short": 4000,
@@ -1513,7 +1505,7 @@
           "price": 57877.390625
         },
         {
-          "label": "33週前",
+          "label": "34週前",
           "week": "2026-04-21",
           "long": 11195,
           "short": 5113,
@@ -1521,7 +1513,7 @@
           "price": 59349.171875
         },
         {
-          "label": "32週前",
+          "label": "33週前",
           "week": "2026-04-28",
           "long": 10281,
           "short": 7160,
@@ -1529,7 +1521,7 @@
           "price": 59917.4609375
         },
         {
-          "label": "31週前",
+          "label": "32週前",
           "week": "2026-05-05",
           "long": 10351,
           "short": 8133,
@@ -1537,7 +1529,7 @@
           "price": 59513.12109375
         },
         {
-          "label": "30週前",
+          "label": "31週前",
           "week": "2026-05-12",
           "long": 9102,
           "short": 6666,
@@ -1545,7 +1537,7 @@
           "price": 62742.5703125
         },
         {
-          "label": "29週前",
+          "label": "30週前",
           "week": "2026-05-19",
           "long": 10542,
           "short": 9167,
@@ -1553,7 +1545,7 @@
           "price": 60550.58984375
         },
         {
-          "label": "28週前",
+          "label": "29週前",
           "week": "2026-05-26",
           "long": 9622,
           "short": 8685,
@@ -1561,7 +1553,7 @@
           "price": 64996.08984375
         },
         {
-          "label": "27週前",
+          "label": "28週前",
           "week": "2026-06-02",
           "long": 11370,
           "short": 9734,
@@ -1569,7 +1561,7 @@
           "price": 66734.2421875
         },
         {
-          "label": "26週前",
+          "label": "27週前",
           "week": "2026-06-09",
           "long": 9693,
           "short": 11702,
@@ -1577,7 +1569,7 @@
           "price": 65416.62890625
         },
         {
-          "label": "25週前",
+          "label": "26週前",
           "week": "2026-06-16",
           "long": 7506,
           "short": 11699,
@@ -1585,7 +1577,7 @@
           "price": 69404.5
         },
         {
-          "label": "24週前",
+          "label": "25週前",
           "week": "2026-06-23",
           "long": 7183,
           "short": 10670,
@@ -1593,7 +1585,7 @@
           "price": 69788.3828125
         },
         {
-          "label": "23週前",
+          "label": "24週前",
           "week": "2026-06-30",
           "long": 5902,
           "short": 4728,
@@ -1601,7 +1593,7 @@
           "price": 70062.3203125
         },
         {
-          "label": "22週前",
+          "label": "23週前",
           "week": "2026-07-07",
           "long": 7332,
           "short": 5620,
@@ -1609,7 +1601,7 @@
           "price": 68256.9609375
         },
         {
-          "label": "21週前",
+          "label": "22週前",
           "week": "2026-07-14",
           "long": 6108,
           "short": 3120,
@@ -1617,7 +1609,7 @@
           "price": 67743.5
         },
         {
-          "label": "20週前",
+          "label": "21週前",
           "week": "2026-07-21",
           "long": 5707,
           "short": 3172,
@@ -1625,7 +1617,7 @@
           "price": 66232.1875
         },
         {
-          "label": "19週前",
+          "label": "20週前",
           "week": "2026-07-28",
           "long": 7728,
           "short": 3702,
@@ -1633,7 +1625,7 @@
           "price": 62364.921875
         },
         {
-          "label": "18週前",
+          "label": "19週前",
           "week": "2026-08-04",
           "long": 6246,
           "short": 3092,
@@ -1641,7 +1633,7 @@
           "price": 63957.53125
         },
         {
-          "label": "17週前",
+          "label": "18週前",
           "week": "2026-08-11",
           "long": 3882,
           "short": 2861,
@@ -1649,7 +1641,7 @@
           "price": 66970.21875
         },
         {
-          "label": "16週前",
+          "label": "17週前",
           "week": "2026-08-18",
           "long": 5107,
           "short": 5544,
@@ -1657,7 +1649,7 @@
           "price": 67460.7265625
         },
         {
-          "label": "15週前",
+          "label": "16週前",
           "week": "2026-08-25",
           "long": 4813,
           "short": 3872,
@@ -1665,7 +1657,7 @@
           "price": 65856.4296875
         },
         {
-          "label": "14週前",
+          "label": "15週前",
           "week": "2026-09-01",
           "long": 5123,
           "short": 4422,
@@ -1673,7 +1665,7 @@
           "price": 66215.34375
         },
         {
-          "label": "13週前",
+          "label": "14週前",
           "week": "2026-09-08",
           "long": 4505,
           "short": 3345,
@@ -1681,7 +1673,7 @@
           "price": 65269.328125
         },
         {
-          "label": "12週前",
+          "label": "13週前",
           "week": "2026-09-15",
           "long": 4031,
           "short": 3062,
@@ -1689,7 +1681,7 @@
           "price": 63484.1015625
         },
         {
-          "label": "11週前",
+          "label": "12週前",
           "week": "2026-09-22",
           "long": 3001,
           "short": 2203,
@@ -1697,7 +1689,7 @@
           "price": 65018.94921875
         },
         {
-          "label": "10週前",
+          "label": "11週前",
           "week": "2026-09-29",
           "long": 3264,
           "short": 3577,
@@ -1705,7 +1697,7 @@
           "price": 65481.26953125
         },
         {
-          "label": "9週前",
+          "label": "10週前",
           "week": "2026-10-06",
           "long": 3036,
           "short": 4761,
@@ -1713,7 +1705,7 @@
           "price": 70683.9765625
         },
         {
-          "label": "8週前",
+          "label": "9週前",
           "week": "2026-10-13",
           "long": 3641,
           "short": 4219,
@@ -1721,7 +1713,7 @@
           "price": 67777.5234375
         },
         {
-          "label": "7週前",
+          "label": "8週前",
           "week": "2026-10-20",
           "long": 3528,
           "short": 2953,
@@ -1729,7 +1721,7 @@
           "price": 64075.421875
         },
         {
-          "label": "6週前",
+          "label": "7週前",
           "week": "2026-10-27",
           "long": 3565,
           "short": 2732,
@@ -1737,7 +1729,7 @@
           "price": 63268.37109375
         },
         {
-          "label": "5週前",
+          "label": "6週前",
           "week": "2026-11-03",
           "long": 5096,
           "short": 2999,
@@ -1745,7 +1737,7 @@
           "price": 63081.859375
         },
         {
-          "label": "4週前",
+          "label": "5週前",
           "week": "2026-11-10",
           "long": 4228,
           "short": 3632,
@@ -1753,7 +1745,7 @@
           "price": 60459.578125
         },
         {
-          "label": "3週前",
+          "label": "4週前",
           "week": "2026-11-17",
           "long": 4078,
           "short": 3060,
@@ -1761,7 +1753,7 @@
           "price": 58860.4296875
         },
         {
-          "label": "2週前",
+          "label": "3週前",
           "week": "2026-11-24",
           "long": 3628,
           "short": 4899,
@@ -1769,7 +1761,7 @@
           "price": 58644.62890625
         },
         {
-          "label": "1週前",
+          "label": "2週前",
           "week": "2026-12-01",
           "long": 4458,
           "short": 5742,
@@ -1777,12 +1769,20 @@
           "price": 60355.8515625
         },
         {
-          "label": "今週",
+          "label": "1週前",
           "week": "2026-12-08",
           "long": 4103,
           "short": 5949,
           "net": -1846,
           "price": 60012.328125
+        },
+        {
+          "label": "今週",
+          "week": "2026-12-14",
+          "long": 5212,
+          "short": 3178,
+          "net": 2034,
+          "price": 58683.55859375
         }
       ]
     }
@@ -5510,131 +5510,133 @@
         "flag": "US",
         "status": "verified-estimate",
         "freshness": "fresh",
-        "dataDate": "2026-12-15",
-        "asOf": "2026-12-15T16:00:00-04:00",
-        "updatedAt": "2026-12-16T18:53:43+09:00",
+        "dataDate": "2026-12-16",
+        "asOf": "2026-12-16T16:00:00-04:00",
+        "updatedAt": "2026-12-17T10:55:47+09:00",
         "source": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
         "error": null,
         "unit": "bp",
         "official": false,
         "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
         "validation": {
-          "estimatedWeightedReturnPct": 0.8717,
-          "verifiedSP500ReturnPct": null,
-          "differencePt": null
+          "estimatedWeightedReturnPct": 1.2076,
+          "verifiedSP500ReturnPct": 1.17,
+          "differencePt": 0.0376,
+          "tolerancePt": 0.2,
+          "status": "passed"
         },
         "top": [
           {
             "rank": 1,
             "symbol": "NVDA",
             "name": "Nvidia Corp（NVDA）",
-            "close": "121.33",
-            "change": "+1.77%",
-            "weight": "4.59%",
-            "contribution": "+8.12bp",
-            "contributionBps": 8.1243,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "close": "123.28",
+            "change": "+3.41%",
+            "weight": "4.65%",
+            "contribution": "+15.86bp",
+            "contributionBps": 15.8565,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 2,
-            "symbol": "AVGO",
-            "name": "Broadcom Inc. Common Stock（AVGO）",
-            "close": "357.22",
-            "change": "+2.08%",
-            "weight": "2.69%",
-            "contribution": "+5.60bp",
-            "contributionBps": 5.5952,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "MU",
+            "name": "Micron Technology, Inc.（MU）",
+            "close": "801.79",
+            "change": "+7.87%",
+            "weight": "1.43%",
+            "contribution": "+11.25bp",
+            "contributionBps": 11.2541,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 3,
-            "symbol": "MU",
-            "name": "Micron Technology, Inc.（MU）",
-            "close": "767.6",
-            "change": "+3.28%",
-            "weight": "1.37%",
-            "contribution": "+4.49bp",
-            "contributionBps": 4.4936,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "AMD",
+            "name": "Advanced Micro Devices（AMD）",
+            "close": "454.45",
+            "change": "+9.30%",
+            "weight": "1.18%",
+            "contribution": "+10.97bp",
+            "contributionBps": 10.974,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 4,
             "symbol": "META",
             "name": "Meta Platforms, Inc. Class A Common Stock（META）",
-            "close": "668.3",
-            "change": "+1.61%",
-            "weight": "2.70%",
-            "contribution": "+4.35bp",
-            "contributionBps": 4.347,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "close": "677.91",
+            "change": "+3.07%",
+            "weight": "2.73%",
+            "contribution": "+8.38bp",
+            "contributionBps": 8.3811,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 5,
-            "symbol": "TSLA",
-            "name": "Tesla, Inc. Common Stock（TSLA）",
-            "close": "372.5",
-            "change": "+1.73%",
-            "weight": "2.32%",
-            "contribution": "+4.01bp",
-            "contributionBps": 4.0136,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "AVGO",
+            "name": "Broadcom Inc. Common Stock（AVGO）",
+            "close": "360.68",
+            "change": "+3.07%",
+            "weight": "2.71%",
+            "contribution": "+8.32bp",
+            "contributionBps": 8.3197,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           }
         ],
         "bottom": [
           {
             "rank": 1,
-            "symbol": "DIS",
-            "name": "The Walt Disney Company（DIS）",
-            "close": "127.7",
-            "change": "-1.56%",
-            "weight": "0.34%",
-            "contribution": "-0.53bp",
-            "contributionBps": -0.5304,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "AAPL",
+            "name": "Apple Inc.（AAPL）",
+            "close": "326.57",
+            "change": "-0.34%",
+            "weight": "7.47%",
+            "contribution": "-2.54bp",
+            "contributionBps": -2.5398,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 2,
-            "symbol": "CAH",
-            "name": "Cardinal Health, Inc.（CAH）",
-            "close": "255",
-            "change": "-3.37%",
-            "weight": "0.09%",
-            "contribution": "-0.30bp",
-            "contributionBps": -0.3033,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "LLY",
+            "name": "Eli Lilly & Co.（LLY）",
+            "close": "1,331.11",
+            "change": "-1.21%",
+            "weight": "1.87%",
+            "contribution": "-2.26bp",
+            "contributionBps": -2.2627,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 3,
-            "symbol": "ABBV",
-            "name": "ABBVIE INC.（ABBV）",
-            "close": "279.72",
-            "change": "-0.29%",
-            "weight": "0.78%",
-            "contribution": "-0.23bp",
-            "contributionBps": -0.2262,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "TSLA",
+            "name": "Tesla, Inc. Common Stock（TSLA）",
+            "close": "363.56",
+            "change": "-0.72%",
+            "weight": "2.26%",
+            "contribution": "-1.63bp",
+            "contributionBps": -1.6272,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 4,
-            "symbol": "IFF",
-            "name": "International Flavors & Fragrances Inc.（IFF）",
-            "close": "73.35",
-            "change": "-7.51%",
-            "weight": "0.03%",
-            "contribution": "-0.23bp",
-            "contributionBps": -0.2253,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "GE",
+            "name": "GE Aerospace（GE）",
+            "close": "320.2",
+            "change": "-2.72%",
+            "weight": "0.52%",
+            "contribution": "-1.41bp",
+            "contributionBps": -1.4144,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           },
           {
             "rank": 5,
-            "symbol": "BDX",
-            "name": "Becton, Dickinson and Co.（BDX）",
-            "close": "199.04",
-            "change": "-2.41%",
-            "weight": "0.09%",
-            "contribution": "-0.22bp",
-            "contributionBps": -0.2169,
-            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+            "symbol": "WMT",
+            "name": "Walmart Inc. Common Stock（WMT）",
+            "close": "119.43",
+            "change": "-0.77%",
+            "weight": "1.49%",
+            "contribution": "-1.15bp",
+            "contributionBps": -1.1473,
+            "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-16。公式S&P寄与度ではない。"
           }
         ],
         "lastGood": {
@@ -5644,14 +5646,14 @@
           "freshness": "stale",
           "dataDate": "2026-12-15",
           "asOf": "2026-12-15T16:00:00-04:00",
-          "updatedAt": "2026-12-16T18:47:09+09:00",
+          "updatedAt": "2026-12-16T18:53:43+09:00",
           "source": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
           "error": null,
           "unit": "bp",
           "official": false,
           "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
           "validation": {
-            "estimatedWeightedReturnPct": 0.812,
+            "estimatedWeightedReturnPct": 0.8717,
             "verifiedSP500ReturnPct": null,
             "differencePt": null
           },
@@ -5660,55 +5662,55 @@
               "rank": 1,
               "symbol": "NVDA",
               "name": "Nvidia Corp（NVDA）",
-              "close": "121.14",
-              "change": "+1.61%",
+              "close": "121.33",
+              "change": "+1.77%",
               "weight": "4.59%",
-              "contribution": "+7.39bp",
-              "contributionBps": 7.3899,
+              "contribution": "+8.12bp",
+              "contributionBps": 8.1243,
               "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
             },
             {
               "rank": 2,
               "symbol": "AVGO",
               "name": "Broadcom Inc. Common Stock（AVGO）",
-              "close": "356.14",
-              "change": "+1.77%",
-              "weight": "2.68%",
-              "contribution": "+4.74bp",
-              "contributionBps": 4.7436,
+              "close": "357.22",
+              "change": "+2.08%",
+              "weight": "2.69%",
+              "contribution": "+5.60bp",
+              "contributionBps": 5.5952,
               "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
             },
             {
               "rank": 3,
               "symbol": "MU",
               "name": "Micron Technology, Inc.（MU）",
-              "close": "766.44",
-              "change": "+3.12%",
+              "close": "767.6",
+              "change": "+3.28%",
               "weight": "1.37%",
-              "contribution": "+4.27bp",
-              "contributionBps": 4.2744,
+              "contribution": "+4.49bp",
+              "contributionBps": 4.4936,
               "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
             },
             {
               "rank": 4,
               "symbol": "META",
               "name": "Meta Platforms, Inc. Class A Common Stock（META）",
-              "close": "668",
-              "change": "+1.56%",
+              "close": "668.3",
+              "change": "+1.61%",
               "weight": "2.70%",
-              "contribution": "+4.21bp",
-              "contributionBps": 4.212,
+              "contribution": "+4.35bp",
+              "contributionBps": 4.347,
               "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
             },
             {
               "rank": 5,
-              "symbol": "AAPL",
-              "name": "Apple Inc.（AAPL）",
-              "close": "329.39",
-              "change": "+0.52%",
-              "weight": "7.56%",
-              "contribution": "+3.93bp",
-              "contributionBps": 3.9312,
+              "symbol": "TSLA",
+              "name": "Tesla, Inc. Common Stock（TSLA）",
+              "close": "372.5",
+              "change": "+1.73%",
+              "weight": "2.32%",
+              "contribution": "+4.01bp",
+              "contributionBps": 4.0136,
               "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
             }
           ],
@@ -5717,11 +5719,11 @@
               "rank": 1,
               "symbol": "DIS",
               "name": "The Walt Disney Company（DIS）",
-              "close": "127.58",
-              "change": "-1.65%",
+              "close": "127.7",
+              "change": "-1.56%",
               "weight": "0.34%",
-              "contribution": "-0.56bp",
-              "contributionBps": -0.561,
+              "contribution": "-0.53bp",
+              "contributionBps": -0.5304,
               "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
             },
             {
@@ -5776,14 +5778,14 @@
             "freshness": "stale",
             "dataDate": "2026-12-15",
             "asOf": "2026-12-15T16:00:00-04:00",
-            "updatedAt": "2026-12-16T18:37:57+09:00",
+            "updatedAt": "2026-12-16T18:47:09+09:00",
             "source": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
             "error": null,
             "unit": "bp",
             "official": false,
             "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
             "validation": {
-              "estimatedWeightedReturnPct": 0.8592,
+              "estimatedWeightedReturnPct": 0.812,
               "verifiedSP500ReturnPct": null,
               "differencePt": null
             },
@@ -5792,55 +5794,55 @@
                 "rank": 1,
                 "symbol": "NVDA",
                 "name": "Nvidia Corp（NVDA）",
-                "close": "121.36",
-                "change": "+1.79%",
-                "weight": "4.60%",
-                "contribution": "+8.23bp",
-                "contributionBps": 8.234,
+                "close": "121.14",
+                "change": "+1.61%",
+                "weight": "4.59%",
+                "contribution": "+7.39bp",
+                "contributionBps": 7.3899,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               },
               {
                 "rank": 2,
                 "symbol": "AVGO",
                 "name": "Broadcom Inc. Common Stock（AVGO）",
-                "close": "356.18",
-                "change": "+1.78%",
+                "close": "356.14",
+                "change": "+1.77%",
                 "weight": "2.68%",
-                "contribution": "+4.77bp",
-                "contributionBps": 4.7704,
+                "contribution": "+4.74bp",
+                "contributionBps": 4.7436,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               },
               {
                 "rank": 3,
                 "symbol": "MU",
                 "name": "Micron Technology, Inc.（MU）",
-                "close": "768.41",
-                "change": "+3.38%",
-                "weight": "1.38%",
-                "contribution": "+4.66bp",
-                "contributionBps": 4.6644,
+                "close": "766.44",
+                "change": "+3.12%",
+                "weight": "1.37%",
+                "contribution": "+4.27bp",
+                "contributionBps": 4.2744,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               },
               {
                 "rank": 4,
-                "symbol": "TSLA",
-                "name": "Tesla, Inc. Common Stock（TSLA）",
-                "close": "373.04",
-                "change": "+1.87%",
-                "weight": "2.33%",
-                "contribution": "+4.36bp",
-                "contributionBps": 4.3571,
+                "symbol": "META",
+                "name": "Meta Platforms, Inc. Class A Common Stock（META）",
+                "close": "668",
+                "change": "+1.56%",
+                "weight": "2.70%",
+                "contribution": "+4.21bp",
+                "contributionBps": 4.212,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               },
               {
                 "rank": 5,
-                "symbol": "META",
-                "name": "Meta Platforms, Inc. Class A Common Stock（META）",
-                "close": "668.01",
-                "change": "+1.57%",
-                "weight": "2.69%",
-                "contribution": "+4.22bp",
-                "contributionBps": 4.2233,
+                "symbol": "AAPL",
+                "name": "Apple Inc.（AAPL）",
+                "close": "329.39",
+                "change": "+0.52%",
+                "weight": "7.56%",
+                "contribution": "+3.93bp",
+                "contributionBps": 3.9312,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               }
             ],
@@ -5849,11 +5851,11 @@
                 "rank": 1,
                 "symbol": "DIS",
                 "name": "The Walt Disney Company（DIS）",
-                "close": "128.41",
-                "change": "-1.01%",
-                "weight": "0.35%",
-                "contribution": "-0.35bp",
-                "contributionBps": -0.3535,
+                "close": "127.58",
+                "change": "-1.65%",
+                "weight": "0.34%",
+                "contribution": "-0.56bp",
+                "contributionBps": -0.561,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               },
               {
@@ -5869,28 +5871,17 @@
               },
               {
                 "rank": 3,
-                "symbol": "JNJ",
-                "name": "Johnson & Johnson（JNJ）",
-                "close": "255.05",
-                "change": "-0.24%",
-                "weight": "0.97%",
+                "symbol": "ABBV",
+                "name": "ABBVIE INC.（ABBV）",
+                "close": "279.72",
+                "change": "-0.29%",
+                "weight": "0.78%",
                 "contribution": "-0.23bp",
-                "contributionBps": -0.2328,
+                "contributionBps": -0.2262,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               },
               {
                 "rank": 4,
-                "symbol": "BNY",
-                "name": "Bank of New York Mellon Corporation（BNY）",
-                "close": "130.71",
-                "change": "-1.61%",
-                "weight": "0.14%",
-                "contribution": "-0.23bp",
-                "contributionBps": -0.2254,
-                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
-              },
-              {
-                "rank": 5,
                 "symbol": "IFF",
                 "name": "International Flavors & Fragrances Inc.（IFF）",
                 "close": "73.35",
@@ -5899,9 +5890,153 @@
                 "contribution": "-0.23bp",
                 "contributionBps": -0.2253,
                 "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+              },
+              {
+                "rank": 5,
+                "symbol": "BDX",
+                "name": "Becton, Dickinson and Co.（BDX）",
+                "close": "199.04",
+                "change": "-2.41%",
+                "weight": "0.09%",
+                "contribution": "-0.22bp",
+                "contributionBps": -0.2169,
+                "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
               }
             ],
-            "lastGood": null
+            "lastGood": {
+              "title": "米国市場（S&P500寄与度 推計・bp）",
+              "flag": "US",
+              "status": "verified-estimate",
+              "freshness": "stale",
+              "dataDate": "2026-12-15",
+              "asOf": "2026-12-15T16:00:00-04:00",
+              "updatedAt": "2026-12-16T18:37:57+09:00",
+              "source": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
+              "error": null,
+              "unit": "bp",
+              "official": false,
+              "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
+              "validation": {
+                "estimatedWeightedReturnPct": 0.8592,
+                "verifiedSP500ReturnPct": null,
+                "differencePt": null
+              },
+              "top": [
+                {
+                  "rank": 1,
+                  "symbol": "NVDA",
+                  "name": "Nvidia Corp（NVDA）",
+                  "close": "121.36",
+                  "change": "+1.79%",
+                  "weight": "4.60%",
+                  "contribution": "+8.23bp",
+                  "contributionBps": 8.234,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 2,
+                  "symbol": "AVGO",
+                  "name": "Broadcom Inc. Common Stock（AVGO）",
+                  "close": "356.18",
+                  "change": "+1.78%",
+                  "weight": "2.68%",
+                  "contribution": "+4.77bp",
+                  "contributionBps": 4.7704,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 3,
+                  "symbol": "MU",
+                  "name": "Micron Technology, Inc.（MU）",
+                  "close": "768.41",
+                  "change": "+3.38%",
+                  "weight": "1.38%",
+                  "contribution": "+4.66bp",
+                  "contributionBps": 4.6644,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 4,
+                  "symbol": "TSLA",
+                  "name": "Tesla, Inc. Common Stock（TSLA）",
+                  "close": "373.04",
+                  "change": "+1.87%",
+                  "weight": "2.33%",
+                  "contribution": "+4.36bp",
+                  "contributionBps": 4.3571,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 5,
+                  "symbol": "META",
+                  "name": "Meta Platforms, Inc. Class A Common Stock（META）",
+                  "close": "668.01",
+                  "change": "+1.57%",
+                  "weight": "2.69%",
+                  "contribution": "+4.22bp",
+                  "contributionBps": 4.2233,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                }
+              ],
+              "bottom": [
+                {
+                  "rank": 1,
+                  "symbol": "DIS",
+                  "name": "The Walt Disney Company（DIS）",
+                  "close": "128.41",
+                  "change": "-1.01%",
+                  "weight": "0.35%",
+                  "contribution": "-0.35bp",
+                  "contributionBps": -0.3535,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 2,
+                  "symbol": "CAH",
+                  "name": "Cardinal Health, Inc.（CAH）",
+                  "close": "255",
+                  "change": "-3.37%",
+                  "weight": "0.09%",
+                  "contribution": "-0.30bp",
+                  "contributionBps": -0.3033,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 3,
+                  "symbol": "JNJ",
+                  "name": "Johnson & Johnson（JNJ）",
+                  "close": "255.05",
+                  "change": "-0.24%",
+                  "weight": "0.97%",
+                  "contribution": "-0.23bp",
+                  "contributionBps": -0.2328,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 4,
+                  "symbol": "BNY",
+                  "name": "Bank of New York Mellon Corporation（BNY）",
+                  "close": "130.71",
+                  "change": "-1.61%",
+                  "weight": "0.14%",
+                  "contribution": "-0.23bp",
+                  "contributionBps": -0.2254,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                },
+                {
+                  "rank": 5,
+                  "symbol": "IFF",
+                  "name": "International Flavors & Fragrances Inc.（IFF）",
+                  "close": "73.35",
+                  "change": "-7.51%",
+                  "weight": "0.03%",
+                  "contribution": "-0.23bp",
+                  "contributionBps": -0.2253,
+                  "reason": "Slickcharts構成比×当日騰落率による推計。基準日 2026-12-15。公式S&P寄与度ではない。"
+                }
+              ],
+              "lastGood": null
+            }
           }
         }
       }
@@ -5944,7 +6079,7 @@
     "judgementUpdatedAt": "2026-08-22T08:04:00+09:00",
     "marketDates": {
       "japan": "2026-12-15",
-      "us": "2026-12-15"
+      "us": "2026-12-16"
     },
     "marketInternals": {
       "us": {
@@ -5959,79 +6094,79 @@
         "rows": [
           [
             "Dow（NYダウ）",
-            "48,115.90",
-            "-383.65（-0.79%）",
-            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-15"
+            "47,916.42",
+            "+202.91（+0.43%）",
+            "前日比上昇。指数の終値ベースで確認。 基準日 2026-12-16"
           ],
           [
             "S&P500",
-            "6,959.35",
-            "-25.23（-0.36%）",
-            "前日比下落。指数の終値ベースで確認。 基準日 2026-12-15"
+            "6,974.08",
+            "+80.62（+1.17%）",
+            "前日比上昇。指数の終値ベースで確認。 基準日 2026-12-16"
           ],
           [
             "Nasdaq（総合）",
-            "23,329.35",
-            "+20.60（+0.09%）",
-            "前日比上昇。指数の終値ベースで確認。 基準日 2026-12-15"
+            "23,448.50",
+            "+342.07（+1.48%）",
+            "前日比上昇。指数の終値ベースで確認。 基準日 2026-12-16"
           ],
           [
             "SOX（半導体指数）",
-            "8,940.16",
-            "+54.08（+0.61%）",
-            "前日比上昇。半導体株全体の方向を確認。 基準日 2026-12-15"
+            "9,369.93",
+            "+529.74（+5.99%）",
+            "前日比上昇。半導体株全体の方向を確認。 基準日 2026-12-16"
           ],
           [
             "Russell2000（小型株）",
-            "2,613.79",
-            "-6.79（-0.26%）",
-            "前日比下落。小型株への資金の広がりを確認。 基準日 2026-12-15"
+            "2,606.77",
+            "+21.22（+0.82%）",
+            "前日比上昇。小型株への資金の広がりを確認。 基準日 2026-12-16"
           ],
           [
             "VIX（恐怖指数）",
-            "25.22",
-            "+0.61（+2.48%）",
-            "前日比上昇。警戒感は上昇。 基準日 2026-12-15"
+            "23.77",
+            "-1.63（-6.42%）",
+            "前日比下落。警戒感は後退。 基準日 2026-12-16"
           ],
           [
             "NYSE 値上がり / 値下がり",
-            "747 / 1,280",
+            "1,065 / 972",
             "-",
-            "下落優勢。A/D比 0.58倍。 基準日 2026-12-15"
+            "上昇優勢。A/D比 1.10倍。 基準日 2026-12-16"
           ],
           [
             "NASDAQ 値上がり / 値下がり",
-            "1,312 / 1,884",
+            "1,653 / 1,532",
             "-",
-            "下落優勢。A/D比 0.70倍。 基準日 2026-12-15"
+            "上昇優勢。A/D比 1.08倍。 基準日 2026-12-16"
           ],
           [
             "NYSE 200日線上 / 下",
-            "577 / 1,420",
+            "542 / 1,456",
             "-",
-            "200日線上 28.9%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-15"
+            "200日線上 27.1%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-16"
           ],
           [
             "NASDAQ 200日線上 / 下",
-            "778 / 2,290",
+            "760 / 2,310",
             "-",
-            "200日線上 25.4%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-15"
+            "200日線上 24.8%。長期下落トレンドの銘柄が優勢。 基準日 2026-12-16"
           ],
           [
             "52週高値 / 安値",
             "0 / 0",
             "-",
-            "NYSE・NASDAQ合算。基準日 2026-12-15"
+            "NYSE・NASDAQ合算。基準日 2026-12-16"
           ],
           [
             "Equal-Weight比較",
-            "-0.21pt",
+            "取得不能",
             "-",
-            "RSP騰落率－SPY騰落率。プラスは均等加重優位。基準日 2026-12-15"
+            "RSP/SPYの基準日が一致しないため未取得。米国指数と市場内部データは取得済み。"
           ]
         ],
-        "dataDate": "2026-12-15",
-        "updatedAt": "2026-12-16T00:35:28+09:00"
+        "dataDate": "2026-12-16",
+        "updatedAt": "2026-12-17T10:52:49+09:00"
       },
       "japan": {
         "title": "主要指数と市場内部（日本）",
@@ -6143,7 +6278,7 @@
     },
     "marketUpdatedAt": {
       "japan": "2026-12-16T13:16:49+09:00",
-      "us": "2026-12-16T00:35:28+09:00"
+      "us": "2026-12-17T10:52:49+09:00"
     },
     "movers": {
       "us": {
@@ -6151,9 +6286,9 @@
         "flag": "US",
         "status": "verified",
         "freshness": "fresh",
-        "dataDate": "2026-12-15",
-        "asOf": "2026-12-15T16:00:00-04:00",
-        "updatedAt": "2026-12-16T18:53:43+09:00",
+        "dataDate": "2026-12-16",
+        "asOf": "2026-12-16T16:00:00-04:00",
+        "updatedAt": "2026-12-17T10:55:47+09:00",
         "source": {
           "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
           "url": "https://www.slickcharts.com/sp500",
@@ -6162,102 +6297,104 @@
         "error": null,
         "universe": "S&P 500 constituents",
         "validation": {
-          "estimatedWeightedReturnPct": 0.8717,
-          "verifiedSP500ReturnPct": null,
-          "differencePt": null
+          "estimatedWeightedReturnPct": 1.2076,
+          "verifiedSP500ReturnPct": 1.17,
+          "differencePt": 0.0376,
+          "tolerancePt": 0.2,
+          "status": "passed"
         },
         "gainers": [
           {
             "rank": 1,
-            "symbol": "BXP",
-            "name": "BXP, Inc.（BXP）",
-            "close": "80.89",
-            "dayChange": "+18.58",
-            "change": "+29.82%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "JBL",
+            "name": "Jabil Inc.（JBL）",
+            "close": "287.42",
+            "dayChange": "+49.86",
+            "change": "+20.99%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 2,
-            "symbol": "MTB",
-            "name": "M&T Bank Corp.（MTB）",
-            "close": "223.09",
-            "dayChange": "+38.81",
-            "change": "+21.06%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "CIEN",
+            "name": "Ciena Corporation（CIEN）",
+            "close": "279.42",
+            "dayChange": "+33.63",
+            "change": "+13.68%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 3,
-            "symbol": "TDY",
-            "name": "Teledyne Technologies Incorporated（TDY）",
-            "close": "700.17",
-            "dayChange": "+58.74",
-            "change": "+9.16%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "P",
+            "name": "Everpure, Inc.（P）",
+            "close": "121.16",
+            "dayChange": "+12.87",
+            "change": "+11.88%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 4,
-            "symbol": "DLR",
-            "name": "Digital Realty Trust, Inc.（DLR）",
-            "close": "179.59",
-            "dayChange": "+14.8",
-            "change": "+8.98%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "SNDK",
+            "name": "Sandisk Corporation Common Stock（SNDK）",
+            "close": "92.01",
+            "dayChange": "+9.76",
+            "change": "+11.87%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 5,
-            "symbol": "CTAS",
-            "name": "Cintas Corp（CTAS）",
-            "close": "229.64",
-            "dayChange": "+13.11",
-            "change": "+6.05%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "STX",
+            "name": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)（STX）",
+            "close": "567.56",
+            "dayChange": "+56.87",
+            "change": "+11.14%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           }
         ],
         "losers": [
           {
             "rank": 1,
-            "symbol": "IFF",
-            "name": "International Flavors & Fragrances Inc.（IFF）",
-            "close": "73.35",
-            "dayChange": "-5.95",
-            "change": "-7.51%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "LVS",
+            "name": "Las Vegas Sands Corp.（LVS）",
+            "close": "34.24",
+            "dayChange": "-2.22",
+            "change": "-6.09%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 2,
-            "symbol": "CAH",
-            "name": "Cardinal Health, Inc.（CAH）",
-            "close": "255",
-            "dayChange": "-8.89",
-            "change": "-3.37%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "CMG",
+            "name": "Chipotle Mexican Grill, Inc.（CMG）",
+            "close": "35.46",
+            "dayChange": "-1.64",
+            "change": "-4.42%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 3,
-            "symbol": "CBRE",
-            "name": "CBRE GROUP, INC.（CBRE）",
-            "close": "126.53",
-            "dayChange": "-3.52",
-            "change": "-2.70%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "COIN",
+            "name": "Coinbase Global, Inc. Class A Common Stock（COIN）",
+            "close": "86.57",
+            "dayChange": "-3.73",
+            "change": "-4.13%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 4,
-            "symbol": "VYLR",
-            "name": "Vylor Inc.（VYLR）",
-            "close": "65.88",
-            "dayChange": "-1.76",
-            "change": "-2.60%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "PFE",
+            "name": "Pfizer Inc.（PFE）",
+            "close": "25.5",
+            "dayChange": "-1.09",
+            "change": "-4.10%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           },
           {
             "rank": 5,
-            "symbol": "BDX",
-            "name": "Becton, Dickinson and Co.（BDX）",
-            "close": "199.04",
-            "dayChange": "-4.92",
-            "change": "-2.41%",
-            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            "symbol": "HSY",
+            "name": "The Hershey Company（HSY）",
+            "close": "167.28",
+            "dayChange": "-6.14",
+            "change": "-3.54%",
+            "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-16。材料要因は別途ニュース確認。"
           }
         ],
         "lastGood": {
@@ -6267,7 +6404,7 @@
           "freshness": "stale",
           "dataDate": "2026-12-15",
           "asOf": "2026-12-15T16:00:00-04:00",
-          "updatedAt": "2026-12-16T18:47:09+09:00",
+          "updatedAt": "2026-12-16T18:53:43+09:00",
           "source": {
             "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
             "url": "https://www.slickcharts.com/sp500",
@@ -6276,7 +6413,7 @@
           "error": null,
           "universe": "S&P 500 constituents",
           "validation": {
-            "estimatedWeightedReturnPct": 0.812,
+            "estimatedWeightedReturnPct": 0.8717,
             "verifiedSP500ReturnPct": null,
             "differencePt": null
           },
@@ -6285,9 +6422,9 @@
               "rank": 1,
               "symbol": "BXP",
               "name": "BXP, Inc.（BXP）",
-              "close": "80.86",
-              "dayChange": "+18.55",
-              "change": "+29.78%",
+              "close": "80.89",
+              "dayChange": "+18.58",
+              "change": "+29.82%",
               "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
             },
             {
@@ -6310,20 +6447,20 @@
             },
             {
               "rank": 4,
+              "symbol": "DLR",
+              "name": "Digital Realty Trust, Inc.（DLR）",
+              "close": "179.59",
+              "dayChange": "+14.8",
+              "change": "+8.98%",
+              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+            },
+            {
+              "rank": 5,
               "symbol": "CTAS",
               "name": "Cintas Corp（CTAS）",
               "close": "229.64",
               "dayChange": "+13.11",
               "change": "+6.05%",
-              "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
-            },
-            {
-              "rank": 5,
-              "symbol": "HCA",
-              "name": "HCA Healthcare, Inc.（HCA）",
-              "close": "495",
-              "dayChange": "+24.72",
-              "change": "+5.26%",
               "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
             }
           ],
@@ -6348,19 +6485,19 @@
             },
             {
               "rank": 3,
-              "symbol": "VYLR",
-              "name": "Vylor Inc.（VYLR）",
-              "close": "65.88",
-              "dayChange": "-1.76",
-              "change": "-2.60%",
+              "symbol": "CBRE",
+              "name": "CBRE GROUP, INC.（CBRE）",
+              "close": "126.53",
+              "dayChange": "-3.52",
+              "change": "-2.70%",
               "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
             },
             {
               "rank": 4,
-              "symbol": "CBRE",
-              "name": "CBRE GROUP, INC.（CBRE）",
-              "close": "126.66",
-              "dayChange": "-3.39",
+              "symbol": "VYLR",
+              "name": "Vylor Inc.（VYLR）",
+              "close": "65.88",
+              "dayChange": "-1.76",
               "change": "-2.60%",
               "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
             },
@@ -6381,7 +6518,7 @@
             "freshness": "stale",
             "dataDate": "2026-12-15",
             "asOf": "2026-12-15T16:00:00-04:00",
-            "updatedAt": "2026-12-16T18:37:57+09:00",
+            "updatedAt": "2026-12-16T18:47:09+09:00",
             "source": {
               "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
               "url": "https://www.slickcharts.com/sp500",
@@ -6390,27 +6527,27 @@
             "error": null,
             "universe": "S&P 500 constituents",
             "validation": {
-              "estimatedWeightedReturnPct": 0.8592,
+              "estimatedWeightedReturnPct": 0.812,
               "verifiedSP500ReturnPct": null,
               "differencePt": null
             },
             "gainers": [
               {
                 "rank": 1,
+                "symbol": "BXP",
+                "name": "BXP, Inc.（BXP）",
+                "close": "80.86",
+                "dayChange": "+18.55",
+                "change": "+29.78%",
+                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+              },
+              {
+                "rank": 2,
                 "symbol": "MTB",
                 "name": "M&T Bank Corp.（MTB）",
                 "close": "223.09",
                 "dayChange": "+38.81",
                 "change": "+21.06%",
-                "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
-              },
-              {
-                "rank": 2,
-                "symbol": "BXP",
-                "name": "BXP, Inc.（BXP）",
-                "close": "71.61",
-                "dayChange": "+9.3",
-                "change": "+14.93%",
                 "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
               },
               {
@@ -6433,11 +6570,11 @@
               },
               {
                 "rank": 5,
-                "symbol": "DVA",
-                "name": "DaVita Inc.（DVA）",
-                "close": "166.1",
-                "dayChange": "+8.66",
-                "change": "+5.50%",
+                "symbol": "HCA",
+                "name": "HCA Healthcare, Inc.（HCA）",
+                "close": "495",
+                "dayChange": "+24.72",
+                "change": "+5.26%",
                 "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
               }
             ],
@@ -6473,9 +6610,9 @@
                 "rank": 4,
                 "symbol": "CBRE",
                 "name": "CBRE GROUP, INC.（CBRE）",
-                "close": "126.85",
-                "dayChange": "-3.2",
-                "change": "-2.46%",
+                "close": "126.66",
+                "dayChange": "-3.39",
+                "change": "-2.60%",
                 "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
               },
               {
@@ -6488,7 +6625,122 @@
                 "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
               }
             ],
-            "lastGood": null
+            "lastGood": {
+              "title": "米国市場の大幅上昇・下落銘柄（S&P500構成銘柄）",
+              "flag": "US",
+              "status": "verified",
+              "freshness": "stale",
+              "dataDate": "2026-12-15",
+              "asOf": "2026-12-15T16:00:00-04:00",
+              "updatedAt": "2026-12-16T18:37:57+09:00",
+              "source": {
+                "name": "Slickcharts S&P 500 Companies by Weight (SPY holdings based)",
+                "url": "https://www.slickcharts.com/sp500",
+                "basisDateUrl": "https://www.slickcharts.com/sp500/returns/details"
+              },
+              "error": null,
+              "universe": "S&P 500 constituents",
+              "validation": {
+                "estimatedWeightedReturnPct": 0.8592,
+                "verifiedSP500ReturnPct": null,
+                "differencePt": null
+              },
+              "gainers": [
+                {
+                  "rank": 1,
+                  "symbol": "MTB",
+                  "name": "M&T Bank Corp.（MTB）",
+                  "close": "223.09",
+                  "dayChange": "+38.81",
+                  "change": "+21.06%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 2,
+                  "symbol": "BXP",
+                  "name": "BXP, Inc.（BXP）",
+                  "close": "71.61",
+                  "dayChange": "+9.3",
+                  "change": "+14.93%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 3,
+                  "symbol": "TDY",
+                  "name": "Teledyne Technologies Incorporated（TDY）",
+                  "close": "700.17",
+                  "dayChange": "+58.74",
+                  "change": "+9.16%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 4,
+                  "symbol": "CTAS",
+                  "name": "Cintas Corp（CTAS）",
+                  "close": "229.64",
+                  "dayChange": "+13.11",
+                  "change": "+6.05%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 5,
+                  "symbol": "DVA",
+                  "name": "DaVita Inc.（DVA）",
+                  "close": "166.1",
+                  "dayChange": "+8.66",
+                  "change": "+5.50%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                }
+              ],
+              "losers": [
+                {
+                  "rank": 1,
+                  "symbol": "IFF",
+                  "name": "International Flavors & Fragrances Inc.（IFF）",
+                  "close": "73.35",
+                  "dayChange": "-5.95",
+                  "change": "-7.51%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 2,
+                  "symbol": "CAH",
+                  "name": "Cardinal Health, Inc.（CAH）",
+                  "close": "255",
+                  "dayChange": "-8.89",
+                  "change": "-3.37%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 3,
+                  "symbol": "VYLR",
+                  "name": "Vylor Inc.（VYLR）",
+                  "close": "65.88",
+                  "dayChange": "-1.76",
+                  "change": "-2.60%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 4,
+                  "symbol": "CBRE",
+                  "name": "CBRE GROUP, INC.（CBRE）",
+                  "close": "126.85",
+                  "dayChange": "-3.2",
+                  "change": "-2.46%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                },
+                {
+                  "rank": 5,
+                  "symbol": "BDX",
+                  "name": "Becton, Dickinson and Co.（BDX）",
+                  "close": "199.04",
+                  "dayChange": "-4.92",
+                  "change": "-2.41%",
+                  "reason": "S&P500構成銘柄の前日比騰落率。基準日 2026-12-15。材料要因は別途ニュース確認。"
+                }
+              ],
+              "lastGood": null
+            }
           }
         }
       },
@@ -6497,7 +6749,7 @@
         "freshness": "unavailable",
         "dataDate": null,
         "asOf": null,
-        "updatedAt": "2026-12-17T05:23:17+09:00",
+        "updatedAt": "2026-12-17T07:16:22+09:00",
         "source": {
           "name": "トレーダーズ・ウェブ 国内市場ランキング（東証プライム・前日比）",
           "gainersUrl": "https://www.traders.co.jp/market_jp/stock_ranking/price_up/day/tp/all",
@@ -6911,8 +7163,8 @@
     "updatedAt": "2026-08-22T08:04:00+09:00",
     "usBreadth": {
       "schemaVersion": "2.0.0",
-      "marketDate": "2026-12-15",
-      "fetchedAt": "2026-12-16T00:35:28+09:00",
+      "marketDate": "2026-12-16",
+      "fetchedAt": "2026-12-17T10:52:49+09:00",
       "status": "verified",
       "source": {
         "name": "Yahoo Finance daily chart + TradingView America Stock Screener",
@@ -6921,91 +7173,91 @@
       "indices": {
         "^DJI": {
           "symbol": "^DJI",
-          "marketDate": "2026-12-15",
-          "timestamp": 1797345000,
-          "close": 48115.8984375,
-          "previousClose": 48499.55078125,
-          "change": -383.65234375,
-          "changePercent": -0.791043087141996
+          "marketDate": "2026-12-16",
+          "timestamp": 1797431400,
+          "close": 47916.421875,
+          "previousClose": 47713.51171875,
+          "change": 202.91015625,
+          "changePercent": 0.4252677049764549
         },
         "^GSPC": {
           "symbol": "^GSPC",
-          "marketDate": "2026-12-15",
-          "timestamp": 1797345000,
-          "close": 6959.35009765625,
-          "previousClose": 6984.580078125,
-          "change": -25.22998046875,
-          "changePercent": -0.3612240132770151
+          "marketDate": "2026-12-16",
+          "timestamp": 1797431400,
+          "close": 6974.080078125,
+          "previousClose": 6893.4599609375,
+          "change": 80.6201171875,
+          "changePercent": 1.1695159998657014
         },
         "^IXIC": {
           "symbol": "^IXIC",
-          "marketDate": "2026-12-15",
-          "timestamp": 1797345000,
-          "close": 23329.34765625,
-          "previousClose": 23308.75,
-          "change": 20.59765625,
-          "changePercent": 0.08836877245669544
+          "marketDate": "2026-12-16",
+          "timestamp": 1797431400,
+          "close": 23448.498046875,
+          "previousClose": 23106.4296875,
+          "change": 342.068359375,
+          "changePercent": 1.4804033509341792
         },
         "^SOX": {
           "symbol": "^SOX",
-          "marketDate": "2026-12-15",
-          "timestamp": 1797345000,
-          "close": 8940.1591796875,
-          "previousClose": 8886.080078125,
-          "change": 54.0791015625,
-          "changePercent": 0.6085821992042065
+          "marketDate": "2026-12-16",
+          "timestamp": 1797431400,
+          "close": 9369.9296875,
+          "previousClose": 8840.1904296875,
+          "change": 529.7392578125,
+          "changePercent": 5.992396453740491
         },
         "^RUT": {
           "symbol": "^RUT",
-          "marketDate": "2026-12-15",
-          "timestamp": 1797345000,
-          "close": 2613.791748046875,
-          "previousClose": 2620.580078125,
-          "change": -6.788330078125,
-          "changePercent": -0.2590392155839781
+          "marketDate": "2026-12-16",
+          "timestamp": 1797431400,
+          "close": 2606.77099609375,
+          "previousClose": 2585.550048828125,
+          "change": 21.220947265625,
+          "changePercent": 0.8207517497192981
         },
         "^VIX": {
           "symbol": "^VIX",
-          "marketDate": "2026-12-15",
-          "timestamp": 1797321600,
-          "close": 25.219999313354492,
-          "previousClose": 24.610000610351562,
-          "change": 0.6099987030029297,
-          "changePercent": 2.478661876775206
+          "marketDate": "2026-12-16",
+          "timestamp": 1797408000,
+          "close": 23.770000457763672,
+          "previousClose": 25.399999618530273,
+          "change": -1.6299991607666016,
+          "changePercent": -6.417319626955642
         }
       },
       "exchanges": {
         "NYSE": {
-          "advancers": 747,
-          "decliners": 1280,
-          "unchanged": 51,
+          "advancers": 1065,
+          "decliners": 972,
+          "unchanged": 41,
           "total": 2078,
           "newHigh52Week": 0,
           "newLow52Week": 0,
-          "aboveSMA200": 577,
-          "belowSMA200": 1420,
+          "aboveSMA200": 542,
+          "belowSMA200": 1456,
           "equalSMA200": 0,
-          "sma200Valid": 1997,
+          "sma200Valid": 1998,
           "sma200Column": "SMA200",
-          "advanceDeclineRatio": 0.583594
+          "advanceDeclineRatio": 1.095679
         },
         "NASDAQ": {
-          "advancers": 1312,
-          "decliners": 1884,
-          "unchanged": 134,
-          "total": 3330,
+          "advancers": 1653,
+          "decliners": 1532,
+          "unchanged": 147,
+          "total": 3332,
           "newHigh52Week": 0,
           "newLow52Week": 0,
-          "aboveSMA200": 778,
-          "belowSMA200": 2290,
+          "aboveSMA200": 760,
+          "belowSMA200": 2310,
           "equalSMA200": 0,
-          "sma200Valid": 3068,
+          "sma200Valid": 3070,
           "sma200Column": "SMA200",
-          "advanceDeclineRatio": 0.696391
+          "advanceDeclineRatio": 1.078982
         }
       },
-      "combinedAdvanceRate": 0.394218,
-      "judgement": "下落優勢",
+      "combinedAdvanceRate": 0.52049,
+      "judgement": "上昇優勢",
       "note": "米国主要指数、NYSE/NASDAQ騰落、52週高安、200日線上下を同一取引日で保存。"
     },
     "usPremarket": {
