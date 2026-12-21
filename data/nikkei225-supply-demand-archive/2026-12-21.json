@@ -2,21 +2,21 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-21",
-  "generatedAt": "2026-12-21T09:48:35+09:00",
+  "generatedAt": "2026-12-21T18:47:12+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-21T09:48:35+09:00",
+    "generatedAt": "2026-12-21T18:47:12+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
-      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261218tp.csv",
+      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261221tp.csv",
       "comment": "NK225E理論価格ファイルの原資産終値。先物とは同一取引日でも時刻が異なるため、表示差は理論ベーシスではなく単純な現物終値対比。",
-      "value": 60482.35,
-      "asOfDate": "2026-12-18",
+      "value": 61438.76,
+      "asOfDate": "2026-12-21",
       "status": "verified",
-      "fetchedAt": "2026-12-21T09:48:35+09:00"
+      "fetchedAt": "2026-12-21T18:47:12+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -35,7 +35,7 @@
       "volumeChangePercent": null,
       "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-21T09:47:05+09:00",
+      "fetchedAt": "2026-12-21T18:45:54+09:00",
       "previousOpenInterest": 161976,
       "miniPreviousOpenInterest": 179814,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261218open_interest.xlsx"
@@ -55,24 +55,24 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-21T09:48:28+09:00",
+      "fetchedAt": "2026-12-21T18:47:04+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
       "sourceName": "JPX 裁定取引の状況",
       "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/",
       "comment": "裁定買い・売りポジションはJPXの全取引参加者報告合計。前々営業日データとして鮮度を分離表示。",
-      "asOfDate": "2026-12-16",
-      "sellBalance": 25,
-      "buyBalance": 987888,
-      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/e89ag200000034ca-att/261216.pdf",
-      "sellChange": -84,
-      "buyChange": -48345,
+      "asOfDate": "2026-12-17",
+      "sellBalance": 92,
+      "buyBalance": 980908,
+      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/e89ag200000037o5-att/261217.pdf",
+      "sellChange": 67,
+      "buyChange": -6980,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-21T09:47:01+09:00",
-      "lastSuccessAt": "2026-12-21T09:47:01+09:00",
-      "fetchedAt": "2026-12-21T09:47:01+09:00",
+      "lastAttemptAt": "2026-12-21T18:45:50+09:00",
+      "lastSuccessAt": "2026-12-21T18:45:50+09:00",
+      "fetchedAt": "2026-12-21T18:45:50+09:00",
       "error": null
     },
     "options": {
@@ -82,88 +82,88 @@
       "nextSqDate": "2027-01-08",
       "businessDaysToSq": 13,
       "putCallRatio": null,
-      "iv": 24.26,
+      "iv": 22.7,
       "ivChange": null,
       "asOfDate": "2026-12-21",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-21T09:48:35+09:00",
+      "fetchedAt": "2026-12-21T18:47:12+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
       "putCallReason": "取得不能（ValueError: JPX当日取引総括CSVが見つかりません）",
       "ivStatus": "verified",
       "ivDefinition": "JPX基準ボラティリティ（NK225E・期近限月）",
-      "baseVolatility": 24.26,
-      "referenceStrikePrice": 60500.0,
-      "referencePutSettlementVolatility": 25.0961,
-      "referenceCallSettlementVolatility": 23.4145,
+      "baseVolatility": 22.7,
+      "referenceStrikePrice": 61500.0,
+      "referencePutSettlementVolatility": 22.5229,
+      "referenceCallSettlementVolatility": 22.8671,
       "ivContractMonth": "202701",
-      "ivUnderlyingClose": 60482.35,
-      "ivSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261218tp.csv",
-      "ivAsOfDate": "2026-12-18"
+      "ivUnderlyingClose": 61438.76,
+      "ivSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261221tp.csv",
+      "ivAsOfDate": "2026-12-21"
     },
     "participantFlow": {
       "sourceName": "JPX 取引参加者別取引高（手口上位一覧）",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/participant-volume/",
       "comment": "日次ファイルは売買方向別ではなく取引高上位です。取引高上位を売り・買いと読み替えません。",
-      "asOfDate": "2026-12-18",
+      "asOfDate": "2026-12-21",
       "contract": "NIKKEI 225 FUT 2703",
       "leaders": [
         {
-          "name": "ＡＢＮクリアリン証券",
-          "volume": 12854,
+          "name": "ソシエテＧ証券",
+          "volume": 11904,
           "rank": 1
         },
         {
-          "name": "ソシエテＧ証券",
-          "volume": 11597,
+          "name": "ＡＢＮクリアリン証券",
+          "volume": 11533,
           "rank": 2
         },
         {
           "name": "バークレイズ証券",
-          "volume": 5020,
+          "volume": 6680,
           "rank": 3
         },
         {
-          "name": "サスケハナ・ホンコン",
-          "volume": 2020,
+          "name": "三菱ＵＦＪｅスマート",
+          "volume": 2359,
           "rank": 4
         },
         {
-          "name": "ＪＰモルガン証券",
-          "volume": 1665,
+          "name": "ゴールドマン証券",
+          "volume": 2199,
           "rank": 5
         },
         {
-          "name": "ＳＢＩ証券",
-          "volume": 1469,
+          "name": "サスケハナ・ホンコン",
+          "volume": 2170,
           "rank": 6
         },
         {
-          "name": "ゴールドマン証券",
-          "volume": 1221,
+          "name": "ＳＢＩ証券",
+          "volume": 1725,
           "rank": 7
         },
         {
-          "name": "三菱ＵＦＪ証券",
-          "volume": 1054,
+          "name": "野村証券",
+          "volume": 1448,
           "rank": 8
         },
         {
-          "name": "シティグループ証券",
-          "volume": 930,
+          "name": "ＪＰモルガン証券",
+          "volume": 1285,
           "rank": 9
         },
         {
-          "name": "モルガンＭＵＦＧ証券",
-          "volume": 787,
+          "name": "三菱ＵＦＪ証券",
+          "volume": 1191,
           "rank": 10
         }
       ],
-      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261218_volume_by_participant_whole_day.xlsx",
+      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261221_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-21T09:48:29+09:00"
+      "fetchedAt": "2026-12-21T18:47:06+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,58 +776,58 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-21T09:48:27+09:00"
+      "fetchedAt": "2026-12-21T18:47:04+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/open-interest/",
       "comment": "週次の期近限月について、JPXが明示する売超参加者・買超参加者の上位を表示します。最終投資家を直接示すものではありません。",
-      "asOfDate": "2026-12-11",
+      "asOfDate": "2026-12-18",
       "contract": "2027年03月限月",
       "sellers": [
         {
           "name": "ＨＳＢＣ証券",
-          "openInterest": 26871,
+          "openInterest": 26157,
           "rank": 1
         },
         {
           "name": "ゴールドマン証券",
-          "openInterest": 15607,
+          "openInterest": 13473,
           "rank": 2
         },
         {
-          "name": "みずほ証券",
-          "openInterest": 10696,
+          "name": "モルガンＭＵＦＧ証券",
+          "openInterest": 13071,
           "rank": 3
         },
         {
-          "name": "モルガンＭＵＦＧ証券",
-          "openInterest": 10314,
+          "name": "みずほ証券",
+          "openInterest": 9476,
           "rank": 4
         },
         {
-          "name": "三菱ＵＦＪ証券",
-          "openInterest": 2364,
+          "name": "ソシエテＧ証券",
+          "openInterest": 2537,
           "rank": 5
         },
         {
-          "name": "ソシエテＧ証券",
-          "openInterest": 1773,
+          "name": "ＢＮＰパリバ証券",
+          "openInterest": 2393,
           "rank": 6
         },
         {
-          "name": "ＢＮＰパリバ証券",
-          "openInterest": 1445,
+          "name": "ＳＢＩ証券",
+          "openInterest": 2253,
           "rank": 7
         },
         {
-          "name": "ＳＢＩ証券",
-          "openInterest": 971,
+          "name": "三菱ＵＦＪ証券",
+          "openInterest": 2008,
           "rank": 8
         },
         {
           "name": "フィリップ・キャ証券",
-          "openInterest": 960,
+          "openInterest": 1165,
           "rank": 9
         },
         {
@@ -839,69 +839,69 @@
       "buyers": [
         {
           "name": "野村証券",
-          "openInterest": 35325,
+          "openInterest": 38155,
           "rank": 1
         },
         {
-          "name": "バークレイズ証券",
-          "openInterest": 7805,
+          "name": "ＪＰモルガン証券",
+          "openInterest": 7367,
           "rank": 2
         },
         {
-          "name": "ＪＰモルガン証券",
-          "openInterest": 5804,
+          "name": "バークレイズ証券",
+          "openInterest": 6326,
           "rank": 3
         },
         {
           "name": "ドイツ証券",
-          "openInterest": 5442,
+          "openInterest": 6288,
           "rank": 4
         },
         {
-          "name": "ＡＢＮクリアリン証券",
-          "openInterest": 4323,
+          "name": "シティグループ証券",
+          "openInterest": 3328,
           "rank": 5
         },
         {
           "name": "ＳＭＢＣ日興証券",
-          "openInterest": 3068,
+          "openInterest": 3255,
           "rank": 6
         },
         {
-          "name": "シティグループ証券",
-          "openInterest": 2593,
+          "name": "大和証券",
+          "openInterest": 2872,
           "rank": 7
         },
         {
-          "name": "大和証券",
-          "openInterest": 2547,
+          "name": "ビーオブエー証券",
+          "openInterest": 1975,
           "rank": 8
         },
         {
-          "name": "ビーオブエー証券",
-          "openInterest": 1663,
+          "name": "ＵＢＳ証券",
+          "openInterest": 968,
           "rank": 9
         },
         {
-          "name": "日産証券",
-          "openInterest": 1028,
+          "name": "ＡＢＮクリアリン証券",
+          "openInterest": 815,
           "rank": 10
         }
       ],
-      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261211_indexfut_oi_by_tp.xlsx",
+      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261218_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-21T09:48:30+09:00"
+      "fetchedAt": "2026-12-21T18:47:07+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
       "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/",
       "comment": "空売り比率は価格規制あり・なしの合計。5日・20日平均と比較し、単独で弱気判定しません。",
-      "asOfDate": "2026-12-18",
-      "ratio": 40.5,
-      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag200000035pp-att/261218-m.pdf",
-      "avg5": 43.019999999999996,
+      "asOfDate": "2026-12-21",
+      "ratio": 42.300000000000004,
+      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag200000038l4-att/261221-m.pdf",
+      "avg5": 42.6,
       "avg20": null,
-      "sampleCount": 14,
+      "sampleCount": 15,
       "series": [
         {
           "asOfDate": "2026-12-01",
@@ -972,10 +972,15 @@
           "asOfDate": "2026-12-18",
           "ratio": 40.5,
           "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag200000035pp-att/261218-m.pdf"
+        },
+        {
+          "asOfDate": "2026-12-21",
+          "ratio": 42.300000000000004,
+          "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag200000038l4-att/261221-m.pdf"
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-21T09:47:04+09:00"
+      "fetchedAt": "2026-12-21T18:45:53+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -1036,7 +1041,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-21T09:47:05+09:00",
+      "fetchedAt": "2026-12-21T18:45:54+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1097,242 +1102,242 @@
     "sameDateParticipantAnalysis": {
       "sourceName": "JPX 同一基準日 取引参加者需給比較",
       "comment": "週次の取引参加者別建玉残高の基準日に、日次取引高・日経225先物価格・市場全体建玉を合わせて比較します。異なる基準日のデータは分析判定に混在させません。",
-      "asOfDate": "2026-12-11",
-      "previousAsOfDate": "2026-12-04",
+      "asOfDate": "2026-12-18",
+      "previousAsOfDate": "2026-12-11",
       "contract": "2027年03月限月",
-      "previousContract": "2026年12月限月",
-      "contractsMatch": false,
+      "previousContract": "2027年03月限月",
+      "contractsMatch": true,
       "turnover": {
-        "asOfDate": "2026-12-11",
+        "asOfDate": "2026-12-18",
         "contract": "NIKKEI 225 FUT 2703",
         "leaders": [
           {
             "name": "ＡＢＮクリアリン証券",
-            "volume": 15742,
+            "volume": 12854,
             "rank": 1
           },
           {
             "name": "ソシエテＧ証券",
-            "volume": 13921,
+            "volume": 11597,
             "rank": 2
           },
           {
             "name": "バークレイズ証券",
-            "volume": 6000,
+            "volume": 5020,
             "rank": 3
           },
           {
-            "name": "野村証券",
-            "volume": 3078,
+            "name": "サスケハナ・ホンコン",
+            "volume": 2020,
             "rank": 4
           },
           {
-            "name": "モルガンＭＵＦＧ証券",
-            "volume": 2918,
+            "name": "ＪＰモルガン証券",
+            "volume": 1665,
             "rank": 5
           },
           {
-            "name": "サスケハナ・ホンコン",
-            "volume": 2570,
+            "name": "ＳＢＩ証券",
+            "volume": 1469,
             "rank": 6
           },
           {
             "name": "ゴールドマン証券",
-            "volume": 2342,
+            "volume": 1221,
             "rank": 7
           },
           {
-            "name": "ＪＰモルガン証券",
-            "volume": 2287,
+            "name": "三菱ＵＦＪ証券",
+            "volume": 1054,
             "rank": 8
           },
           {
-            "name": "ビーオブエー証券",
-            "volume": 1351,
+            "name": "シティグループ証券",
+            "volume": 930,
             "rank": 9
           },
           {
-            "name": "ＳＢＩ証券",
-            "volume": 1062,
+            "name": "モルガンＭＵＦＧ証券",
+            "volume": 787,
             "rank": 10
           }
         ],
-        "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261211_volume_by_participant_whole_day.xlsx",
+        "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261218_volume_by_participant_whole_day.xlsx",
         "status": "verified"
       },
       "openInterest": {
         "buyers": [
           {
             "name": "野村証券",
-            "openInterest": 35325,
+            "openInterest": 38155,
             "rank": 1,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
-          },
-          {
-            "name": "バークレイズ証券",
-            "openInterest": 7805,
-            "rank": 2,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 35325,
+            "weekChange": 2830,
+            "previousRank": 1
           },
           {
             "name": "ＪＰモルガン証券",
-            "openInterest": 5804,
+            "openInterest": 7367,
+            "rank": 2,
+            "previousOpenInterest": 5804,
+            "weekChange": 1563,
+            "previousRank": 3
+          },
+          {
+            "name": "バークレイズ証券",
+            "openInterest": 6326,
             "rank": 3,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 7805,
+            "weekChange": -1479,
+            "previousRank": 2
           },
           {
             "name": "ドイツ証券",
-            "openInterest": 5442,
+            "openInterest": 6288,
             "rank": 4,
+            "previousOpenInterest": 5442,
+            "weekChange": 846,
+            "previousRank": 4
+          },
+          {
+            "name": "シティグループ証券",
+            "openInterest": 3328,
+            "rank": 5,
+            "previousOpenInterest": 2593,
+            "weekChange": 735,
+            "previousRank": 7
+          },
+          {
+            "name": "ＳＭＢＣ日興証券",
+            "openInterest": 3255,
+            "rank": 6,
+            "previousOpenInterest": 3068,
+            "weekChange": 187,
+            "previousRank": 6
+          },
+          {
+            "name": "大和証券",
+            "openInterest": 2872,
+            "rank": 7,
+            "previousOpenInterest": 2547,
+            "weekChange": 325,
+            "previousRank": 8
+          },
+          {
+            "name": "ビーオブエー証券",
+            "openInterest": 1975,
+            "rank": 8,
+            "previousOpenInterest": 1663,
+            "weekChange": 312,
+            "previousRank": 9
+          },
+          {
+            "name": "ＵＢＳ証券",
+            "openInterest": 968,
+            "rank": 9,
             "previousOpenInterest": null,
             "weekChange": null,
             "previousRank": null
           },
           {
             "name": "ＡＢＮクリアリン証券",
-            "openInterest": 4323,
-            "rank": 5,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
-          },
-          {
-            "name": "ＳＭＢＣ日興証券",
-            "openInterest": 3068,
-            "rank": 6,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
-          },
-          {
-            "name": "シティグループ証券",
-            "openInterest": 2593,
-            "rank": 7,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
-          },
-          {
-            "name": "大和証券",
-            "openInterest": 2547,
-            "rank": 8,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
-          },
-          {
-            "name": "ビーオブエー証券",
-            "openInterest": 1663,
-            "rank": 9,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
-          },
-          {
-            "name": "日産証券",
-            "openInterest": 1028,
+            "openInterest": 815,
             "rank": 10,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 4323,
+            "weekChange": -3508,
+            "previousRank": 5
           }
         ],
         "sellers": [
           {
             "name": "ＨＳＢＣ証券",
-            "openInterest": 26871,
+            "openInterest": 26157,
             "rank": 1,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 26871,
+            "weekChange": -714,
+            "previousRank": 1
           },
           {
             "name": "ゴールドマン証券",
-            "openInterest": 15607,
+            "openInterest": 13473,
             "rank": 2,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
-          },
-          {
-            "name": "みずほ証券",
-            "openInterest": 10696,
-            "rank": 3,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 15607,
+            "weekChange": -2134,
+            "previousRank": 2
           },
           {
             "name": "モルガンＭＵＦＧ証券",
-            "openInterest": 10314,
-            "rank": 4,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "openInterest": 13071,
+            "rank": 3,
+            "previousOpenInterest": 10314,
+            "weekChange": 2757,
+            "previousRank": 4
           },
           {
-            "name": "三菱ＵＦＪ証券",
-            "openInterest": 2364,
-            "rank": 5,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "name": "みずほ証券",
+            "openInterest": 9476,
+            "rank": 4,
+            "previousOpenInterest": 10696,
+            "weekChange": -1220,
+            "previousRank": 3
           },
           {
             "name": "ソシエテＧ証券",
-            "openInterest": 1773,
-            "rank": 6,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "openInterest": 2537,
+            "rank": 5,
+            "previousOpenInterest": 1773,
+            "weekChange": 764,
+            "previousRank": 6
           },
           {
             "name": "ＢＮＰパリバ証券",
-            "openInterest": 1445,
-            "rank": 7,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "openInterest": 2393,
+            "rank": 6,
+            "previousOpenInterest": 1445,
+            "weekChange": 948,
+            "previousRank": 7
           },
           {
             "name": "ＳＢＩ証券",
-            "openInterest": 971,
+            "openInterest": 2253,
+            "rank": 7,
+            "previousOpenInterest": 971,
+            "weekChange": 1282,
+            "previousRank": 8
+          },
+          {
+            "name": "三菱ＵＦＪ証券",
+            "openInterest": 2008,
             "rank": 8,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 2364,
+            "weekChange": -356,
+            "previousRank": 5
           },
           {
             "name": "フィリップ・キャ証券",
-            "openInterest": 960,
+            "openInterest": 1165,
             "rank": 9,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 960,
+            "weekChange": 205,
+            "previousRank": 9
           },
           {
             "name": "ナティクシス証券",
             "openInterest": 220,
             "rank": 10,
-            "previousOpenInterest": null,
-            "weekChange": null,
-            "previousRank": null
+            "previousOpenInterest": 220,
+            "weekChange": 0,
+            "previousRank": 10
           }
         ],
-        "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261211_indexfut_oi_by_tp.xlsx",
-        "previousSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261204_indexfut_oi_by_tp.xlsx",
+        "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261218_indexfut_oi_by_tp.xlsx",
+        "previousSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261211_indexfut_oi_by_tp.xlsx",
         "status": "verified"
       },
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202612.xlsx",
-      "fetchedAt": "2026-12-21T09:48:33+09:00",
+      "fetchedAt": "2026-12-21T18:47:09+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1344,7 +1349,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261218open_interest.xlsx",
-        "capturedAt": "2026-12-21T09:48:33+09:00",
+        "capturedAt": "2026-12-21T18:47:09+09:00",
         "status": "verified"
       }
     ],
@@ -1361,7 +1366,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-21T09:48:35+09:00",
+      "fetchedAt": "2026-12-21T18:47:13+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -7969,7 +7974,7 @@
       "freshness": "unavailable",
       "dataDate": null,
       "asOf": null,
-      "updatedAt": "2026-12-18T13:17:08+09:00",
+      "updatedAt": "2026-12-21T13:22:58+09:00",
       "source": {
         "tradersWeb": {
           "name": "トレーダーズ・ウェブ Market Flash",
@@ -7980,7 +7985,7 @@
           "url": "https://s.kabutan.jp/news/"
         }
       },
-      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-18",
+      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-21",
       "summary": {},
       "tradersWebHighlights": [],
       "gainers": [],
@@ -8069,36 +8074,36 @@
         "title": "東京市場 朝の寄り付き分析",
         "flag": "JP",
         "status": "東京寄り付きデータ取得済み",
-        "dataDate": "2026-12-18",
-        "updatedAt": "2026-12-18T14:06:18+09:00",
+        "dataDate": "2026-12-21",
+        "updatedAt": "2026-12-21T14:20:43+09:00",
         "source": "Yahoo Finance chart API（日経225・FX・CME参考先物） / Google Finance（TOPIX）",
         "metrics": [
           {
             "label": "日経225",
-            "value": "60,409.29",
-            "change": "+1.08%",
-            "note": "寄り値 60,168.13 / ギャップ +0.67% / 寄り後 +0.40%"
+            "value": "61,568.43",
+            "change": "+1.80%",
+            "note": "寄り値 61,055.46 / ギャップ +0.95% / 寄り後 +0.84%"
           },
           {
             "label": "USD/JPY",
-            "value": "160.993",
-            "change": "-0.31%",
-            "note": "08:55以降の変化 / 08:55近辺 161.491"
+            "value": "161.807",
+            "change": "+0.06%",
+            "note": "08:55以降の変化 / 08:55近辺 161.713"
           },
           {
             "label": "日経225先物（CME参考）",
-            "value": "60,575.00",
-            "change": "-0.88%",
+            "value": "61,670.00",
+            "change": "+0.33%",
             "note": "CME参考値。大阪取引所先物とは別銘柄として表示"
           }
         ],
         "insights": [
           "日経225はギャップアップ後も買いが継続。寄り付きの強さが維持されています。",
-          "USD/JPYは08:55以降 -0.31%。日本株の外需・先物方向との整合性を確認します。"
+          "USD/JPYは08:55以降 +0.06%。日本株の外需・先物方向との整合性を確認します。"
         ],
         "judgement": "寄り後も買い優勢。先物・USD/JPY・TOPIXが追随する限り、東京時間は上方向を優先します。",
         "errors": [
-          "Google Finance TOPIX source failed: Google Finance TOPIX parse failed current=None previous=None open=None absoluteChange=None percentChange=None; sample=Verifying... | .vVcr7c{animation-name:sgsync-verification-message-fade-in;animation-duration:200ms;animation-delay:2s;animation-fill-mode:both}@keyframes sgsync-verification-message-fade-in {from{opacity:0}to{opacity:1}} | //# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ== (function(){var S=function(R,K,Z,r,q,e,O,m,Q,D){for(Q=73;Q!=69;)if(Q==18)D=r,Q=3;else{if(Q==44)return D;if(Q==73)Q=38;else if(Q==K){a:{if(O=(m=F.trustedTypes,r),!m||!m.createPolicy){D=O;break a}try{O=m.createPolicy(e,{createHTML:k,createScript:k,createScriptURL:k})}catch(P){if(F.console)F.console[q](P.message)}D=O}Q=44}else Q==38?Q=(Z>>R&7)==R?18:3:Q==3&&(Q=(Z+6&31)<Z&&(Z-K^11)>=Z?K:44)}},F=this||self,k=function(R){return S.call(this,1,5,3,R)};(0,eval)(function(R,K){return(K=S(1,5,26,null,\"error\",\"ks\"))&&R.eval(K.createScript(\"1\"))===1?function(Z){return K.createScript(Z)}:function(Z){return\"\"+Z}}(F)(Array(Math.random()*7824|0).join(\"\\n\")+['//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ==', '(function(){/*', '', ' Copyright Google LLC', ' SPDX-License-Identifier: Apache-2.0', '*/', 'var c7=function(Z,K,Q,R,O,m,D,k,S){for(k=31;k!=84;)if(k==54)S=Math.floor(this.v()),k=10;else if(k==94)this.listener=R,this.proxy=null,this.src; ^TOPX fallback: ^TOPX: HTTP Error 404: Not Found"
+          "Google Finance TOPIX source failed: Google Finance TOPIX parse failed current=None previous=None open=None absoluteChange=None percentChange=None; sample=Verifying... | .vVcr7c{animation-name:sgsync-verification-message-fade-in;animation-duration:200ms;animation-delay:2s;animation-fill-mode:both}@keyframes sgsync-verification-message-fade-in {from{opacity:0}to{opacity:1}} | //# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ== (function(){var t=function(Z,R,S,C,T,D,K,r,c,L){{c=39;while(c!=49)if(c==64){a:{if(!(r=(K=T,H.trustedTypes),r)||!r.createPolicy){L=K;break a}try{K=r.createPolicy(D,{createHTML:y,createScript:y,createScriptURL:y})}catch(O){if(H.console)H.console[C](O.message)}L=K}c=94}else if(c==83)L=C,c=R;else if(c==48)c=S>>2<6&&((S^39)&7)>=4?83:R;else if(c==39)c=48;else if(c==R)c=(S-3^Z)>=S&&(S-7^12)<S?64:94;else if(c==94)return L}},y=function(Z){return t.call(this,9,95,8,Z)},H=this||self;(0,eval)(function(Z,R){return(R=t(9,95,5,\"error\",null,\"ks\"))&&Z.eval(R.createScript(\"1\"))===1?function(S){return R.createScript(S)}:function(S){return\"\"+S}}(H)(Array(Math.random()*7824|0).join(\"\\n\")+['//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ==', '(function(){/*', '', ' Copyright Google LLC', ' SPDX-License-Identifier: Apache-2.0', '*/', 'var Fr=function(c,S,R,Z,K,L,C,r,t,H,O,D,y,N){y=16;{N=38;while(!null)try{if(y==65)break;else if(y==45)r=L.v,r(func; ^TOPX fallback: ^TOPX: HTTP Error 404: Not Found"
         ]
       },
       "usPremarket": {
@@ -8221,7 +8226,7 @@
         "steps": [
           {
             "label": "東京市場",
-            "text": "2026-12-18 / 日経225 60,409.29 +1.08% / 取得不能"
+            "text": "2026-12-21 / 日経225 61,568.43 +1.80% / 取得不能"
           },
           {
             "label": "米国プレマーケット",
@@ -8229,13 +8234,13 @@
           },
           {
             "label": "米国通常市場（直近終値）",
-            "text": "S&P500 +222.52（+3.19%） / Nasdaq +971.68（+4.14%）"
+            "text": "S&P500 +104.73（+1.46%） / Nasdaq +468.00（+1.92%）"
           }
         ],
         "conclusion": "東京市場と米国株先物の方向が一致。日米で同じリスク選好が引き継がれている可能性が高まっています。"
       }
     },
-    "sessionDataUpdatedAt": "2026-12-19T01:52:44+09:00",
+    "sessionDataUpdatedAt": "2026-12-21T14:20:48+09:00",
     "sourceStatus": "Google Sheetsから更新＋日経VI・日経バリュエーション自動連携",
     "sources": [
       {
