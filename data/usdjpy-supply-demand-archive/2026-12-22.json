@@ -2,7 +2,7 @@
   "schemaVersion": "1.0.0",
   "pageId": "usdjpy-supply-demand-archive",
   "reportDate": "2026-12-22",
-  "generatedAt": "2026-12-22T11:50:58+09:00",
+  "generatedAt": "2026-12-22T23:08:47+09:00",
   "market": {
     "schemaVersion": "1.1.0",
     "generatedAt": "2026-12-22T11:40:26+09:00",
@@ -75,12 +75,12 @@
   "rates": {
     "schemaVersion": "2.0.0",
     "pageId": "rates-bonds",
-    "generatedAt": "2026-12-22T05:28:55+09:00",
+    "generatedAt": "2026-12-22T18:37:12+09:00",
     "meta": {
       "page": "rates-bonds",
-      "asOfDate": "2026-12-21",
+      "asOfDate": "2026-12-22",
       "asOfTime": "各市場の公表時点",
-      "updatedAt": "2026-12-22T05:28:55+09:00",
+      "updatedAt": "2026-12-22T18:37:12+09:00",
       "status": "confirmed",
       "sourceStatus": "自動取得",
       "isStale": false,
@@ -92,49 +92,49 @@
         "name": "米2年債利回り",
         "value": 4.81,
         "unit": "%",
-        "changeBp": 10.0,
-        "weekChangeBp": 3.0,
-        "direction": "上昇",
-        "asOf": "2026-12-17",
+        "changeBp": 0.0,
+        "weekChangeBp": 7.0,
+        "direction": "横ばい",
+        "asOf": "2026-12-18",
         "status": "confirmed",
         "source": "FRED DGS2",
         "missingReason": null,
         "staticMeaning": "金融政策・FF金利見通しを最も反映しやすい年限",
-        "currentInterpretation": "金融引締め期待が強まる。米2年は前日 +10.0bp、1週間 +3.0bp。 2年債には政策経路やリスクプレミアムも含まれるため、確率とは解釈しない。"
+        "currentInterpretation": "大きな変化なし。米2年は前日 +0.0bp、1週間 +7.0bp。 2年債には政策経路やリスクプレミアムも含まれるため、確率とは解釈しない。"
       },
       {
         "name": "米10年債利回り",
-        "value": 4.99,
+        "value": 4.98,
         "unit": "%",
-        "changeBp": 9.0,
-        "weekChangeBp": 6.0,
-        "direction": "上昇",
-        "asOf": "2026-12-17",
+        "changeBp": -1.0,
+        "weekChangeBp": 10.0,
+        "direction": "低下",
+        "asOf": "2026-12-18",
         "status": "confirmed",
         "source": "FRED DGS10",
         "missingReason": null,
         "staticMeaning": "株式・為替・金の基準となる長期金利",
-        "currentInterpretation": "ほぼフラット。週間では長期・超長期側の上昇が大きく、供給・財政・インフレプレミアムを確認。"
+        "currentInterpretation": "ほぼフラット。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
       },
       {
         "name": "日本10年国債利回り",
-        "value": 2.708,
+        "value": 2.722,
         "unit": "%",
-        "changeBp": -2.5,
-        "weekChangeBp": 11.7,
+        "changeBp": -2.2,
+        "weekChangeBp": 10.1,
         "direction": "低下",
-        "asOf": "2026-12-21",
+        "asOf": "2026-12-22",
         "status": "confirmed",
         "source": "TradingView JGB market snapshot (LSEG)",
         "missingReason": null,
         "staticMeaning": "円・銀行株・日経225・円キャリーへの影響を確認",
-        "currentInterpretation": "順イールド。週間では長期側主導の金利低下。景気・インフレ期待や安全資産需要を確認。"
+        "currentInterpretation": "順イールド。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
       }
     ]
   },
   "volume": {
     "schemaVersion": "1.0.0",
-    "generatedAt": "2026-12-22T07:28:42+09:00",
+    "generatedAt": "2026-12-22T21:35:00+09:00",
     "status": "ok",
     "data": {
       "sourceName": "日本銀行 外国為替市況（日次）",
@@ -143,12 +143,29 @@
       "priceSourceName": "Investing.com（既存分）／Yahoo!ファイナンス日本版 USDJPY=X 日足OHLC（欠損補完）／Yahoo Finance JPY=X daily OHLC（欠損補完）",
       "unit": "百万ドル",
       "latestJudgement": {
-        "targetDate": "2026-12-18",
-        "publicationDate": "2026-12-21",
-        "spotVolumeLevel": "多い",
-        "summary": "直近のUSD/JPYスポット出来高は20営業日平均を上回っています。同日のUSD/JPY価格は未入力です。"
+        "targetDate": "2026-12-21",
+        "publicationDate": "2026-12-22",
+        "spotVolumeLevel": "少ない",
+        "summary": "直近のUSD/JPYスポット出来高は20営業日平均を下回っています。同日のUSD/JPY価格は未入力です。"
       },
       "records": [
+        {
+          "targetDate": "2026-12-21",
+          "publicationDate": "2026-12-22",
+          "sourcePdfName": "fx261222.pdf",
+          "sourcePdfUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261222.pdf",
+          "spotVolume": 2324,
+          "volumeChange": -1760,
+          "volumeChangePct": -43.1,
+          "avg20": 3334,
+          "vs20": -1010,
+          "vs20Pct": -30.29,
+          "close": null,
+          "open": null,
+          "high": null,
+          "low": null,
+          "priceChangePct": null
+        },
         {
           "targetDate": "2026-12-18",
           "publicationDate": "2026-12-21",
@@ -849,24 +866,6 @@
           "high": 157.15,
           "low": 156.06,
           "priceChangePct": 0.06,
-          "priceSourceId": "YAHOO_JP_USDJPY"
-        },
-        {
-          "targetDate": "2026-10-22",
-          "publicationDate": "2026-10-23",
-          "sourcePdfName": "fx261023.pdf",
-          "sourcePdfUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/fx261023.pdf",
-          "spotVolume": 4078,
-          "volumeChange": 1077,
-          "volumeChangePct": 35.89,
-          "avg20": 3837,
-          "vs20": 241,
-          "vs20Pct": 6.28,
-          "close": 156.76,
-          "open": 158.13,
-          "high": 158.25,
-          "low": 156.67,
-          "priceChangePct": -0.87,
           "priceSourceId": "YAHOO_JP_USDJPY"
         }
       ],
@@ -2285,27 +2284,32 @@
         }
       ],
       "priceAcquisition": {
-        "checkedAt": "2026-12-22T07:00:29+09:00",
-        "latestTargetDate": "2026-12-18",
+        "checkedAt": "2026-12-22T21:35:27+09:00",
+        "latestTargetDate": "2026-12-21",
         "filledMissingDates": 0,
         "filledByProvider": {},
-        "missingAllDates": [],
-        "missingPriceChangePctDates": [],
-        "missingLast20Dates": [],
+        "missingAllDates": [
+          "2026-12-21"
+        ],
+        "missingPriceChangePctDates": [
+          "2026-12-21"
+        ],
+        "missingLast20Dates": [
+          "2026-12-21"
+        ],
         "attemptedProviders": [
-          "YAHOO_JP_USDJPY: no matching missing dates",
+          "YAHOO_JP_USDJPY: HTTPError: HTTP Error 500: Internal Server Error",
           "YAHOO_GLOBAL_USDJPY: RuntimeError: query1.finance.yahoo.com attempt 1: HTTPError: HTTP Error 429: Too Many Requests / query1.finance.yahoo.com attempt 2: HTTPError: HTTP Error 429: Too Many Requests / query2.finance.yahoo.com attempt 1: HTTPError: HTTP Er",
           "STOOQ_USDJPY: RuntimeError: Stooq returned no valid USDJPY daily OHLC records"
         ],
-        "note": "取引時間帯の異なる複数の検証済み日足データを日付ごとに識別。補間値は不使用。",
-        "preservedFromPublishedGitHub": 55
+        "note": "取引時間帯の異なる複数の検証済み日足データを日付ごとに識別。補間値は不使用。"
       }
     }
   },
   "events": {
     "schemaVersion": "2.0.0",
-    "generatedAt": "2026-12-22T08:30:24+09:00",
-    "dataAsOf": "2026-12-22T08:30:24+09:00",
+    "generatedAt": "2026-12-22T20:29:42+09:00",
+    "dataAsOf": "2026-12-22T20:29:42+09:00",
     "status": "ok",
     "events": [
       {
@@ -2330,8 +2334,8 @@
         "actual": "",
         "revised": "",
         "resultComparison": "",
-        "resultExplanation": "発表後に実績値と市場反応を更新します。",
-        "status": "scheduled",
+        "resultExplanation": "実績値の更新を確認中。公式発表元と取得元の更新後に自動反映します。",
+        "status": "result_pending",
         "isTimed": true,
         "isImportantEvent": true,
         "affectedMarkets": [
@@ -2534,7 +2538,7 @@
           ]
         ],
         "conclusion": {
-          "narrative": "発表前",
+          "narrative": "結果確認中",
           "reaction": "結果待ち",
           "watch": [
             "米2年債の初動",
@@ -2553,14 +2557,14 @@
         "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
         "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
         "createdAt": "2026-12-20T17:16:44+09:00",
-        "updatedAt": "2026-12-22T08:30:24+09:00"
+        "updatedAt": "2026-12-22T20:29:42+09:00"
       }
     ]
   },
   "config": {
     "schemaVersion": "3.2.0",
     "pageId": "usdjpy-supply-demand",
-    "generatedAt": "2026-12-22T11:50:58+09:00",
+    "generatedAt": "2026-12-22T23:08:47+09:00",
     "mode": "integrated-realistic",
     "sourceStatus": {
       "tradersWebFx": "confirmed",
@@ -2571,7 +2575,7 @@
       "name": "トレーダーズ・ウェブFX 無料ページ",
       "url": "https://www.traderswebfx.jp/order/currency/USDJPY",
       "sourceUpdatedAt": "2026-12-22T06:25:00+09:00",
-      "checkedAt": "2026-12-22T11:50:59+09:00",
+      "checkedAt": "2026-12-22T23:08:48+09:00",
       "status": "confirmed",
       "pageConfirmed": true,
       "publicScope": "一般公開はUSD/JPYの直近情報",
@@ -2580,7 +2584,7 @@
       "sourceDate": "2026-12-22",
       "sourceTime": "06:25",
       "freshness": "today",
-      "ageHours": 5.4,
+      "ageHours": 16.7,
       "keyLevels": {
         "referenceSpot": "161.71",
         "referenceSpotDescription": "12/22 6:23現在（高値161.93円 - 安値161.42円）",
@@ -3083,7 +3087,7 @@
       "judgement": "円買い越し縮小",
       "judgementSub": "円買い圧力が弱まる方向",
       "priceStatus": "available",
-      "checkedAt": "2026-12-22T11:50:58+09:00",
+      "checkedAt": "2026-12-22T23:08:47+09:00",
       "comment": "円買い越し縮小。円先物のNetは+4,824枚、前週比-9,954枚。USD/JPY価格線と合わせ、ポジション変化が価格に追随しているか、先行しているかを確認する。",
       "verifiedPoints": 52,
       "priceVerifiedPoints": 52,
@@ -3096,14 +3100,14 @@
         "verificationStatus": "verified"
       },
       "ratesBonds": {
-        "generatedAt": "2026-12-22T05:28:55+09:00",
-        "asOfDate": "2026-12-21",
+        "generatedAt": "2026-12-22T18:37:12+09:00",
+        "asOfDate": "2026-12-22",
         "status": "confirmed"
       },
       "usdJpyVolume": {
-        "generatedAt": "2026-12-22T07:28:42+09:00",
-        "targetDate": "2026-12-18",
-        "publicationDate": "2026-12-21",
+        "generatedAt": "2026-12-22T21:35:00+09:00",
+        "targetDate": "2026-12-21",
+        "publicationDate": "2026-12-22",
         "status": "ok"
       }
     },
@@ -3123,27 +3127,27 @@
   "flow": {
     "schemaVersion": "1.0.0",
     "pageId": "usdjpy-flow-summary",
-    "generatedAt": "2026-12-22T11:50:59+09:00",
+    "generatedAt": "2026-12-22T23:08:48+09:00",
     "status": "ok",
     "realDemand": {
       "score": null,
       "judgement": "判定保留",
-      "shortTermScore": 2.0,
+      "shortTermScore": 0.0,
       "structuralScore": 0.0,
-      "verifiedCount": 2,
-      "confirmedCount": 4,
+      "verifiedCount": 0,
+      "confirmedCount": 2,
       "minimumRequired": 3,
       "drivers": [
         {
           "id": "tokyo_fix",
           "name": "仲値フロー（東京価格代理）",
           "category": "short_term_real_demand",
-          "direction": "usd_buy",
-          "score": 0.5,
-          "status": "calculated",
-          "asOf": "2026-12-18",
-          "updatedAt": "2026-12-22T07:28:42+09:00",
-          "valueText": "東京市場の始値→終値 161.56→161.78（+0.14%）。仲値実額ではなく価格代理",
+          "direction": "unknown",
+          "score": null,
+          "status": "unavailable",
+          "asOf": "2026-12-21",
+          "updatedAt": "2026-12-22T21:35:00+09:00",
+          "valueText": "東京市場価格を取得できません",
           "sourceName": "日本銀行 外国為替市況（日次）",
           "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/index.htm",
           "frequency": "daily proxy"
@@ -3152,12 +3156,12 @@
           "id": "tokyo_volume",
           "name": "東京市場出来高",
           "category": "short_term_real_demand",
-          "direction": "usd_buy",
-          "score": 1.0,
-          "status": "verified",
-          "asOf": "2026-12-18",
-          "updatedAt": "2026-12-22T07:28:42+09:00",
-          "valueText": "価格 +1.75%／20日平均比 +20.40%（方向は価格と併用）",
+          "direction": "unknown",
+          "score": null,
+          "status": "unavailable",
+          "asOf": "2026-12-21",
+          "updatedAt": "2026-12-22T21:35:00+09:00",
+          "valueText": "価格方向と出来高の組み合わせを取得不能",
           "sourceName": "日本銀行 外国為替市況（日次）",
           "sourceUrl": "https://www.boj.or.jp/statistics/market/forex/fxdaily/fxlist/index.htm",
           "frequency": "daily"
@@ -3170,7 +3174,7 @@
           "score": 0.0,
           "status": "verified",
           "asOf": "2026-12-22",
-          "updatedAt": "2026-12-22T11:50:59+09:00",
+          "updatedAt": "2026-12-22T23:08:48+09:00",
           "valueText": "非該当",
           "sourceName": "",
           "sourceUrl": "",
@@ -3184,7 +3188,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-22T11:50:59+09:00",
+          "updatedAt": "2026-12-22T23:08:48+09:00",
           "valueText": "対外－対内ネット +7,528億円。企業の当日実額ではなく週次資本フロー代理（為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -3198,7 +3202,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-06",
-          "updatedAt": "2026-12-22T11:50:59+09:00",
+          "updatedAt": "2026-12-22T23:08:48+09:00",
           "valueText": "輸出 10.93兆円／輸入 11.34兆円／収支 -4099億円（構造要因）",
           "sourceName": "財務省 貿易統計",
           "sourceUrl": "https://www.customs.go.jp/toukei/shinbun/trade-st/2026/2026065.pdf",
@@ -3212,7 +3216,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-22T11:50:59+09:00",
+          "updatedAt": "2026-12-22T23:08:48+09:00",
           "valueText": "合計 +6,262億円（取得超は外貨需要候補、為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -3226,7 +3230,7 @@
           "score": null,
           "status": "stale",
           "asOf": "2026-08-01",
-          "updatedAt": "2026-12-22T11:50:59+09:00",
+          "updatedAt": "2026-12-22T23:08:48+09:00",
           "valueText": "合計 -1,266億円（取得超は円需要候補、為替ヘッジ不明）",
           "sourceName": "財務省 対外及び対内証券投資",
           "sourceUrl": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
@@ -3240,7 +3244,7 @@
           "score": 0.0,
           "status": "verified",
           "asOf": "2026-12-22",
-          "updatedAt": "2026-12-22T11:50:59+09:00",
+          "updatedAt": "2026-12-22T23:08:48+09:00",
           "valueText": "月末非該当",
           "sourceName": "",
           "sourceUrl": "",
@@ -3249,8 +3253,8 @@
       ]
     },
     "speculative": {
-      "score": 2.0,
-      "judgement": "ややドル買い",
+      "score": 0.0,
+      "judgement": "中立",
       "verifiedCount": 5,
       "confirmedCount": 5,
       "minimumRequired": 2,
@@ -3263,7 +3267,7 @@
           "score": 0.5,
           "status": "verified",
           "asOf": "2026-12-16",
-          "updatedAt": "2026-12-22T11:50:58+09:00",
+          "updatedAt": "2026-12-22T23:08:47+09:00",
           "valueText": "円Net前週比 -9,954枚（USD/JPY方向へ符号反転）／基準日から6日",
           "sourceName": "CFTC Commitments of Traders - Japanese Yen",
           "sourceUrl": "https://www.cftc.gov/dea/newcot/deafut.txt",
@@ -3315,12 +3319,12 @@
           "id": "short_reaction",
           "name": "金利差と短期価格反応",
           "category": "speculative",
-          "direction": "usd_buy",
-          "score": 1.0,
+          "direction": "neutral",
+          "score": 0.0,
           "status": "calculated",
           "asOf": "2026-12-22T11:40:31+09:00",
           "updatedAt": "2026-12-22T11:40:33+09:00",
-          "valueText": "USD/JPY +0.03%／米日2年金利変化差 +10.2bp（同時反応の代理、因果断定なし）",
+          "valueText": "USD/JPY +0.03%／米日2年金利変化差 -1.1bp（同時反応の代理、因果断定なし）",
           "sourceName": "市場価格・金利データ統合",
           "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
           "frequency": "daily proxy"
@@ -3332,14 +3336,14 @@
       "judgement": "判定保留",
       "leadingFlow": "保留",
       "relationship": "判定保留",
-      "sessionComment": "東京時間は実需フローを優先監視。",
+      "sessionComment": "NY時間は米金利・米指標・オプション・NYカット・ストップを優先監視。",
       "comment": "実需または投機の確認済みカテゴリーが不足しているため、総合判定を保留します。"
     },
     "previous": {
       "realDemand": null,
-      "speculative": 0.0,
+      "speculative": 2.0,
       "combined": null,
-      "generatedAt": "2026-12-22T05:40:45+09:00"
+      "generatedAt": "2026-12-22T11:50:59+09:00"
     },
     "officialFlows": {
       "trade": {
@@ -3362,9 +3366,9 @@
   },
   "meta": {
     "priceDataDate": "2026-12-22",
-    "usDataDate": "2026-12-17",
-    "japanDataDate": "2026-12-21",
-    "tokyoDataDate": "2026-12-18",
+    "usDataDate": "2026-12-18",
+    "japanDataDate": "2026-12-22",
+    "tokyoDataDate": "2026-12-21",
     "cftcDate": "2026-12-16"
   }
 }
