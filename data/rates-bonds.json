@@ -3,12 +3,12 @@
   "pageId": "rates-bonds",
   "pageTitle": "金利・債券市場分析",
   "subtitle": "米・日・欧の金利、イールドカーブ、実質金利、入札需給、他市場への波及を一画面で確認",
-  "generatedAt": "2026-12-22T23:40:15+09:00",
+  "generatedAt": "2026-12-23T03:21:05+09:00",
   "meta": {
     "page": "rates-bonds",
     "asOfDate": "2026-12-22",
     "asOfTime": "各市場の公表時点",
-    "updatedAt": "2026-12-22T23:40:15+09:00",
+    "updatedAt": "2026-12-23T03:21:05+09:00",
     "status": "confirmed",
     "sourceStatus": "自動取得",
     "isStale": false,
@@ -18,7 +18,7 @@
   "summary": {
     "headline": "米2年 4.810%（+0.0bp）、米10年 4.980%（-1.0bp）",
     "theme": "米国はツイスト、日本はツイスト。日米金利差は方向混在。",
-    "conclusion": "米国はツイスト、日本はツイスト。日米金利差は方向混在。米国債は年限ごとに方向が分かれる。10年が前日 -1.0bp、週間 +10.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。10年が前日 -2.7bp、週間 +9.6bpで変化を主導。",
+    "conclusion": "米国はツイスト、日本はツイスト。日米金利差は方向混在。米国債は年限ごとに方向が分かれる。10年が前日 -1.0bp、週間 +10.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。5年が前日 +2.5bp、週間 +11.9bpで変化を主導。",
     "consistency": "米10年・実質金利・期待インフレは最新公表日が一致していないため、同日内訳としては扱わない。各系列の基準日を確認しながら株・為替・金との反応を見る。"
   },
   "analysis": {
@@ -38,8 +38,8 @@
     "jpRates": {
       "structure": "ツイスト",
       "direction": "年限ごとに方向が分かれる",
-      "interpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -2.7bp、週間 +9.6bpで変化を主導。",
-      "leadingTenor": "10年",
+      "interpretation": "日本国債は年限ごとに方向が分かれる。5年が前日 +2.5bp、週間 +11.9bpで変化を主導。",
+      "leadingTenor": "5年",
       "risk": "順イールド。短期と長期が逆方向。政策期待と長期プレミアムを分けて確認。"
     },
     "usCurveAnalysis": {
@@ -65,18 +65,18 @@
           "usValue": 4.81,
           "usChangeBp": 0.0,
           "usWeekChangeBp": 6.99999999999994,
-          "jpValue": 1.876,
-          "jpChangeBp": 0.49999999999998934,
-          "jpWeekChangeBp": 5.899999999999994
+          "jpValue": 1.894,
+          "jpChangeBp": 2.299999999999991,
+          "jpWeekChangeBp": 7.699999999999996
         },
         {
           "tenor": "10年",
           "usValue": 4.98,
           "usChangeBp": -0.9999999999999787,
           "usWeekChangeBp": 10.000000000000053,
-          "jpValue": 2.717,
-          "jpChangeBp": -2.7000000000000135,
-          "jpWeekChangeBp": 9.600000000000009
+          "jpValue": 2.73,
+          "jpChangeBp": -1.4000000000000234,
+          "jpWeekChangeBp": 10.899999999999999
         }
       ]
     },
@@ -138,7 +138,7 @@
         "timingNote": "基準日が4日ずれるため参考方向として表示。"
       }
     ],
-    "marketConclusion": "米国はツイスト、日本はツイスト。日米金利差は方向混在。米国債は年限ごとに方向が分かれる。10年が前日 -1.0bp、週間 +10.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。10年が前日 -2.7bp、週間 +9.6bpで変化を主導。",
+    "marketConclusion": "米国はツイスト、日本はツイスト。日米金利差は方向混在。米国債は年限ごとに方向が分かれる。10年が前日 -1.0bp、週間 +10.0bpで変化を主導。日本国債は年限ごとに方向が分かれる。5年が前日 +2.5bp、週間 +11.9bpで変化を主導。",
     "mainScenario": "10年の方向が続く間はツイストを基本シナリオとし、ドルは中立、金は上昇方向を確認。",
     "alternativeScenario": "米2年が反転しカーブ分類が変わる場合、政策期待の巻き戻しとクロスアセットの再連動を確認。",
     "breakConditions": [
@@ -162,9 +162,9 @@
       "label": "日本金利",
       "direction": "低下",
       "status": "confirmed",
-      "reason": "日本10年 2.717% / 前日比 -2.7bp",
+      "reason": "日本10年 2.730% / 前日比 -1.4bp",
       "asOf": "2026-12-22",
-      "interpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -2.7bp、週間 +9.6bpで変化を主導。"
+      "interpretation": "日本国債は年限ごとに方向が分かれる。5年が前日 +2.5bp、週間 +11.9bpで変化を主導。"
     },
     {
       "label": "米イールドカーブ",
@@ -284,38 +284,38 @@
     },
     {
       "name": "日本2年国債利回り",
-      "value": 1.876,
+      "value": 1.894,
       "unit": "%",
-      "changeBp": 0.5,
-      "weekChangeBp": 5.9,
+      "changeBp": 2.3,
+      "weekChangeBp": 7.7,
       "direction": "上昇",
       "asOf": "2026-12-22",
       "status": "confirmed",
       "source": "TradingView JGB market snapshot (LSEG)",
       "missingReason": null,
       "staticMeaning": "日銀の政策正常化・短期金利期待を確認",
-      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -2.7bp、週間 +9.6bpで変化を主導。"
+      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。5年が前日 +2.5bp、週間 +11.9bpで変化を主導。"
     },
     {
       "name": "日本5年国債利回り",
-      "value": 2.132,
+      "value": 2.174,
       "unit": "%",
-      "changeBp": -1.7,
-      "weekChangeBp": 7.7,
-      "direction": "低下",
+      "changeBp": 2.5,
+      "weekChangeBp": 11.9,
+      "direction": "上昇",
       "asOf": "2026-12-22",
       "status": "confirmed",
       "source": "TradingView JGB market snapshot (LSEG)",
       "missingReason": null,
       "staticMeaning": "日本の中期金利とカーブ形状を確認",
-      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。10年が前日 -2.7bp、週間 +9.6bpで変化を主導。"
+      "currentInterpretation": "日本国債は年限ごとに方向が分かれる。5年が前日 +2.5bp、週間 +11.9bpで変化を主導。"
     },
     {
       "name": "日本10年国債利回り",
-      "value": 2.717,
+      "value": 2.73,
       "unit": "%",
-      "changeBp": -2.7,
-      "weekChangeBp": 9.6,
+      "changeBp": -1.4,
+      "weekChangeBp": 10.9,
       "direction": "低下",
       "asOf": "2026-12-22",
       "status": "confirmed",
@@ -326,10 +326,10 @@
     },
     {
       "name": "日本30年国債利回り",
-      "value": 3.957,
+      "value": 3.975,
       "unit": "%",
-      "changeBp": -2.0,
-      "weekChangeBp": 7.8,
+      "changeBp": -0.2,
+      "weekChangeBp": 9.6,
       "direction": "低下",
       "asOf": "2026-12-22",
       "status": "confirmed",
@@ -421,22 +421,22 @@
       },
       {
         "spread": "日本10年－2年",
-        "value": 84.1,
+        "value": 83.6,
         "unit": "bp",
-        "changeBp": -3.2,
-        "weekChangeBp": 3.7,
+        "changeBp": -3.7,
+        "weekChangeBp": 3.2,
         "shape": "順イールド",
         "reading": "フラット化",
         "status": "calculated"
       },
       {
         "spread": "日本30年－10年",
-        "value": 124.0,
+        "value": 124.5,
         "unit": "bp",
-        "changeBp": 0.7,
-        "weekChangeBp": -1.8,
+        "changeBp": 1.2,
+        "weekChangeBp": -1.3,
         "shape": "順イールド",
-        "reading": "形状は概ね不変",
+        "reading": "スティープ化",
         "status": "calculated"
       }
     ],
@@ -465,22 +465,22 @@
     "jpCurve": [
       {
         "tenor": "2年",
-        "value": 1.876,
+        "value": 1.894,
         "status": "confirmed"
       },
       {
         "tenor": "5年",
-        "value": 2.132,
+        "value": 2.174,
         "status": "confirmed"
       },
       {
         "tenor": "10年",
-        "value": 2.717,
+        "value": 2.73,
         "status": "confirmed"
       },
       {
         "tenor": "30年",
-        "value": 3.957,
+        "value": 3.975,
         "status": "confirmed"
       }
     ]
@@ -589,10 +589,10 @@
     }
   ],
   "leadingRate": {
-    "name": "日本10年国債",
+    "name": "米10年実質金利",
     "status": "calculated",
-    "reason": "前日 -2.7bp、週間 +9.6bp。日本国債は年限ごとに方向が分かれる。10年が前日 -2.7bp、週間 +9.6bpで変化を主導。",
-    "changeFromPrevious": "低下 -2.7bp",
+    "reason": "前日 -2.0bp、週間 +5.0bp。米国債は年限ごとに方向が分かれる。10年が前日 -1.0bp、週間 +10.0bpで変化を主導。",
+    "changeFromPrevious": "低下 -2.0bp",
     "switchCondition": "別年限の変化幅が上回る、または株・為替・商品への波及が別の金利に連動し始めた場合。"
   },
   "scenarios": {
