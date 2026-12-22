@@ -2,21 +2,21 @@
   "schemaVersion": "1.0.0",
   "pageId": "nikkei225-supply-demand",
   "reportDate": "2026-12-22",
-  "generatedAt": "2026-12-22T11:56:11+09:00",
+  "generatedAt": "2026-12-22T18:38:24+09:00",
   "nikkei": {
     "schemaVersion": "2.1.0",
     "pageId": "nikkei225-supply-demand",
     "pageTitle": "日経225需給分析",
-    "generatedAt": "2026-12-22T11:56:11+09:00",
+    "generatedAt": "2026-12-22T18:38:24+09:00",
     "spot": {
       "sourceName": "JPX 日経225オプション理論価格等情報・原資産終値",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/option-price/",
-      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261221tp.csv",
+      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261222tp.csv",
       "comment": "NK225E理論価格ファイルの原資産終値。先物とは同一取引日でも時刻が異なるため、表示差は理論ベーシスではなく単純な現物終値対比。",
-      "value": 61438.76,
-      "asOfDate": "2026-12-21",
+      "value": 61013.6,
+      "asOfDate": "2026-12-22",
       "status": "verified",
-      "fetchedAt": "2026-12-22T11:56:11+09:00"
+      "fetchedAt": "2026-12-22T18:38:24+09:00"
     },
     "futures": {
       "sourceName": "JPX / 大阪取引所 日経225先物",
@@ -35,7 +35,7 @@
       "volumeChangePercent": null,
       "miniVolumeChangePercent": null,
       "status": "verified",
-      "fetchedAt": "2026-12-22T11:54:54+09:00",
+      "fetchedAt": "2026-12-22T18:36:47+09:00",
       "previousOpenInterest": 162631,
       "miniPreviousOpenInterest": 189567,
       "oiSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261221open_interest.xlsx"
@@ -55,24 +55,24 @@
       "asOfDate": "2026-09-30",
       "nightSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/tvdivq00000014nn-att/20260930_derivatives_market_data_night.xlsx",
       "status": "stale",
-      "fetchedAt": "2026-12-22T11:56:04+09:00",
+      "fetchedAt": "2026-12-22T18:38:16+09:00",
       "error": "JPXセッション別出来高取得失敗: ValueError: night-session workbook link not found"
     },
     "arbitrage": {
       "sourceName": "JPX 裁定取引の状況",
       "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/",
       "comment": "裁定買い・売りポジションはJPXの全取引参加者報告合計。前々営業日データとして鮮度を分離表示。",
-      "asOfDate": "2026-12-17",
-      "sellBalance": 92,
-      "buyBalance": 980908,
-      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/e89ag200000037o5-att/261217.pdf",
-      "sellChange": 67,
-      "buyChange": -6980,
+      "asOfDate": "2026-12-18",
+      "sellBalance": 647,
+      "buyBalance": 951491,
+      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/program/e89ag20000003aht-att/261218.pdf",
+      "sellChange": 555,
+      "buyChange": -29417,
       "status": "verified",
       "frequency": "daily",
-      "lastAttemptAt": "2026-12-22T11:54:50+09:00",
-      "lastSuccessAt": "2026-12-22T11:54:50+09:00",
-      "fetchedAt": "2026-12-22T11:54:50+09:00",
+      "lastAttemptAt": "2026-12-22T18:36:35+09:00",
+      "lastSuccessAt": "2026-12-22T18:36:35+09:00",
+      "fetchedAt": "2026-12-22T18:36:35+09:00",
       "error": null
     },
     "options": {
@@ -82,88 +82,88 @@
       "nextSqDate": "2027-01-08",
       "businessDaysToSq": 12,
       "putCallRatio": null,
-      "iv": 22.7,
+      "iv": 23.200000000000003,
       "ivChange": null,
       "asOfDate": "2026-12-22",
       "status": "calculated",
       "error": "Put/Call・IVはJPX列構造を確認できるまで推測せず空欄",
-      "fetchedAt": "2026-12-22T11:56:11+09:00",
+      "fetchedAt": "2026-12-22T18:38:24+09:00",
       "putVolume": null,
       "callVolume": null,
       "putCallStatus": "unavailable",
       "putCallReason": "取得不能（ValueError: JPX当日取引総括CSVが見つかりません）",
       "ivStatus": "verified",
       "ivDefinition": "JPX基準ボラティリティ（NK225E・期近限月）",
-      "baseVolatility": 22.7,
-      "referenceStrikePrice": 61500.0,
-      "referencePutSettlementVolatility": 22.5229,
-      "referenceCallSettlementVolatility": 22.8671,
+      "baseVolatility": 23.200000000000003,
+      "referenceStrikePrice": 61000.0,
+      "referencePutSettlementVolatility": 23.3848,
+      "referenceCallSettlementVolatility": 23.0183,
       "ivContractMonth": "202701",
-      "ivUnderlyingClose": 61438.76,
-      "ivSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261221tp.csv",
-      "ivAsOfDate": "2026-12-21"
+      "ivUnderlyingClose": 61013.6,
+      "ivSourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/option-price/files/ose20261222tp.csv",
+      "ivAsOfDate": "2026-12-22"
     },
     "participantFlow": {
       "sourceName": "JPX 取引参加者別取引高（手口上位一覧）",
       "sourceUrl": "https://www.jpx.co.jp/markets/derivatives/participant-volume/",
       "comment": "日次ファイルは売買方向別ではなく取引高上位です。取引高上位を売り・買いと読み替えません。",
-      "asOfDate": "2026-12-21",
+      "asOfDate": "2026-12-22",
       "contract": "NIKKEI 225 FUT 2703",
       "leaders": [
         {
           "name": "ソシエテＧ証券",
-          "volume": 11904,
+          "volume": 9608,
           "rank": 1
         },
         {
           "name": "ＡＢＮクリアリン証券",
-          "volume": 11533,
+          "volume": 9528,
           "rank": 2
         },
         {
           "name": "バークレイズ証券",
-          "volume": 6680,
+          "volume": 5429,
           "rank": 3
         },
         {
-          "name": "三菱ＵＦＪｅスマート",
-          "volume": 2359,
+          "name": "ＳＢＩ証券",
+          "volume": 1473,
           "rank": 4
         },
         {
-          "name": "ゴールドマン証券",
-          "volume": 2199,
+          "name": "サスケハナ・ホンコン",
+          "volume": 1392,
           "rank": 5
         },
         {
-          "name": "サスケハナ・ホンコン",
-          "volume": 2170,
+          "name": "野村証券",
+          "volume": 823,
           "rank": 6
         },
         {
-          "name": "ＳＢＩ証券",
-          "volume": 1725,
+          "name": "ＪＰモルガン証券",
+          "volume": 822,
           "rank": 7
         },
         {
-          "name": "野村証券",
-          "volume": 1448,
+          "name": "シティグループ証券",
+          "volume": 794,
           "rank": 8
         },
         {
-          "name": "ＪＰモルガン証券",
-          "volume": 1285,
+          "name": "ゴールドマン証券",
+          "volume": 702,
           "rank": 9
         },
         {
           "name": "三菱ＵＦＪ証券",
-          "volume": 1191,
+          "volume": 537,
           "rank": 10
         }
       ],
-      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261221_volume_by_participant_whole_day.xlsx",
+      "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/participant-volume/files/daily/202612/20261222_volume_by_participant_whole_day.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-22T11:56:06+09:00"
+      "fetchedAt": "2026-12-22T18:38:17+09:00"
     },
     "foreignInvestors": {
       "sourceName": "JPX 投資部門別売買状況",
@@ -776,7 +776,7 @@
         ]
       },
       "status": "verified",
-      "fetchedAt": "2026-12-22T11:56:04+09:00"
+      "fetchedAt": "2026-12-22T18:38:15+09:00"
     },
     "participantOpenInterest": {
       "sourceName": "JPX 取引参加者別建玉残高",
@@ -890,18 +890,18 @@
       ],
       "sourceFileUrl": "https://www.jpx.co.jp/automation/markets/derivatives/open-interest/files/2026/20261218_indexfut_oi_by_tp.xlsx",
       "status": "verified",
-      "fetchedAt": "2026-12-22T11:56:07+09:00"
+      "fetchedAt": "2026-12-22T18:38:19+09:00"
     },
     "shortSelling": {
       "sourceName": "JPX 空売り集計",
       "sourceUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/",
       "comment": "空売り比率は価格規制あり・なしの合計。5日・20日平均と比較し、単独で弱気判定しません。",
-      "asOfDate": "2026-12-21",
-      "ratio": 42.300000000000004,
-      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag200000038l4-att/261221-m.pdf",
-      "avg5": 42.6,
+      "asOfDate": "2026-12-22",
+      "ratio": 42.9,
+      "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000003c0j-att/261222-m.pdf",
+      "avg5": 42.4,
       "avg20": null,
-      "sampleCount": 15,
+      "sampleCount": 16,
       "series": [
         {
           "asOfDate": "2026-12-01",
@@ -977,10 +977,15 @@
           "asOfDate": "2026-12-21",
           "ratio": 42.300000000000004,
           "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag200000038l4-att/261221-m.pdf"
+        },
+        {
+          "asOfDate": "2026-12-22",
+          "ratio": 42.9,
+          "sourceFileUrl": "https://www.jpx.co.jp/markets/statistics-equities/short-selling/e89ag20000003c0j-att/261222-m.pdf"
         }
       ],
       "status": "verified",
-      "fetchedAt": "2026-12-22T11:54:54+09:00"
+      "fetchedAt": "2026-12-22T18:36:46+09:00"
     },
     "margin": {
       "sourceName": "JPX 信用取引現在高",
@@ -1041,7 +1046,7 @@
         }
       ],
       "status": "stale",
-      "fetchedAt": "2026-12-22T11:54:55+09:00",
+      "fetchedAt": "2026-12-22T18:36:47+09:00",
       "error": "JPX信用需給取得失敗: ValueError: weekly margin total monetary row not found"
     },
     "assessment": {
@@ -1337,7 +1342,7 @@
       "market": null,
       "status": "partial",
       "error": "同日市場全体建玉取得失敗: HTTPError: 404 Client Error: Not Found for url: https://www.jpx.co.jp/automation/markets/statistics-derivatives/monthly-statistics/files/2026/SIF_D_202612.xlsx",
-      "fetchedAt": "2026-12-22T11:56:09+09:00",
+      "fetchedAt": "2026-12-22T18:38:22+09:00",
       "marketAlignment": "weekly participant OI anchor + same-date JPX SIF_D market OI + same-date futures price"
     },
     "nikkeiFuturesDailyHistory": [
@@ -1349,7 +1354,7 @@
         "sourceName": "JPX / 大阪取引所 日経225先物",
         "priceSourceUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/",
         "oiSourceFileUrl": "https://www.jpx.co.jp/markets/derivatives/trading-volume/t13vrt0000026aes-att/20261221open_interest.xlsx",
-        "capturedAt": "2026-12-22T11:56:09+09:00",
+        "capturedAt": "2026-12-22T18:38:21+09:00",
         "status": "verified"
       }
     ],
@@ -1366,7 +1371,7 @@
       "status": "verified",
       "releaseFrequency": "weekly",
       "lookbackWeeks": 52,
-      "fetchedAt": "2026-12-22T11:56:12+09:00",
+      "fetchedAt": "2026-12-22T18:38:25+09:00",
       "priceSourceName": "Yahoo Finance 日経225 (^N225) historical close",
       "priceSourceUrl": "https://finance.yahoo.com/quote/%5EN225/history/",
       "priceStatus": "available",
@@ -2427,7 +2432,7 @@
         "items": [
           "日本：値上がり/値下がり 971 / 525、東証プライム売買代金 10.03 兆円。",
           "海外投資家動向（週次）：-2,749.34億円。",
-          "米国：NYSE 1,432 / 607、NASDAQ 1,809 / 1,379で下落優勢。"
+          "米国：NYSE 1,249 / 777、NASDAQ 1,528 / 1,644で下落優勢。"
         ]
       },
       {
@@ -2435,21 +2440,21 @@
         "items": [
           "日本：TOPIX +28.41（+0.74%）に対し、グロース250 -0.59（-0.09%）。指数間の強弱が残る。",
           "日本の上位セクター：電気機器 +1.72%、情報・通信業 +1.34%、輸送用機器 +1.05%。米国の上位セクター：コミュニケーション・サービス +1.78%、ヘルスケア +1.33%、一般消費財・サービス +1.07%。",
-          "米国：SOX +14.38（+0.14%）、Russell2000 +19.31（+0.72%）。資金の広がりは未確認。"
+          "米国：SOX -68.79（-0.67%）、Russell2000 +8.49（+0.32%）。資金の広がりは未確認。"
         ]
       },
       {
         "title": "メインシナリオ",
         "items": [
           "TOPIX +28.41（+0.74%）の相対優位が続くか、グロース250 -0.59（-0.09%）の下落が縮小するかを確認。",
-          "米国はSOX +14.38（+0.14%）の底堅さが、S&P500 +104.73（+1.46%）・Nasdaq +468.00（+1.92%）の下落を吸収できるかが分岐。",
+          "米国はSOX -68.79（-0.67%）の底堅さが、S&P500 +47.83（+0.66%）・Nasdaq +129.10（+0.52%）の下落を吸収できるかが分岐。",
           "寄り付き確認：。"
         ]
       },
       {
         "title": "崩れる条件",
         "items": [
-          "米国でS&P500/Nasdaqの下落とVIX -2.99（-14.67%）の上昇が同時に続く場合。",
+          "米国でS&P500/Nasdaqの下落とVIX -0.39（-2.24%）の上昇が同時に続く場合。",
           "日本でTOPIXの上昇が広がりを伴わず、グロース250 -0.59（-0.09%）の下落が拡大する場合。",
           "個別株の下落が拡大：。"
         ]
@@ -2459,7 +2464,7 @@
         "items": [
           "日本の上昇率上位：。",
           "日本の下落率上位：。",
-          "米国の主要指数：S&P500 +104.73（+1.46%）、Nasdaq +468.00（+1.92%）、SOX +14.38（+0.14%）。"
+          "米国の主要指数：S&P500 +47.83（+0.66%）、Nasdaq +129.10（+0.52%）、SOX -68.79（-0.67%）。"
         ]
       }
     ],
@@ -5900,8 +5905,10 @@
         "method": "estimated contribution bp = Slickcharts SPY-holdings-based weight(%) × daily component change(%)",
         "validation": {
           "estimatedWeightedReturnPct": 0.6769,
-          "verifiedSP500ReturnPct": null,
-          "differencePt": null
+          "verifiedSP500ReturnPct": 0.66,
+          "differencePt": 0.0169,
+          "tolerancePt": 0.2,
+          "status": "passed"
         },
         "top": [
           {
@@ -6963,20 +6970,20 @@
       "conclusion": {
         "title": "今日の結論",
         "main": "米国主要指数は下落、日本はTOPIXが小幅高だがグロース250は下落。大型株・半導体を軸に強弱が分かれる株式市場。",
-        "sub": "日経225 60,482.35 / TOPIX 3,844.38 / S&P500 7,301.33 / Nasdaq 24,888.18。"
+        "sub": "日経225 60,482.35 / TOPIX 3,844.38 / S&P500 7,349.16 / Nasdaq 25,017.28。"
       },
       "reason": {
         "title": "なぜ買われたか／売られたか",
         "items": [
           "日本：TOPIX +28.41（+0.74%）、値上がり/値下がり 971 / 525。",
-          "米国：SOX +14.38（+0.14%）に対し、S&P500 +104.73（+1.46%）、Nasdaq +468.00（+1.92%）。",
+          "米国：SOX -68.79（-0.67%）に対し、S&P500 +47.83（+0.66%）、Nasdaq +129.10（+0.52%）。",
           "日本の強いセクター：電気機器 +1.72%、情報・通信業 +1.34%。個別では。"
         ]
       },
       "risk": {
         "title": "リスク",
         "items": [
-          "米国はVIX -2.99（-14.67%）、NYSE値上がり/値下がり 1,432 / 607で内部下落が優勢。",
+          "米国はVIX -0.39（-2.24%）、NYSE値上がり/値下がり 1,249 / 777で内部下落が優勢。",
           "日本はグロース250 -0.59（-0.09%）で、TOPIXとの乖離に注意。",
           "日本の下落率上位：。"
         ]
@@ -6984,7 +6991,7 @@
       "watch": {
         "title": "次の注目点",
         "items": [
-          "S&P500 +104.73（+1.46%）・Nasdaq +468.00（+1.92%）の下落が続くか、SOX +14.38（+0.14%）が下支えを維持するか。",
+          "S&P500 +47.83（+0.66%）・Nasdaq +129.10（+0.52%）の下落が続くか、SOX -68.79（-0.67%）が下支えを維持するか。",
           "日経225 / TOPIX / グロース250の方向と、値上がり・値下がり 971 / 525の広がり。",
           "次回寄り付き：、日経225先物（CME参考） 61,670.00 +0.33%。"
         ]
@@ -7214,8 +7221,10 @@
         "universe": "S&P 500 constituents",
         "validation": {
           "estimatedWeightedReturnPct": 0.6769,
-          "verifiedSP500ReturnPct": null,
-          "differencePt": null
+          "verifiedSP500ReturnPct": 0.66,
+          "differencePt": 0.0169,
+          "tolerancePt": 0.2,
+          "status": "passed"
         },
         "gainers": [
           {
@@ -8263,7 +8272,7 @@
       "freshness": "unavailable",
       "dataDate": null,
       "asOf": null,
-      "updatedAt": "2026-12-21T13:22:58+09:00",
+      "updatedAt": "2026-12-22T14:48:49+09:00",
       "source": {
         "tradersWeb": {
           "name": "トレーダーズ・ウェブ Market Flash",
@@ -8274,7 +8283,7 @@
           "url": "https://s.kabutan.jp/news/"
         }
       },
-      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-21",
+      "error": "当日の寄り前データを取得できませんでした: 当日の記事が見つかりません: index=https://www.traders.co.jp/market_jp/wadai, expected=2026-12-22",
       "summary": {},
       "tradersWebHighlights": [],
       "gainers": [],
@@ -8363,36 +8372,36 @@
         "title": "東京市場 朝の寄り付き分析",
         "flag": "JP",
         "status": "東京寄り付きデータ取得済み",
-        "dataDate": "2026-12-21",
-        "updatedAt": "2026-12-21T14:20:43+09:00",
+        "dataDate": "2026-12-22",
+        "updatedAt": "2026-12-22T15:34:27+09:00",
         "source": "Yahoo Finance chart API（日経225・FX・CME参考先物） / Google Finance（TOPIX）",
         "metrics": [
           {
             "label": "日経225",
-            "value": "61,568.43",
-            "change": "+1.80%",
-            "note": "寄り値 61,055.46 / ギャップ +0.95% / 寄り後 +0.84%"
+            "value": "61,058.07",
+            "change": "-0.62%",
+            "note": "寄り値 61,397.15 / ギャップ -0.07% / 寄り後 -0.55%"
           },
           {
             "label": "USD/JPY",
-            "value": "161.807",
-            "change": "+0.06%",
-            "note": "08:55以降の変化 / 08:55近辺 161.713"
+            "value": "161.650",
+            "change": "-0.03%",
+            "note": "08:55以降の変化 / 08:55近辺 161.701"
           },
           {
             "label": "日経225先物（CME参考）",
-            "value": "61,670.00",
-            "change": "+0.33%",
+            "value": "61,150.00",
+            "change": "-0.64%",
             "note": "CME参考値。大阪取引所先物とは別銘柄として表示"
           }
         ],
         "insights": [
-          "日経225はギャップアップ後も買いが継続。寄り付きの強さが維持されています。",
-          "USD/JPYは08:55以降 +0.06%。日本株の外需・先物方向との整合性を確認します。"
+          "日経225はギャップダウン後も売りが継続。リスクオフの持続を確認します。",
+          "USD/JPYは08:55以降 -0.03%。日本株の外需・先物方向との整合性を確認します。"
         ],
-        "judgement": "寄り後も買い優勢。先物・USD/JPY・TOPIXが追随する限り、東京時間は上方向を優先します。",
+        "judgement": "寄り後は売り優勢。高寄りでも上昇継続とは見なさず、寄り天警戒を優先します。",
         "errors": [
-          "Google Finance TOPIX source failed: Google Finance TOPIX parse failed current=None previous=None open=None absoluteChange=None percentChange=None; sample=Verifying... | .vVcr7c{animation-name:sgsync-verification-message-fade-in;animation-duration:200ms;animation-delay:2s;animation-fill-mode:both}@keyframes sgsync-verification-message-fade-in {from{opacity:0}to{opacity:1}} | //# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ== (function(){var t=function(Z,R,S,C,T,D,K,r,c,L){{c=39;while(c!=49)if(c==64){a:{if(!(r=(K=T,H.trustedTypes),r)||!r.createPolicy){L=K;break a}try{K=r.createPolicy(D,{createHTML:y,createScript:y,createScriptURL:y})}catch(O){if(H.console)H.console[C](O.message)}L=K}c=94}else if(c==83)L=C,c=R;else if(c==48)c=S>>2<6&&((S^39)&7)>=4?83:R;else if(c==39)c=48;else if(c==R)c=(S-3^Z)>=S&&(S-7^12)<S?64:94;else if(c==94)return L}},y=function(Z){return t.call(this,9,95,8,Z)},H=this||self;(0,eval)(function(Z,R){return(R=t(9,95,5,\"error\",null,\"ks\"))&&Z.eval(R.createScript(\"1\"))===1?function(S){return R.createScript(S)}:function(S){return\"\"+S}}(H)(Array(Math.random()*7824|0).join(\"\\n\")+['//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ==', '(function(){/*', '', ' Copyright Google LLC', ' SPDX-License-Identifier: Apache-2.0', '*/', 'var Fr=function(c,S,R,Z,K,L,C,r,t,H,O,D,y,N){y=16;{N=38;while(!null)try{if(y==65)break;else if(y==45)r=L.v,r(func; ^TOPX fallback: ^TOPX: HTTP Error 404: Not Found"
+          "Google Finance TOPIX source failed: Google Finance TOPIX parse failed current=None previous=None open=None absoluteChange=None percentChange=None; sample=Verifying... | .vVcr7c{animation-name:sgsync-verification-message-fade-in;animation-duration:200ms;animation-delay:2s;animation-fill-mode:both}@keyframes sgsync-verification-message-fade-in {from{opacity:0}to{opacity:1}} | //# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ== (function(){var S=function(c,R,w,W,h,Y,Z,G,D,m){{D=R;while(D!=37)if(D==R)D=7;else if(D==7)D=((w^28)&5)==1?39:0;else if(D==0)D=(w&43)==w?c:38;else if(D==39)m=W,D=0;else if(D==c){a:{if(G=(Z=Q.trustedTypes,W),!Z||!Z.createPolicy){m=G;break a}try{G=Z.createPolicy(h,{createHTML:C,createScript:C,createScriptURL:C})}catch(U){if(Q.console)Q.console[Y](U.message)}m=G}D=38}else if(D==38)return m}},Q=this||self,C=function(c){return S.call(this,42,10,5,c)};if({})(0,eval)(function(c,R){return(R=S(42,10,3,null,\"ks\",\"error\"))&&c.eval(R.createScript(\"1\"))===1?function(w){return R.createScript(w)}:function(w){return\"\"+w}}(Q)(Array(Math.random()*7824|0).join(\"\\n\")+['//# sourceMappingURL=data:application/json;charset=utf-8;base64,eyJ2ZXJzaW9uIjogMywic291cmNlcyI6WyIiXSwic291cmNlc0NvbnRlbnQiOlsiICJdLCJuYW1lcyI6WyJjbG9zdXJlRHluYW1pY0J1dHRvbiJdLCJtYXBwaW5ncyI6IkFBQUE7QUFBQTtBQUFBO0FBQUE7QUFBQTtBQUFBO0FBQUEifQ==', '(function(){/*', '', ' Copyright Google LLC', ' SPDX-License-Identifier: Apache-2.0', '*/', 'var Ca=98,co=252,wK=100,Qr=161,s6=91,E=function(w,c,D,G,Z,m,W,R,h,C,Y){if((c&43)==c)a:{for(undefined;w.W;![\"\"]==Number()){Y=Wo(w,w.I);; ^TOPX fallback: ^TOPX: HTTP Error 404: Not Found"
         ]
       },
       "usPremarket": {
@@ -8515,7 +8524,7 @@
         "steps": [
           {
             "label": "東京市場",
-            "text": "2026-12-21 / 日経225 61,568.43 +1.80% / 取得不能"
+            "text": "2026-12-22 / 日経225 61,058.07 -0.62% / 取得不能"
           },
           {
             "label": "米国プレマーケット",
@@ -8523,13 +8532,13 @@
           },
           {
             "label": "米国通常市場（直近終値）",
-            "text": "S&P500 +104.73（+1.46%） / Nasdaq +468.00（+1.92%）"
+            "text": "S&P500 +47.83（+0.66%） / Nasdaq +129.10（+0.52%）"
           }
         ],
-        "conclusion": "東京市場と米国株先物の方向が一致。日米で同じリスク選好が引き継がれている可能性が高まっています。"
+        "conclusion": "東京市場と米国株先物の方向が逆転。欧州時間の金利・為替・ニュースで市場テーマが変化した可能性を優先して確認します。"
       }
     },
-    "sessionDataUpdatedAt": "2026-12-22T05:22:44+09:00",
+    "sessionDataUpdatedAt": "2026-12-22T15:34:33+09:00",
     "sourceStatus": "Google Sheetsから更新＋日経VI・日経バリュエーション自動連携",
     "sources": [
       {
