@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-23T19:38:27+09:00",
-  "publishedAt": "2026-12-23T19:38:27+09:00",
-  "dataAsOf": "2026-12-23T19:38:27+09:00",
+  "generatedAt": "2026-12-24T02:34:47+09:00",
+  "publishedAt": "2026-12-24T02:34:47+09:00",
+  "dataAsOf": "2026-12-24T02:34:47+09:00",
   "timezone": "Asia/Tokyo",
   "status": "ok",
   "isStale": false,
@@ -20,7 +20,7 @@
       "name": "TradingView Economic Calendar",
       "url": "https://www.tradingview.com/economic-calendar/",
       "status": "ok",
-      "note": "実績値を1件照合。生データは公開保存しません。"
+      "note": "実績値を6件照合。生データは公開保存しません。"
     },
     {
       "id": "official_source_map",
@@ -43,7 +43,7 @@
       "id": "weekly_claims_validation",
       "name": "米新規失業保険申請件数の公式検証",
       "status": "ok",
-      "note": "公式PDFで訂正・検証 0件、誤照合値を除外 0件。"
+      "note": "公式PDFで訂正・検証 16件、誤照合値を除外 0件。"
     }
   ],
   "errors": [],
@@ -294,8 +294,8 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-20T17:16:44+09:00",
-      "updatedAt": "2026-12-23T19:38:27+09:00",
-      "resultSavedAt": "2026-12-23T19:38:27+09:00",
+      "updatedAt": "2026-12-24T02:34:47+09:00",
+      "resultSavedAt": "2026-12-24T02:34:47+09:00",
       "resultSource": {
         "id": "tradingview_economic_calendar",
         "name": "Conf Board",
@@ -545,7 +545,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-20T17:16:44+09:00",
-      "updatedAt": "2026-12-23T19:38:27+09:00",
+      "updatedAt": "2026-12-24T02:34:47+09:00",
       "resultSavedAt": "2026-12-23T08:13:29+09:00",
       "resultSource": {
         "id": "tradingview_repair",
@@ -796,7 +796,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-20T17:16:44+09:00",
-      "updatedAt": "2026-12-23T19:38:27+09:00"
+      "updatedAt": "2026-12-24T02:34:47+09:00"
     },
     {
       "id": "event-da4bb53d3c4593",
@@ -817,11 +817,11 @@
       "importanceLabel": "高",
       "forecast": "0.2%",
       "previous": "0.3%",
-      "actual": "",
+      "actual": "0.2%",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想と一致",
+      "resultExplanation": "実績 0.2% は予想 0.2% に対して市場予想と一致。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -1024,8 +1024,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想と一致",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -1043,7 +1043,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-20T17:16:44+09:00",
-      "updatedAt": "2026-12-23T19:38:27+09:00"
+      "updatedAt": "2026-12-24T02:34:47+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Bureau of Economics Analysis",
+        "url": "http://www.bea.gov/"
+      },
+      "resultSavedAt": "2026-12-24T02:34:47+09:00"
     },
     {
       "id": "event-4b5600487c954b",
@@ -1064,11 +1070,11 @@
       "importanceLabel": "高",
       "forecast": "0.2%",
       "previous": "-0.3%",
-      "actual": "",
+      "actual": "0.2%",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想と一致",
+      "resultExplanation": "実績 0.2% は予想 0.2% に対して市場予想と一致。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -1271,8 +1277,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想と一致",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -1290,7 +1296,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-20T17:16:44+09:00",
-      "updatedAt": "2026-12-23T19:38:27+09:00"
+      "updatedAt": "2026-12-24T02:34:47+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Statistics Canada",
+        "url": "https://www.statcan.gc.ca"
+      },
+      "resultSavedAt": "2026-12-24T02:34:47+09:00"
     },
     {
       "id": "event-98cbc7c4398ec2",
@@ -1311,11 +1323,11 @@
       "importanceLabel": "高",
       "forecast": "4.3%",
       "previous": "4.3%",
-      "actual": "",
+      "actual": "2.4%",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を下回る",
+      "resultExplanation": "実績 2.4% は予想 4.3% に対して市場予想を下回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -1518,8 +1530,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を下回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -1537,7 +1549,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-20T17:16:44+09:00",
-      "updatedAt": "2026-12-23T19:38:27+09:00"
+      "updatedAt": "2026-12-24T02:34:47+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Bureau of Economics Analysis",
+        "url": "http://www.bea.gov"
+      },
+      "resultSavedAt": "2026-12-24T02:34:47+09:00"
     },
     {
       "id": "event-5851fe98422c63",
@@ -1558,11 +1576,11 @@
       "importanceLabel": "高",
       "forecast": "1.9%",
       "previous": "1.9%",
-      "actual": "",
+      "actual": "2%",
       "revised": "",
-      "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultComparison": "市場予想を上回る",
+      "resultExplanation": "実績 2% は予想 1.9% に対して市場予想を上回る。発表後の市場反応は検証済み価格データで確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -1765,8 +1783,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "結果確認済み",
+        "reaction": "市場予想を上回る",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -1784,7 +1802,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-20T17:16:44+09:00",
-      "updatedAt": "2026-12-23T19:38:27+09:00"
+      "updatedAt": "2026-12-24T02:34:47+09:00",
+      "resultSource": {
+        "id": "tradingview_economic_calendar",
+        "name": "Bureau of Economics Analysis",
+        "url": "http://www.bea.gov"
+      },
+      "resultSavedAt": "2026-12-24T02:34:47+09:00"
     }
   ]
 }
