@@ -1,45 +1,39 @@
 {
-  "schemaVersion": "2.1.0",
-  "generatedAt": "2026-12-25T00:06:14+09:00",
-  "dataAsOf": "2026-12-24",
-  "sourceMode": "東京市場確定値統合（複数ソース・項目別基準日）",
+  "schemaVersion": "1.1.0",
+  "generatedAt": "2026-12-25T10:43:36+09:00",
+  "dataAsOf": "2026-12-22",
   "sourceSheet": "終値一覧",
-  "reference": "data/market/japan-close-reference.json",
+  "sourceRow": 10,
   "metrics": {
     "日経VI": {
-      "raw": "取得不能（対象日の確定値なし）",
-      "display": "取得不能（対象日の確定値なし）",
-      "change": "—",
-      "evaluation": "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-24。",
-      "source": "公開ソース"
+      "raw": "24.36",
+      "display": "24.36",
+      "change": "+1.34（+5.82%）",
+      "evaluation": "中立圏。方向だけでなく変化率も確認。基準日 2026-12-22。"
     },
     "日経225予想PER": {
-      "raw": "取得不能（対象日の確定値なし）",
-      "display": "取得不能（対象日の確定値なし）",
+      "raw": "15.5",
+      "display": "15.50倍",
       "change": "—",
-      "evaluation": "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-24。",
-      "source": "公開ソース"
+      "evaluation": "予想利益に対する株価水準。EPSと指数水準を合わせて確認。基準日 2026-12-22。"
     },
     "日経225予想EPS": {
-      "raw": "取得不能（対象日の確定値なし）",
-      "display": "取得不能（対象日の確定値なし）",
+      "raw": "3936.36",
+      "display": "3,936.36円",
       "change": "—",
-      "evaluation": "取得不能（公開ソースで対象日の確定値を取得できず）。基準日 2026-12-24。",
-      "source": "公開ソース"
+      "evaluation": "日経225構成銘柄の予想利益水準。PERの分母として確認。基準日 2026-12-22。"
     },
     "日経225 25日乖離率": {
-      "raw": "+2.04%",
-      "display": "+2.04%",
+      "raw": "+2.91%",
+      "display": "+2.91%",
       "change": "—",
-      "evaluation": "Yahoo Finance Nikkei 225 daily historyの確定値。基準日 2026-12-24。",
-      "source": "Yahoo Finance Nikkei 225 daily history"
+      "evaluation": "25日線からの乖離は警戒域外。短期の過熱感は限定的。基準日 2026-12-22。"
     },
     "日経225 200日乖離率": {
-      "raw": "-3.28%",
-      "display": "-3.28%",
+      "raw": "-2.61%",
+      "display": "-2.61%",
       "change": "—",
-      "evaluation": "Yahoo Finance Nikkei 225 daily historyの確定値。基準日 2026-12-24。",
-      "source": "Yahoo Finance Nikkei 225 daily history"
+      "evaluation": "200日線を下回る。長期トレンドの弱化を確認。基準日 2026-12-22。"
     }
   }
 }
