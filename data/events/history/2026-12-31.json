@@ -1,9 +1,9 @@
 {
   "schemaVersion": "2.0.0",
   "pageId": "events",
-  "generatedAt": "2026-12-31T07:24:24+09:00",
-  "publishedAt": "2026-12-31T07:24:24+09:00",
-  "dataAsOf": "2026-12-31T07:24:24+09:00",
+  "generatedAt": "2026-12-31T11:55:20+09:00",
+  "publishedAt": "2026-12-31T11:55:20+09:00",
+  "dataAsOf": "2026-12-31T11:55:20+09:00",
   "timezone": "Asia/Tokyo",
   "status": "ok",
   "isStale": false,
@@ -292,13 +292,13 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-27T17:27:13+09:00",
-      "updatedAt": "2026-12-31T07:24:24+09:00",
-      "resultSavedAt": "2026-12-31T07:24:24+09:00",
+      "updatedAt": "2026-12-31T11:55:20+09:00",
       "resultSource": {
         "id": "tradingview_economic_calendar",
         "name": "U.S. Energy Information Administration",
         "url": "https://www.eia.gov"
-      }
+      },
+      "resultSavedAt": "2026-12-31T11:55:20+09:00"
     },
     {
       "id": "event-2ebdb023b4a2c9",
@@ -545,7 +545,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-27T17:27:13+09:00",
-      "updatedAt": "2026-12-31T07:24:24+09:00"
+      "updatedAt": "2026-12-31T11:55:20+09:00"
     },
     {
       "id": "event-419f7b598845bc",
@@ -564,13 +564,13 @@
       "ffImportance": 0,
       "importance": 0,
       "importanceLabel": "休場",
-      "forecast": "",
-      "previous": "",
-      "actual": "",
+      "forecast": "対象外",
+      "previous": "対象外",
+      "actual": "休場",
       "revised": "",
       "resultComparison": "",
-      "resultExplanation": "発表後に実績値と市場反応を更新します。",
-      "status": "scheduled",
+      "resultExplanation": "休場イベントのため、予想・前回・実績の数値はありません。流動性低下と取引再開時の値動きを確認します。",
+      "status": "released",
       "isTimed": true,
       "isImportantEvent": true,
       "affectedMarkets": [
@@ -771,8 +771,8 @@
         ]
       ],
       "conclusion": {
-        "narrative": "発表前",
-        "reaction": "結果待ち",
+        "narrative": "休場確認済み",
+        "reaction": "流動性と取引再開を確認",
         "watch": [
           "米2年債の初動",
           "米10年債への波及",
@@ -790,9 +790,15 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-27T17:27:13+09:00",
-      "updatedAt": "2026-12-31T07:24:24+09:00",
+      "updatedAt": "2026-12-31T11:55:21+09:00",
       "resultExpected": false,
-      "resultType": "qualitative"
+      "resultType": "qualitative",
+      "resultSource": {
+        "id": "forex_factory",
+        "name": "Forex Factory Economic Calendar",
+        "url": "https://www.forexfactory.com/calendar"
+      },
+      "resultSavedAt": "2026-12-31T11:55:21+09:00"
     },
     {
       "id": "event-4c1da2664f0c75",
@@ -1037,7 +1043,7 @@
       "sourceUrl": "https://nfs.faireconomy.media/ff_calendar_thisweek.json",
       "sourceNote": "週間カレンダーをJST変換し、WEBマーケットレポート独自の重要度と市場対応を付与",
       "createdAt": "2026-12-27T17:27:13+09:00",
-      "updatedAt": "2026-12-31T07:24:24+09:00",
+      "updatedAt": "2026-12-31T11:55:20+09:00",
       "resultExpected": false,
       "resultType": "qualitative"
     }
